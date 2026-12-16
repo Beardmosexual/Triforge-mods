@@ -34,11 +34,11 @@ jobs:
           [ -n "$OWNER" ] || OWNER="$GITHUB_ACTOR"
           echo "OWNER=$OWNER" >> "$GITHUB_ENV"
       - name: Publish the packages of incoming/
-        run: python -I tools/publish.py --repo "$GITHUB_REPOSITORY" --owner "$OWNER"
+        run: python -I -B tools/publish.py --repo "$GITHUB_REPOSITORY" --owner "$OWNER"
       - name: Check every entry
-        run: python -I tools/validate.py --entries
+        run: python -I -B tools/validate.py --entries
       - name: Build index.json
-        run: python -I tools/build_index.py
+        run: python -I -B tools/build_index.py
       - name: Commit what changed
         run: |
           git add -A mods incoming index.json

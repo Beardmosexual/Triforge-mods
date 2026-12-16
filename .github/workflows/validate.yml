@@ -33,4 +33,4 @@ jobs:
       - name: Check the packages
         env:
           OWNER: ${{ github.event.pull_request.user.login }}
-        run: python -I base/tools/validate.py --pull-request --root pr --base-root base --owner "$OWNER"
+        run: python -I -B base/tools/validate.py --pull-request --root pr --base-root base --owner "$OWNER"
