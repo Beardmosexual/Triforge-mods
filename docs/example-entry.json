@@ -1,0 +1,36 @@
+{
+  "id": "ExampleMod",
+  "name": "Example mod (this is an example, not a real mod)",
+  "author": "Your name",
+  "description": "What the mod does, in a few plain sentences. This file only shows the format of an entry: copy it to mods/<YourId>.json and replace every value.",
+  "website": "https://example.org/example-mod",
+  "repository": "https://github.com/example/example-mod",
+  "license": "MIT",
+  "tags": ["example", "items"],
+  "icon": "https://example.org/example-mod/icon.png",
+  "banner": "https://example.org/example-mod/banner.png",
+  "screenshots": [
+    "https://example.org/example-mod/screenshot-1.png"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "api": "14.0",
+      "dependencies": ["OtherMod>=1.0"],
+      "url": "https://github.com/example/example-mod/releases/download/v1.2.0/ExampleMod-1.2.0.tfmod",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 12345,
+      "date": "2026-12-20",
+      "changes": "What is new in 1.2.0."
+    },
+    {
+      "version": "1.0.0",
+      "api": "14.0",
+      "url": "https://github.com/example/example-mod/releases/download/v1.0.0/ExampleMod-1.0.0.tfmod",
+      "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "size": 12001,
+      "date": "2026-12-01",
+      "changes": "The first version."
+    }
+  ]
+}

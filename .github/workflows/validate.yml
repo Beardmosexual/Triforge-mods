@@ -1,0 +1,34 @@
+# Every pull request: the entries it changes are checked (tools/validate.py).
+# The checker that runs is the main branch's own, never the pull request's copy of it, and it only reads the
+# packages as data: nothing a pull request brings is ever run.
+name: Validate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: The main branch (its tools, and what is published)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - name: The pull request (read as data only)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the entries
+        run: python -I base/tools/validate.py --root pr --base-root base

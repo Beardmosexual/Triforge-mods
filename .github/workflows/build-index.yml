@@ -1,0 +1,39 @@
+# Every change of an entry on the main branch: index.json, the one file the launcher reads, is built again and
+# committed.
+name: Build the index
+
+on:
+  push:
+    branches: [main]
+    paths: ["mods/**", "tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every entry (no download: each version was checked when it was proposed)
+        run: python -I tools/validate.py --no-download
+      - name: Build index.json
+        run: python -I tools/build_index.py
+      - name: Commit it when it changed
+        run: |
+          if [ -n "$(git status --porcelain index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json
+            git commit -m "Build index.json"
+            git push
+          fi
