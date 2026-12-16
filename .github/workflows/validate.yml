@@ -1,7 +1,7 @@
-# Every pull request: the entries it changes are checked (tools/validate.py).
+# Every pull request: it may only add packages (.tfmod) in incoming/, and each must be right (tools/validate.py).
 # The checker that runs is the main branch's own, never the pull request's copy of it, and it only reads the
 # packages as data: nothing a pull request brings is ever run.
-name: Validate
+name: Check the packages
 
 on:
   pull_request:
@@ -11,9 +11,9 @@ permissions:
   contents: read
 
 jobs:
-  validate:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - name: The main branch (its tools, and what is published)
         uses: actions/checkout@v4
@@ -30,5 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check the entries
-        run: python -I base/tools/validate.py --root pr --base-root base
+      - name: Check the packages
+        env:
+          OWNER: ${{ github.event.pull_request.user.login }}
+        run: python -I base/tools/validate.py --pull-request --root pr --base-root base --owner "$OWNER"

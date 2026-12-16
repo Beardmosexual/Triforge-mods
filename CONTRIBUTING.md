@@ -1,78 +1,64 @@
 # Publishing a mod in the catalogue
 
-You need a GitHub account and a repository of your own for your mod (its releases will hold the mod's files).
+You need a GitHub account. That is all: no server, no release of your own, nothing to compute by hand.
 
 ## The rules
 
-- **Your id is yours once merged.** The first pull request that adds `mods/<Id>.json` gives that id to its author.
-  Later changes to that file come from the same author. Choose the id your mod's code uses: it cannot change later.
-- **A version is never replaced.** Once a version is in the catalogue, its file, its SHA-256 and its address stay as
-  they are, and it stays listed. To fix something, raise the version number in your mod and publish the new version.
-  Keep the old release files online: players in a multiplayer game may need that exact version.
-- **No ROM and no game data in a mod.** A mod never ships *A Link to the Past*, its ROM, or anything taken out of
-  it (graphics, music, text, `zelda3_assets.dat`). Every player uses their own copy of the game. A package that holds
+- **Your id is yours once published.** The GitHub account that first publishes an id owns it: later versions of that
+  id are accepted only from the same account. Choose the id your mod's code uses: it cannot change later.
+- **A version is never replaced.** Once a version is in the catalogue it stays, as it is, for good: players in a
+  multiplayer game may need that exact version. To fix something, raise the version number in your mod and publish
+  the new version.
+- **No ROM and no game data in a mod.** A mod never ships *A Link to the Past*, its ROM, or anything taken out of it
+  (graphics, music, text, `zelda3_assets.dat`). Every player uses their own copy of the game. A package that holds
   any is refused.
 - **Only what you may share.** Your mod is your own work, or work you have the right to publish, under the license
   you name.
-- **`https` addresses only**, for the mod's file and for its pictures.
 - A mod is a program that runs on players' computers. A mod made to harm them, to spy on them or to mislead them is
   removed from the catalogue.
 
 ## Step by step
 
-### 1. Build the .tfmod
+### 1. Make the package
 
-Build your mod as a package, as the Triforge wiki explains
-([Publishing a mod](https://github.com/Lejiww/Triforge/wiki)). You get one file, `<Id>-<version>.tfmod`.
-Its id, version, API and the mods it needs are written inside it by the build, from your mod's code.
+In your mod's project, fill in what players will read (in the mod's code: `Name`, `Version`, `Author`,
+`Description`, `Website`; in its `Package` folder: the icon, the banner, the screenshots, the license, the tags, what
+changed), then run the mod's **Publish**. You get one file: `<Id>-<version>.tfmod`.
 
-### 2. Publish it in a release of your own repository
+Everything the catalogue shows comes from that file: there is nothing else to write.
 
-In your mod's repository on GitHub: **Releases** > **Draft a new release**, choose a tag (for example `v1.2.0`),
-attach the `.tfmod` file, publish. Copy the address of the attached file. It looks like:
+### 2. Check it (optional, recommended)
 
-    https://github.com/<you>/<your-repository>/releases/download/v1.2.0/<Id>-1.2.0.tfmod
+With Python 3 installed, from a copy of this repository:
 
-### 3. Get the file's SHA-256 and size
-
-On Windows (PowerShell):
-
-    (Get-FileHash .\MyMod-1.2.0.tfmod -Algorithm SHA256).Hash.ToLower()
-    (Get-Item .\MyMod-1.2.0.tfmod).Length
-
-On macOS or Linux:
-
-    shasum -a 256 MyMod-1.2.0.tfmod
-    wc -c < MyMod-1.2.0.tfmod
-
-Use the file exactly as you attached it to the release.
-
-### 4. Add or extend mods/<Id>.json
-
-Fork this repository.
-
-- **A new mod**: add `mods/<Id>.json` (the file's name is your mod's id, with the same capitals). Start from
-  [docs/example-entry.json](docs/example-entry.json) and replace every value with your own.
-- **A new version of your mod**: open your `mods/<Id>.json` and add one object at the top of `versions`. Leave the
-  versions already there untouched.
-
-`api` and `dependencies` must be the ones in your package: open the `.tfmod` as a zip and read its `mod.json` if you
-are not sure. Do not edit `index.json`: it is built for you after the merge.
-
-### 5. Check it (optional, recommended)
-
-With Python 3 installed, from your fork's folder:
-
-    python tools/validate.py mods/MyMod.json
+    python tools/validate.py path/to/MyMod-1.2.0.tfmod
 
 It runs the same checks as the pull request and says what is wrong in plain words.
 
-### 6. Open the pull request
+### 3. Propose it
 
-One mod per pull request. The checks run by themselves. When they pass and the pull request is merged, your mod
-appears in every launcher's Browse page within a few minutes.
+On GitHub, in this repository:
 
-## Changing what your entry says
+1. Open the folder [`incoming`](incoming), then **Add file** > **Upload files**.
+2. Drop your `.tfmod` there.
+3. Choose **Create a new branch for this commit and start a pull request**, then **Propose changes** and
+   **Create pull request**.
 
-You may change your mod's name, description, tags, pictures, website and license at any time with a pull request.
-You may not change its id or its author, nor anything of a published version.
+(GitHub makes a copy of the repository under your account for this the first time: that is expected.)
+
+One pull request may hold several packages. It may hold nothing else: every other file of the catalogue is written
+by the catalogue itself.
+
+### 4. The check, then the merge
+
+The check runs by itself on the pull request and says what it refuses. Correct your mod, build the package again and
+upload it to the same pull request (delete the old file from it).
+
+When the pull request is merged, the catalogue publishes the package by itself: it becomes a release of this
+repository, at an address that never changes, and the mod appears in every launcher's **Browse** page within a few
+minutes.
+
+## Changing what your mod's page says
+
+The name, description, pictures, tags, website and license shown are those of your newest version: publish a new
+version to change them.

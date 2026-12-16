@@ -5,17 +5,17 @@ The catalogue of mods for [Triforge](https://github.com/Lejiww/Triforge). The Tr
 
 ## What the catalogue is
 
-- **An index, not a store of files.** Each mod has one small file here, `mods/<Id>.json`: its name, its author, what it
-  does, and the list of its published versions. The mod itself (its `.tfmod` file) stays where its author published
-  it: in the releases of the author's own GitHub repository.
-- **Authors publish by pull request.** A pull request adds a mod or a new version of one. Merging it is what puts it in
-  the catalogue.
-- **An id belongs to its author.** Once `mods/<Id>.json` is merged, only that author's pull requests change it.
+- **Authors send their package, nothing else.** A pull request adds one `.tfmod` (the file the mod's Publish makes)
+  to `incoming/`. Everything players see - name, author, description, pictures, version, API, the mods it needs - is
+  read from inside that file.
+- **The catalogue keeps the files.** When a pull request is merged, the catalogue publishes each package as a release
+  of this repository (tagged `<Id>-<version>`: the package and its pictures), writes its entry `mods/<Id>.json` and
+  builds `index.json` again. Nobody writes an address, a SHA-256 or a size by hand.
+- **An id belongs to its author.** The GitHub account that first publishes an id owns it; only that account publishes
+  its later versions.
 - **Published versions never change.** Each version is listed with the SHA-256 of its file. A version is never
   replaced or removed: a fix is a new version. Players in a multiplayer game need the very same version of each mod,
   so every version stays available.
-- **`index.json`** is every entry in one file. It is built automatically after each merge
-  (`tools/build_index.py`); nobody edits it by hand.
 
 ## Listed does not mean reviewed
 
@@ -34,53 +34,43 @@ Nothing to do here: open the Triforge launcher and choose **Browse**.
 
 ## For mod authors
 
-See [CONTRIBUTING.md](CONTRIBUTING.md): how to publish a mod and its later versions, step by step.
-An entry looks like [docs/example-entry.json](docs/example-entry.json) (an example, not a real mod).
+See [CONTRIBUTING.md](CONTRIBUTING.md): build the package, upload it to `incoming/` in a pull request.
 
 ## What is checked on a pull request
 
-`tools/validate.py` runs on every pull request:
+`tools/validate.py` runs on every pull request (the main branch's copy of it, never the pull request's):
 
-- the entry's fields; its id is the file's name, well formed, and not a reserved name;
-- only `https` addresses;
-- what is already published stays as it is: no entry removed, no author changed, and no change to the address,
-  SHA-256, size, API or dependencies of a published version;
-- each new version's `.tfmod` is downloaded (200 MB at most) and compared with the entry: its size, its SHA-256, and
-  the `id`, `version`, `api` and `dependencies` written in the `mod.json` inside it; every file it lists is in the
-  package; it holds no ROM and no game data.
+- the pull request only adds `.tfmod` files to `incoming/`;
+- each package is a well-formed `.tfmod`: its `mod.json` (id, version, API, name, author, description, license,
+  dependencies, tags), every file it lists in it with the SHA-256 it says and no other, its pictures in it (PNG, JPEG,
+  WebP or GIF, 4 MB each at most), 95 MB in all at most;
+- no ROM and no game data in it;
+- its id is well formed and not reserved, and belongs to the account proposing it;
+- its version is not published yet.
 
 The package is only read as data. Nothing in it is ever run.
 
-## The format
+## What the catalogue writes
+
+`.github/workflows/publish.yml` runs after each merge: `tools/publish.py` (the releases and the entries),
+`tools/validate.py --entries`, `tools/build_index.py`.
 
 `mods/<Id>.json`:
 
-| Field | | |
-|---|---|---|
-| `id` | required | The mod's id, as in its code. Also the file's name. |
-| `name` | required | The name players see. |
-| `author` | required | Who makes it. |
-| `description` | required | What it does, in plain words. |
-| `license` | required | Its license ("MIT", "GPL-3.0"...). |
-| `website`, `repository` | optional | `https` addresses. |
-| `tags` | optional | Up to 8 short words in lower case. |
-| `icon`, `banner`, `screenshots` | optional | `https` addresses of pictures (PNG, JPEG, WebP or GIF, 4 MB each at most). |
-| `versions` | required | The published versions (below). |
+| Field | |
+|---|---|
+| `id`, `name`, `author`, `description`, `license`, `website`, `tags` | From the newest version's `mod.json`. |
+| `owner` | The GitHub account that owns the id. |
+| `icon`, `banner`, `screenshots` | The addresses of the pictures, files of the newest version's release. |
+| `versions` | Every published version, newest first. |
 
-A version:
+A version: `version`, `api`, `dependencies` (from its `mod.json`), `url` (its `.tfmod` in its release), `sha256`,
+`size`, `date` (the day it was published), `changes`.
 
-| Field | | |
-|---|---|---|
-| `version` | required | `"1.2.0"`: the one in the mod's code. |
-| `api` | required | The Triforge modding API it was built for (`"14.0"`), as its `mod.json` says. |
-| `dependencies` | optional | The mods it needs: `"Other"` or `"Other>=1.0"`, as its `mod.json` says. |
-| `url` | required | The `https` address of its `.tfmod` file. |
-| `sha256` | required | The SHA-256 of that file, 64 hexadecimal digits in lower case. |
-| `size` | required | The file's size in bytes. |
-| `date` | required | When it was published, `"2026-12-24"`. |
-| `changes` | optional | What is new in this version. |
+`index.json`: `{ "format": 1, "updated": "<time>", "mods": [ ...every entry... ] }`: the one file the launcher reads.
 
-`index.json`: `{ "format": 1, "updated": "<time>", "mods": [ ...every entry... ] }`.
+For the maintainers: the `Publish` workflow pushes to `main` with the repository's own token, so a rule protecting
+`main` must let GitHub Actions push.
 
 ## License
 

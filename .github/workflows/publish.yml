@@ -1,0 +1,50 @@
+# After a merge: the packages of incoming/ become releases of this repository, their entries (mods/<Id>.json) are
+# written, and index.json - the one file the launcher reads - is built again. The account that proposed the pull
+# request owns the ids it publishes first.
+name: Publish
+
+on:
+  push:
+    branches: [main]
+    paths: ["incoming/**", "mods/**", "tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Who proposed it
+        run: |
+          OWNER=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" --jq '.[0].user.login // empty' || true)
+          [ -n "$OWNER" ] || OWNER="$GITHUB_ACTOR"
+          echo "OWNER=$OWNER" >> "$GITHUB_ENV"
+      - name: Publish the packages of incoming/
+        run: python -I tools/publish.py --repo "$GITHUB_REPOSITORY" --owner "$OWNER"
+      - name: Check every entry
+        run: python -I tools/validate.py --entries
+      - name: Build index.json
+        run: python -I tools/build_index.py
+      - name: Commit what changed
+        run: |
+          git add -A mods incoming index.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publish: $(ls mods | wc -l) mods"
+            git push
+          fi
