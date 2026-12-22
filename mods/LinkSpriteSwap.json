@@ -9,10 +9,20 @@
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "1.0.1",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/LinkSpriteSwap-1.0.1.tfmod",
+      "sha256": "a5521c5af67b0156643926a3d420ec41ee7b80d6c1dc29deee7a66b8cfcc2f90",
+      "size": 59151,
+      "date": "2026-12-22",
+      "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen, made for a phone too."
+    },
     {
       "version": "1.0.0",
       "api": "14.0",

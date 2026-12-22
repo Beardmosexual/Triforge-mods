@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-22T12:27:17Z",
+  "updated": "2026-12-22T14:25:35Z",
   "mods": [
     {
       "id": "EnhancedInventory",
@@ -14,10 +14,20 @@
         "items",
         "menu"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/banner.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.2.1",
+          "api": "14.0",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/EnhancedInventory-1.2.1.tfmod",
+          "sha256": "3b5d49ce7f5699468f4ea150c812d7ecb01d4d38ebe1ef0be857203e384e2817",
+          "size": 53803,
+          "date": "2026-12-22",
+          "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages. On a phone, touch an item to choose it."
+        },
         {
           "version": "1.2.0",
           "api": "14.0",
@@ -41,10 +51,20 @@
         "cosmetic",
         "graphics"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/banner.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.0.1",
+          "api": "14.0",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/LinkSpriteSwap-1.0.1.tfmod",
+          "sha256": "a5521c5af67b0156643926a3d420ec41ee7b80d6c1dc29deee7a66b8cfcc2f90",
+          "size": 59151,
+          "date": "2026-12-22",
+          "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen, made for a phone too."
+        },
         {
           "version": "1.0.0",
           "api": "14.0",
@@ -133,10 +153,20 @@
         "gameplay",
         "randomizer"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/banner.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.3.1",
+          "api": "14.0",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/Randomizer-1.3.1.tfmod",
+          "sha256": "cfec41c09e3762b0655d908462f896e9273bd7f86e88e34f0b06cda8aeb8ff07",
+          "size": 364876,
+          "date": "2026-12-22",
+          "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed. Its screens are made for a phone too."
+        },
         {
           "version": "1.3.0",
           "api": "14.0",

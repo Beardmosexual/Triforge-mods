@@ -9,10 +9,20 @@
     "gameplay",
     "randomizer"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "1.3.1",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/Randomizer-1.3.1.tfmod",
+      "sha256": "cfec41c09e3762b0655d908462f896e9273bd7f86e88e34f0b06cda8aeb8ff07",
+      "size": 364876,
+      "date": "2026-12-22",
+      "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed. Its screens are made for a phone too."
+    },
     {
       "version": "1.3.0",
       "api": "14.0",

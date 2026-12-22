@@ -10,10 +10,20 @@
     "items",
     "menu"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "1.2.1",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.1/EnhancedInventory-1.2.1.tfmod",
+      "sha256": "3b5d49ce7f5699468f4ea150c812d7ecb01d4d38ebe1ef0be857203e384e2817",
+      "size": 53803,
+      "date": "2026-12-22",
+      "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages. On a phone, touch an item to choose it."
+    },
     {
       "version": "1.2.0",
       "api": "14.0",
