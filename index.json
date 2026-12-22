@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-22T14:25:35Z",
+  "updated": "2026-12-22T17:43:08Z",
   "mods": [
     {
       "id": "EnhancedInventory",
@@ -94,15 +94,27 @@
         "weather",
         "wildlife"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-1.16.0/screenshot-4.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/screenshot-6.png"
       ],
       "versions": [
+        {
+          "version": "2.0.0",
+          "api": "14.0",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.0.0/LivingWorld-2.0.0.tfmod",
+          "sha256": "22ea645eecc464b560028bfbd9522ee6687bad914e53a9fd7b25977ee9fb8651",
+          "size": 6298017,
+          "date": "2026-12-22",
+          "changes": "2.0.0: every animal and every moment of life drawn again and brought to life - over a hundred creatures in the game's own pixel art, each with its own poses and its own ways: the fox sits and listens, the heron stalks and strikes, the squirrel digs and nibbles, the ducklings follow their mother and one is always late. The moments are fewer and richer: 117 instead of 310, two at once at most, with quiet between them. New ones: the doe and her fawn, the chamois of Death Mountain, the village's cat and its dog, a stork on the roofs, and the great stag at first light. The animals come from outside the screen and go back there, walk round what is in their way, and let you come nearer when you stand still. The journal has its own screen: every animal you have met, large and moving, on the ground of its land. And they have voices: the dog, the cat, the ducks, the gulls, the geese and the cranes going over, the skylark, the woodpecker, the stork, the birds of prey and the great stag. What you had written in your journal is kept."
+        },
         {
           "version": "1.16.0",
           "api": "14.0",
