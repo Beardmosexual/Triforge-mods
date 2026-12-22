@@ -1,0 +1,27 @@
+{
+  "id": "Randomizer",
+  "name": "Randomizer",
+  "author": "Lejiww",
+  "owner": "Lejiww",
+  "description": "A randomizer of its own: a new game makes its seed (presets or every setting, a code of 7 items to share) or plays one made before, or a seed of alttpr.com put in the mod's Seeds folder. Each game file keeps its seed.",
+  "license": "MIT",
+  "tags": [
+    "gameplay",
+    "randomizer"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/banner.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.0/Randomizer-1.3.0.tfmod",
+      "sha256": "85e3b83fa1bb4afe0322aa6fa771f1bd4836b6991bab72c385c6fa0476b43f28",
+      "size": 359316,
+      "date": "2026-12-22",
+      "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
+    }
+  ]
+}

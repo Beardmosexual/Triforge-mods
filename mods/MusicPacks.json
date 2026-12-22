@@ -1,0 +1,27 @@
+{
+  "id": "MusicPacks",
+  "name": "Music packs",
+  "author": "Triforge",
+  "owner": "Lejiww",
+  "description": "MSU-1 / MSU Deluxe music packs: drop each pack's folder in the mod's Packs folder (alttp_msu-N.pcm files, or .opuz .flac .ogg .opus .wav .mp3), then play one pack or shuffle the tracks of all of them. Listen to the tracks in the mod's page. Changes of track: a cut as in the game, or a fade of your choice.",
+  "license": "MIT",
+  "tags": [
+    "music",
+    "sound"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.2.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.2.1/banner.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.2.1/MusicPacks-1.2.1.tfmod",
+      "sha256": "d877b4ad6d83dd69b6ec1bd2934fdc0d41bef94f2f8eab1e8e0252b1e2f92d0b",
+      "size": 56106,
+      "date": "2026-12-22",
+      "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
+    }
+  ]
+}

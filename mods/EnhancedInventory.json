@@ -1,0 +1,28 @@
+{
+  "id": "EnhancedInventory",
+  "name": "Enhanced inventory",
+  "author": "Triforge",
+  "owner": "Lejiww",
+  "description": "Start opens a ring of your items around Link: turn it to choose the item for Y (each bottle apart), see your equipment, pendants and crystals; L / R turn to the other mods' inventory pages. Replaces the game's item menu.",
+  "license": "MIT",
+  "tags": [
+    "comfort",
+    "items",
+    "menu"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/banner.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.2.0/EnhancedInventory-1.2.0.tfmod",
+      "sha256": "09c336f31c6a134face51a87e68a96e52178b7e70b7acdcd23c8cc516e8459c5",
+      "size": 52852,
+      "date": "2026-12-22",
+      "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "LinkSpriteSwap",
+  "name": "Link sprite swap",
+  "author": "Triforge",
+  "owner": "Lejiww",
+  "description": "Changes the look of Link. Drop .zspr sprites in the mod's Sprites folder.",
+  "license": "MIT",
+  "tags": [
+    "cosmetic",
+    "graphics"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/banner.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.0/LinkSpriteSwap-1.0.0.tfmod",
+      "sha256": "c3cdf9689b3698d3de966c2bc2724ca74c2196efdceff1173d09d169f2dc5433",
+      "size": 58397,
+      "date": "2026-12-22",
+      "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
+    }
+  ]
+}
