@@ -9,10 +9,20 @@
     "gameplay",
     "randomizer"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.1/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.2/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.2/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "1.3.2",
+      "api": "14.0",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-1.3.2/Randomizer-1.3.2.tfmod",
+      "sha256": "085e34fb8767324fc7cb632c5f1a7c1285946132075071a9032a97fe72e5feed",
+      "size": 378169,
+      "date": "2026-12-23",
+      "changes": "Fixed:\n\n- The boomerangs, the mushroom and the powder, the shovel and the flute no longer take each other's place: once both are found, Y on them in the item menu changes the one in hand. A place already emptied, or not, no longer depends on what Link carries.\n- Heart pieces lying in the world give the seed's item.\n- Shuffled entrances work again: such a seed did not start.\n- A second sword found in a house no longer freezes the game; the tablets give any item without trouble.\n- Keys, maps and compasses of another dungeon are no longer lost when a fairy, the Magic Bat or another player gives them.\n- Retro: what is bought or chosen with the Pegasus Boots on is no longer lost; each shop sells its own goods with shuffled entrances too.\n- A second sword, shield or mail gives what the difficulty allows, a completionist seed counts every place, and the seeds of alttpr.com that cannot be played say why.\n\nA game already started goes on; heart pieces taken with 1.3.1 or before are not given back: better start it again."
+    },
     {
       "version": "1.3.1",
       "api": "14.0",
