@@ -3,9 +3,10 @@
 The catalogue of mods for [Triforge](https://github.com/Lejiww/Triforge). The Triforge launcher reads it to fill its
 **Browse** page: players find a mod there, read about it and install it.
 
-> [!IMPORTANT]
-> **Fan-made, and nothing to do with Nintendo.** Neither Triforge, nor this catalogue, nor its mods are made, approved, sponsored
-> or supported by Nintendo.
+> [!CAUTION]
+> ## Fan-made. Nothing to do with Nintendo. No copyrighted content.
+> **Triforge, this catalogue and its mods are made by fans, for free.** They are not made, approved, sponsored or supported by
+> Nintendo, nor linked to it in any way.
 >
 > **Nothing under someone else's copyright is accepted here**: no ROM, nothing taken out of the game (graphics, music, sounds,
 > maps, texts), nothing from another game, and no picture, music or code you have no right to share. A pull request that holds any
