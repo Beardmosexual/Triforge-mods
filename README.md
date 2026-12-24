@@ -5,7 +5,7 @@ The catalogue of mods for [Triforge](https://github.com/Lejiww/Triforge). The Tr
 
 > [!CAUTION]
 > ## Fan-made. Nothing to do with Nintendo. No copyrighted content.
-> **Triforge, this catalogue and its mods are made by fans, for free.** They are not made, approved, sponsored or supported by
+> **Triforge and this catalogue are made by one fan, for free; each mod is made by its author.** None of it is made, approved, sponsored or supported by
 > Nintendo, nor linked to it in any way.
 >
 > **Nothing under someone else's copyright is accepted here**: no ROM, nothing taken out of the game (graphics, music, sounds,
