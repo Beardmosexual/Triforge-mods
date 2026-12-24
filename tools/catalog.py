@@ -36,7 +36,7 @@ MAX_PICTURE = 4 * 1024 * 1024            # what the launcher reads of a picture
 PICTURE_TYPES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 FORBIDDEN_EXTENSIONS = (".sfc", ".smc", ".swc", ".fig")
 FORBIDDEN_NAMES = ("zelda3_assets.dat", "zelda3.sfc")
-GAME_TITLES = (b"THE LEGEND OF ZELDA", b"ZELDANODENSETSU")   # what the game's ROM calls itself, at 0x7FC0
+GAME_TITLES = (b"THE LEGEND OF ZELDA", b"LA LEGENDE DE ZELDA", b"ZELDANODENSETSU")   # what the game's ROM calls itself, at 0x7FC0
 GAME_DATA = b"Zelda3_v0"                                     # how the game's data begins
 TEXT_LIMITS = {"name": 80, "author": 80, "description": 4000, "license": 80, "changes": 8000, "website": 400}
 
