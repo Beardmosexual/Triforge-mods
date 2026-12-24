@@ -1,23 +1,43 @@
 # Publishing a mod in the catalogue
 
+> [!CAUTION]
+> ## No copyrighted content. None.
+> **A mod that holds anything belonging to Nintendo, to another game, or to anyone who did not allow it is refused.** If it is
+> noticed later, the mod is taken out of the catalogue. There is no exception for a small file, a changed one, an old game, or a
+> "free" download found on the web.
+
 You need a GitHub account. That is all: no server, no release of your own, nothing to compute by hand.
 
-## The rules
+## What a mod may hold
+
+| Refused, always | Accepted |
+|---|---|
+| A ROM, whole, in part or patched; a patch that holds pieces of the game | Your own code |
+| Anything taken out of *A Link to the Past*: graphics, music, sounds, maps, texts, `zelda3_assets.dat`, a save | Pictures, music, sounds and texts you made yourself |
+| The same, recolored, resized, converted, or traced over | Work by others whose license lets you share it (CC0, CC BY, MIT, OFL...), **with its author, its source and its license written in a `CREDITS.txt` of the package** |
+| Anything taken out of another game, a film or a series | Changes made to the game **through Triforge's API**, while it runs on the player's own copy |
+| Commercial music, covers and remixes of the game's music included, unless you hold the rights | |
+| Pictures, fonts or sounds "found on the web", with no license that lets you share them | |
+
+- **Does your mod need such a file?** Then it asks the player for theirs: an empty folder where they put it, and a line in the
+  description that says so. Never a link to download it.
+- **Screenshots** of your mod being played are accepted on its page: they show what the mod does.
+- **In doubt, leave it out**, or ask first in an [issue](https://github.com/Lejiww/Triforge-mods/issues).
+- **You answer for what you publish.** By opening a pull request, you say that everything in the package is yours or that you have
+  the right to share it. The automatic check knows a ROM and the game's data; it cannot recognise a picture or a music, so each
+  pull request is also looked at before it is merged.
+
+## The other rules
 
 - **Your id is yours once published.** The GitHub account that first publishes an id owns it: later versions of that
   id are accepted only from the same account. Choose the id your mod's code uses: it cannot change later.
 - **A version is never replaced.** Once a version is in the catalogue it stays as it is: players in a
   multiplayer game may need that exact version. To fix something, raise the version number in your mod and publish
-  the new version.
-- **Nothing of the game in a mod.** A mod never ships *A Link to the Past*, its ROM (patched or not), or anything taken
-  out of it (graphics, music, sounds, maps, text, `zelda3_assets.dat`), even changed. Every player uses their own copy of
-  the game. A package that holds any is refused.
-- **Nothing under someone else's copyright.** No file of another game, no commercial music, no picture found on the web.
-  Your mod is your own work, or work whose license lets you share it: then its author and its license are written in a file
-  of the package (`CREDITS.txt`). You answer for what you publish.
-- **A mod that breaks these rules is taken out of the catalogue**, whenever it is noticed.
-- A mod is a program that runs on players' computers. A mod made to harm them, to spy on them or to mislead them is
-  removed from the catalogue.
+  the new version. Only a mod that breaks the rules is taken out.
+- **No harm.** A mod is a program that runs on players' computers. A mod made to harm them, to spy on them or to
+  mislead them is taken out of the catalogue.
+- **Say what is true.** The description says what the mod does, and if it goes on the Internet. A mod is never presented as made
+  or approved by Nintendo.
 
 ## Step by step
 
