@@ -6,14 +6,16 @@ You need a GitHub account. That is all: no server, no release of your own, nothi
 
 - **Your id is yours once published.** The GitHub account that first publishes an id owns it: later versions of that
   id are accepted only from the same account. Choose the id your mod's code uses: it cannot change later.
-- **A version is never replaced.** Once a version is in the catalogue it stays, as it is, for good: players in a
+- **A version is never replaced.** Once a version is in the catalogue it stays as it is: players in a
   multiplayer game may need that exact version. To fix something, raise the version number in your mod and publish
   the new version.
-- **No ROM and no game data in a mod.** A mod never ships *A Link to the Past*, its ROM, or anything taken out of it
-  (graphics, music, text, `zelda3_assets.dat`). Every player uses their own copy of the game. A package that holds
-  any is refused.
-- **Only what you may share.** Your mod is your own work, or work you have the right to publish, under the license
-  you name.
+- **Nothing of the game in a mod.** A mod never ships *A Link to the Past*, its ROM (patched or not), or anything taken
+  out of it (graphics, music, sounds, maps, text, `zelda3_assets.dat`), even changed. Every player uses their own copy of
+  the game. A package that holds any is refused.
+- **Nothing under someone else's copyright.** No file of another game, no commercial music, no picture found on the web.
+  Your mod is your own work, or work whose license lets you share it: then its author and its license are written in a file
+  of the package (`CREDITS.txt`). You answer for what you publish.
+- **A mod that breaks these rules is taken out of the catalogue**, whenever it is noticed.
 - A mod is a program that runs on players' computers. A mod made to harm them, to spy on them or to mislead them is
   removed from the catalogue.
 

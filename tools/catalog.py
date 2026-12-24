@@ -36,6 +36,8 @@ MAX_PICTURE = 4 * 1024 * 1024            # what the launcher reads of a picture
 PICTURE_TYPES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 FORBIDDEN_EXTENSIONS = (".sfc", ".smc", ".swc", ".fig")
 FORBIDDEN_NAMES = ("zelda3_assets.dat", "zelda3.sfc")
+GAME_TITLES = (b"THE LEGEND OF ZELDA", b"ZELDANODENSETSU")   # what the game's ROM calls itself, at 0x7FC0
+GAME_DATA = b"Zelda3_v0"                                     # how the game's data begins
 TEXT_LIMITS = {"name": 80, "author": 80, "description": 4000, "license": 80, "changes": 8000, "website": 400}
 
 
@@ -50,6 +52,11 @@ def version_key(text):
 def version_text(text):
     """A version written with its three numbers ("1.2" is "1.2.0")."""
     return ".".join(str(n) for n in version_key(text))
+
+
+def is_game_file(content):
+    """Whether a file is a ROM of the game (with or without a copier's header) or the data made from one, whatever its name."""
+    return content.startswith(GAME_DATA) or any(content[at:at + 21].startswith(GAME_TITLES) for at in (0x7FC0, 0x81C0))
 
 
 def entry_files(root):
@@ -228,6 +235,8 @@ def read_package(data):
                 problems.append('its file "%s" cannot be read (%s)' % (name, e))
                 return package, problems
             left -= len(content)
+            if is_game_file(content):
+                return package, ['it holds a ROM or the game\'s data ("%s"): a mod never ships them' % name]
             if hashlib.sha256(content).hexdigest() != str(listed).lower():
                 problems.append('its file "%s" is not the one its mod.json lists' % name)
                 return package, problems
