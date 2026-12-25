@@ -59,14 +59,22 @@ It runs the same checks as the pull request and says what is wrong in plain word
 
 ### 3. Propose it
 
-On GitHub, in this repository:
+You upload your file to your own copy of this repository (a *fork*), then ask for it to be added here. Uploading
+straight here does not work: GitHub answers *"Uploads are disabled. File uploads require push access to this
+repository."*
 
-1. Open the folder [`incoming`](incoming), then **Add file** > **Upload files**.
-2. Drop your `.tfmod` there.
-3. Choose **Create a new branch for this commit and start a pull request**, then **Propose changes** and
+1. Make your copy: **[Fork](https://github.com/Lejiww/Triforge-mods/fork)**, at the top right of this page, then
+   **Create fork**. You land on `github.com/YOUR-NAME/Triforge-mods`.
+2. **In your copy**, open the folder `incoming`, then **Add file** > **Upload files**.
+3. Drop your `.tfmod` there, keep **Commit directly to the `main` branch**, then **Commit changes**.
+4. Go back to the first page of your copy: **Contribute** > **Open pull request**, fill in the few lines asked, then
    **Create pull request**.
 
-(GitHub makes a copy of the repository under your account for this the first time: that is expected.)
+For your next mod or version, the copy is already there: press **Sync fork** on its first page (if GitHub offers to
+discard your old commits, accept: what was merged is already here), then go on from step 2.
+
+GitHub's page takes files up to 25 MB. A bigger package goes with git or GitHub Desktop: clone your copy, put the file
+in `incoming`, commit, push, then step 4.
 
 One pull request may hold several packages. It may hold nothing else: every other file of the catalogue is written
 by the catalogue itself.
@@ -74,7 +82,7 @@ by the catalogue itself.
 ### 4. The check, then the merge
 
 The check runs by itself on the pull request and says what it refuses. Correct your mod, build the package again and
-upload it to the same pull request (delete the old file from it).
+upload it to `incoming` in your copy, in place of the old one: the pull request follows by itself.
 
 When the pull request is merged, the catalogue publishes the package by itself: it becomes a release of this
 repository, at an address that never changes, and the mod appears in every launcher's **Browse** page within a few
