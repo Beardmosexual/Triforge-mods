@@ -1,0 +1,36 @@
+{
+  "id": "Cheats",
+  "name": "Cheats",
+  "author": "Crono",
+  "owner": "rages4calm",
+  "description": "A cheat menu you open while you play (K, or the left trigger). Never get hurt, endless magic, bombs, arrows, rupees and keys, walk through walls, run faster, beat enemies in one hit, choose every item, bottle, heart, pendant and crystal, and travel to any dungeon or town of both worlds. Everything is off until you turn it on. It is made so the story still works when you take items early: people stay where they should be, and no gift of the story replaces a better one. What you give yourself is kept when you save. Playing online, only the host can cheat unless they allow everyone.",
+  "website": "https://github.com/rages4calm/Triforge-Cheats",
+  "license": "MIT",
+  "tags": [
+    "accessibility",
+    "cheats",
+    "items",
+    "menu",
+    "travel"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-4.png"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/Cheats-1.1.0.tfmod",
+      "sha256": "3da3febb01210d212acbd028a2844f7521e19ceaf1f00210d2886535bb9e8eca",
+      "size": 1226094,
+      "date": "2026-12-25",
+      "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
+    }
+  ]
+}
