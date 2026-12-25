@@ -1,0 +1,26 @@
+{
+  "id": "KeepTheShovel",
+  "name": "Keep the Shovel",
+  "author": "Ficus117",
+  "owner": "Ficus117",
+  "description": "The flute no longer takes the shovel away: once you have the flute, the shovel is an item of its own in the item menu. As on the Game Boy Advance, it also digs up and down and now and then finds rupees and hearts; you choose how often. Works in games already started.",
+  "license": "MIT",
+  "tags": [
+    "comfort",
+    "items"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.0/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/KeepTheShovel-1.1.0/KeepTheShovel-1.1.0.tfmod",
+      "sha256": "5744e3554ffdbb5040e247bd8b60b35967c8513d3acb7b5b7dd5aff7e68461a0",
+      "size": 17723,
+      "date": "2026-12-25",
+      "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
+    }
+  ]
+}
