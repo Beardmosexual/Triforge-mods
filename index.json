@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25T14:34:20Z",
+  "updated": "2026-12-25T14:34:55Z",
   "mods": [
     {
       "id": "Cheats",
@@ -251,6 +251,48 @@
           "size": 56106,
           "date": "2026-12-22",
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
+        }
+      ]
+    },
+    {
+      "id": "OpenDungeons",
+      "name": "Beardmo's Open Dungeons",
+      "author": "Beardmo",
+      "owner": "Beardmosexual",
+      "description": "Walk through dungeons, caves and houses with no screen transitions. Boss rooms, stairs and ways outdoors still change screens.\n\nROOMS\n- Rooms stay black until you reach them, then fade in.\n- Enemies wait until you enter their room.\n- Pits show the real floor below, with its enemies.\n\nLIGHTING\n- Light spills through doorways, and walls, objects and enemies cast shadows.\n- Your lantern works everywhere.\n- Weapons, magic, fire and explosions light up the room.\n\nEvery effect has its own switch in the options.",
+      "license": "MIT",
+      "tags": [
+        "dungeons",
+        "graphics",
+        "lighting",
+        "no transitions"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/banner.webp",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-1.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-2.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-3.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-4.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-5.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-6.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-7.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-8.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-9.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-10.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-11.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-12.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.5.2",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/OpenDungeons-1.5.2.tfmod",
+          "sha256": "c354136a7d68e8296b6af6e58c5508d81fe20f11d42e39c0c762f5c08cf7d3e0",
+          "size": 19274601,
+          "date": "2026-12-25",
+          "changes": "1.5.2: pits show the floor below, first release."
         }
       ]
     },
