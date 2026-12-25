@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25T14:33:36Z",
+  "updated": "2026-12-25T14:34:20Z",
   "mods": [
     {
       "id": "Cheats",
@@ -110,6 +110,33 @@
           "size": 57668,
           "date": "2026-12-25",
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
+        }
+      ]
+    },
+    {
+      "id": "KeybindManager",
+      "name": "Keybind Manager",
+      "author": "Ficus117",
+      "owner": "Ficus117",
+      "description": "One table for every action: swing, dash, read, lift, grab... each with its own key or mouse button and its own controller button, your mods' keys too. One button can do several things by what Link faces. Shows which ones clash. On Android, a controller's extra buttons (Home, Back) can be used.",
+      "website": "https://github.com/Ficus117/TriforgeKeybinder",
+      "license": "MIT",
+      "tags": [
+        "controller",
+        "controls"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.2/icon.png",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.4.2",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/KeybindManager-0.4.2/KeybindManager-0.4.2.tfmod",
+          "sha256": "0dab48061e75f517c993886115719cbf905f167c98deab64e7ab2442d2226db2",
+          "size": 63365,
+          "date": "2026-12-25",
+          "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ]
     },
