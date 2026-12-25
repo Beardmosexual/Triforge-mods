@@ -1,0 +1,27 @@
+{
+  "id": "ItemMapChecklist",
+  "name": "Item Map and Checklist",
+  "author": "Ficus117",
+  "owner": "Ficus117",
+  "description": "Marks on the world map the heart pieces, heart containers, items and upgrades you can reach now, and ticks them off in a checklist.",
+  "license": "MIT",
+  "tags": [
+    "checklist",
+    "map",
+    "tracker"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.0/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.0/ItemMapChecklist-1.1.0.tfmod",
+      "sha256": "e492ef3ce27c696dd2ad003cffd3cebc7ad54b8eac4a9cbb44aca59bfd109ec0",
+      "size": 57668,
+      "date": "2026-12-25",
+      "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
+    }
+  ]
+}
