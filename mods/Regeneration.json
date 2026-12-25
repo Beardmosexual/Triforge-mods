@@ -1,0 +1,27 @@
+{
+  "id": "Regeneration",
+  "name": "Regeneration",
+  "author": "IRDC",
+  "owner": "IRRDC",
+  "description": "Making Link's life a litte bit easier. Hearts and magic will regenerate with time. Also visiting Link's home will completely heal him.",
+  "license": "GPL-3.0",
+  "tags": [
+    "comfort",
+    "difficulty",
+    "gameplay"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.1/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.1/Regeneration-1.0.1.tfmod",
+      "sha256": "ee214350cb948d4b4cdbed6bffbfd8a5b1875f0b4a10991479ea41f69d56578a",
+      "size": 10392,
+      "date": "2026-12-25",
+      "changes": "First release."
+    }
+  ]
+}
