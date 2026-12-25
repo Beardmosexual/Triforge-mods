@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-25T17:18:21Z",
+  "updated": "2026-12-25T17:31:24Z",
   "mods": [
     {
       "id": "Cheats",
@@ -267,23 +267,33 @@
         "lighting",
         "no transitions"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/banner.webp",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/banner.webp",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-1.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-2.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-3.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-4.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-5.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-6.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-7.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-8.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-9.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-10.jpg",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-11.jpg",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.2/screenshot-12.jpg"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-1.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-2.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-3.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-4.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-5.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-6.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-7.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-8.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-9.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-10.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-11.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/screenshot-12.jpg"
       ],
       "versions": [
+        {
+          "version": "1.5.6",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-1.5.6/OpenDungeons-1.5.6.tfmod",
+          "sha256": "4885e857a1ca9f6fffad1c6c65eff2c493e6aa7660ca229b01be410c016e84a7",
+          "size": 19284047,
+          "date": "2026-12-25",
+          "changes": "1.5.6: works with the Randomizer (start a new file for it). Doors that were open but blocked can be walked through (Mad Batter cave, Hyrule Castle's hall). A pit puts Link back at the last doorway. Key doors no longer open by themselves or stay shut on one side. The view follows Link after stairs."
+        },
         {
           "version": "1.5.2",
           "api": "14.3",
