@@ -88,7 +88,8 @@ The package is only read as data. Nothing in it is ever run.
 ## What the catalogue writes
 
 `.github/workflows/publish.yml` runs after each merge: `tools/publish.py` (the releases and the entries),
-`tools/validate.py --entries`, `tools/build_index.py`.
+`tools/validate.py --entries`, `tools/downloads.py`, `tools/build_index.py`. `.github/workflows/downloads.yml` runs the last
+two every day.
 
 `mods/<Id>.json`:
 
@@ -102,7 +103,11 @@ The package is only read as data. Nothing in it is ever run.
 A version: `version`, `api`, `dependencies` (from its `mod.json`), `url` (its `.tfmod` in its release), `sha256`,
 `size`, `date` (the day it was published), `changes`.
 
-`index.json`: `{ "format": 1, "updated": "<time>", "mods": [ ...every entry... ] }`: the one file the launcher reads.
+`downloads.json`: how many times each mod was downloaded, all its versions together: the number GitHub keeps for each file of
+a release. Who downloads is not known, to us either.
+
+`index.json`: `{ "format": 1, "updated": "<time>", "mods": [ ...every entry, with its "downloads"... ] }`: the one file the
+launcher reads.
 
 For the maintainers: the `Publish` workflow pushes to `main` with the repository's own token, so a rule protecting
 `main` must let GitHub Actions push.

@@ -4,8 +4,8 @@
     python tools/build_index.py [--root <catalogue folder>] [--check]
 
 index.json = { "format": 1, "updated": "<UTC time>", "mods": [ ...every entry, sorted by id... ] }
-Each version list is sorted newest first. "updated" only changes when the mods do, so building twice gives the same
-file. With --check nothing is written: the exit code is 1 when index.json is not up to date.
+Each version list is sorted newest first, and each entry has its number of downloads when downloads.json tells it
+(tools/downloads.py). "updated" only changes when something else does, so building twice gives the same file. With --check nothing is written: the exit code is 1 when index.json is not up to date.
 
 Python 3, standard library only.
 """
@@ -19,8 +19,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import catalog  # noqa: E402
 
 
+def downloads(root):
+    """The downloads counted for each mod; none when they are not known: the catalogue goes without them."""
+    try:
+        with open(os.path.join(root, "downloads.json"), encoding="utf-8") as f:
+            said = json.load(f)
+    except (ValueError, OSError):
+        return {}
+    return {k: n for k, n in said.items() if type(n) is int and n >= 0} if isinstance(said, dict) else {}
+
+
 def build(root):
     mods = []
+    counted = downloads(root)
     for path in catalog.entry_files(root):
         try:
             entry = catalog.read_entry(path)
@@ -32,6 +43,8 @@ def build(root):
                 entry["versions"] = sorted(versions, key=lambda v: catalog.version_key(v["version"]), reverse=True)
             except (KeyError, TypeError, ValueError):
                 raise SystemExit("%s: a version is not well formed (run tools/validate.py)" % os.path.relpath(path, root))
+        if entry.get("id") in counted:
+            entry["downloads"] = counted[entry["id"]]
         mods.append(entry)
     return mods
 
