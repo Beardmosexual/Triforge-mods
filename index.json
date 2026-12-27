@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-27T16:33:13Z",
+  "updated": "2026-12-27T17:49:49Z",
   "mods": [
     {
       "id": "Cheats",
@@ -111,16 +111,26 @@
         "rpg",
         "tower"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-5.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/screenshot-5.png"
       ],
       "versions": [
+        {
+          "version": "0.9.2",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.2/HyruleBelow-0.9.2.tfmod",
+          "sha256": "fd5b80474e4d0e4744b0d4fdd9f3980c7041f095c4d404409add5e0f793d2196",
+          "size": 2987499,
+          "date": "2026-12-27",
+          "changes": "0.9.2 (beta)\n\n- Works with Beardmo's Open Dungeons on (tried with 2.0.17). Before, the first stairs led out of the tower and Link never landed after a pit.\n\n0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
+        },
         {
           "version": "0.9.1",
           "api": "14.4",
