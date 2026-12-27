@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-26T18:31:15Z",
+  "updated": "2026-12-27T00:01:04Z",
   "mods": [
     {
       "id": "Cheats",
@@ -523,18 +523,28 @@
     {
       "id": "Regeneration",
       "name": "Regeneration",
-      "author": "IRDC",
+      "author": "IRRDC",
       "owner": "IRRDC",
-      "description": "Making Link's life a litte bit easier. Hearts and magic will regenerate with time. Also visiting Link's home will completely heal him.",
-      "license": "GPL-3.0",
+      "description": "Making Link's life a litte bit easier. Hearts and magic will regenerate with time. Also visiting Link's home will completely heal him. Regeneration speed can be configured in the options or turned off completely.",
+      "license": "MIT",
       "tags": [
         "comfort",
         "difficulty",
         "gameplay"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.1/icon.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.2/icon.png",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.0.2",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Regeneration-1.0.2/Regeneration-1.0.2.tfmod",
+          "sha256": "6230dee06442a9eebc2d1790f3867de3e0e392d1d16331d9dbfab6623ff1faec",
+          "size": 12128,
+          "date": "2026-12-27",
+          "changes": "Added a settings menu and different regeneration speeds."
+        },
         {
           "version": "1.0.1",
           "api": "14.3",
