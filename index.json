@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-27T14:40:56Z",
+  "updated": "2026-12-27T16:06:53Z",
   "mods": [
     {
       "id": "Cheats",
@@ -93,6 +93,43 @@
           "size": 52852,
           "date": "2026-12-22",
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
+        }
+      ]
+    },
+    {
+      "id": "HyruleBelow",
+      "name": "Hyrule Below",
+      "author": "Crono",
+      "owner": "rages4calm",
+      "description": "Beta. Climb a tower of 100 floors that is new every time, with the real Hyrule far below you. Bosses, levels, riddles and gardens. Start a new game file to choose it; your adventure stays as it is.",
+      "website": "https://github.com/rages4calm/Triforge-Hyrule-Below",
+      "license": "MIT",
+      "tags": [
+        "bosses",
+        "new game mode",
+        "roguelike",
+        "rpg",
+        "tower"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/screenshot-5.png"
+      ],
+      "versions": [
+        {
+          "version": "0.9.1",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.9.1/HyruleBelow-0.9.1.tfmod",
+          "sha256": "05cfaa642205baa23f9018881d83f41becc37181acec38db583ec5ae0ff98a51",
+          "size": 2986659,
+          "date": "2026-12-27",
+          "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ]
     },
