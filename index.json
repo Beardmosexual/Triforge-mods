@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "updated": "2026-12-27T14:40:22Z",
+  "updated": "2026-12-27T14:40:56Z",
   "mods": [
     {
       "id": "Cheats",
       "name": "Cheats",
       "author": "Crono",
       "owner": "rages4calm",
-      "description": "A cheat menu you open while you play (K, or the left trigger). Never get hurt, endless magic, bombs, arrows, rupees and keys, walk through walls, run faster, beat enemies in one hit, choose every item, bottle, heart, pendant and crystal, and travel to any dungeon or town of both worlds. Everything is off until you turn it on. It is made so the story still works when you take items early: people stay where they should be, and no gift of the story replaces a better one. What you give yourself is kept when you save. Playing online, only the host can cheat unless they allow everyone.",
+      "description": "A cheat menu you open while you play (K, or the left trigger). Never get hurt, endless magic, bombs, arrows, rupees and keys, walk through walls, run faster, beat enemies in one hit, choose every item, bottle, heart, pendant and crystal, and travel to any dungeon or town of both worlds. Everything is off until you turn it on. It is made so the story still works when you take items early: people stay where they should be, and no gift of the story replaces a better one. What you give yourself is kept when you save. Playing online, only the host can cheat unless they allow everyone. In Hyrule Below, the tower of a hundred floors, the cheats take a rest: enjoy the climb!",
       "website": "https://github.com/rages4calm/Triforge-Cheats",
       "license": "MIT",
       "tags": [
@@ -17,15 +17,25 @@
         "menu",
         "travel"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.1.0/screenshot-4.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/screenshot-4.png"
       ],
       "versions": [
+        {
+          "version": "1.2.0",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Cheats-1.2.0/Cheats-1.2.0.tfmod",
+          "sha256": "e4a687499f3808989c19eda1fe8dff10366319a2daf42a455868c9f4ccdef42a",
+          "size": 1226920,
+          "date": "2026-12-27",
+          "changes": "1.2.0\n\n- In Hyrule Below, the tower of a hundred floors, the cheats take a rest: enjoy the climb! What you had turned on goes off as you start, and is back when you leave.\n- Fixed: a save state made while \"Walk through walls\" was on left the walls open, even after you had turned it off.\n- The rest is as before, and what you chose stays."
+        },
         {
           "version": "1.1.0",
           "api": "14.3",
