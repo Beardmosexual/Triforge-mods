@@ -3,16 +3,26 @@
   "name": "Link sprite swap",
   "author": "Triforge",
   "owner": "Lejiww",
-  "description": "Changes the look of Link. Drop .zspr sprites in the mod's Sprites folder.",
+  "description": "Changes the look of Link: choose among the sprites of alttpr.com, or add your own .zspr files.",
   "license": "MIT",
   "tags": [
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.0.1/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.1.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.1.0/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "1.1.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.1.0/LinkSpriteSwap-1.1.0.tfmod",
+      "sha256": "499f64fa017d3c23862e4f5eab8a5ad20540a2cae2faf58f1347322367349cbe",
+      "size": 70960,
+      "date": "2026-12-28",
+      "changes": "The sprites of alttpr.com, more than 500, in the mod's own screen: choose one and Link wears it (the game asks before it uses the Internet). Sprite files (.zspr) are added and deleted there too, and the screen is made for phones."
+    },
     {
       "version": "1.0.1",
       "api": "14.0",

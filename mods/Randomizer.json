@@ -3,7 +3,7 @@
   "name": "Randomizer",
   "author": "Lejiww",
   "owner": "Lejiww",
-  "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or online with others.\n\nTHIS IS A BETA\nVersion 2.0 is new and very large. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-mods/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included, or make one with friends on Triforge's own server. The mod asks before it goes on the Internet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter).\n- Hearts, menu speed, colours, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
+  "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or online with others.\n\nTHIS IS A BETA\nVersion 2.0 is new and very large. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-mods/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- The games of Archipelago's beta (A Link to the Past Beta, by Alchav) open as well, alone or online: the bosses' prizes anywhere, key rings, weapons and enemies that change, rooms of puzzles mixed.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included, or make one with friends on Triforge's own server. The mod asks before it goes on the Internet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter).\n- Hearts, menu speed, colours, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
   "website": "https://github.com/Lejiww/Triforge-mods/blob/main/RANDOMIZER.md",
   "license": "MIT",
   "tags": [
@@ -13,10 +13,20 @@
     "multiplayer",
     "randomizer"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.3/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.0.3/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.0/banner.png",
   "screenshots": [],
   "versions": [
+    {
+      "version": "2.1.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.0/Randomizer-2.1.0.tfmod",
+      "sha256": "ca6bc5a88db3fbead423585063abb6a15c615ee5d8c5368b976a4791fb903b8f",
+      "size": 1543538,
+      "date": "2026-12-28",
+      "changes": "2.1.0 (beta): the seeds of Archipelago's beta, \"A Link to the Past Beta\" (asked by Greengamer077).\n\n- Open its .aplttpbeta file, or the .zip of the whole game, as any other seed. Online too.\n- Any item can be a dungeon's prize, and the pendants and crystals can be anywhere.\n- Key rings: every small key of a dungeon in one item.\n- Its mixed damages, its mixed puzzles, its goal of a number of dungeons.\n- Other mods can read the tracker's places and what you saw there (for Item Map and Checklist, by Ficus117).\n- The tracker no longer forgets what you found when the automatic save or a quick save is taken up again (reported by Doenbo). What it had forgotten comes back, but what people gave you.\n\nNew in 2.0.3: the tracker keeps every way into a dungeon (asked by DrDiabetus).\n\nNew in 2.0.2: the mountain is offered as a starting place only once you have helped the old man home, with or without the mirror.\n\nNew in 2.0: the randomizers of alttpr.com and Archipelago, both in Triforge."
+    },
     {
       "version": "2.0.3",
       "api": "14.4",
