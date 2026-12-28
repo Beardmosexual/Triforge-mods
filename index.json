@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28T17:54:41Z",
+  "updated": "2026-12-28T19:24:05Z",
   "mods": [
     {
       "id": "Cheats",
@@ -47,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 709
+      "downloads": 721
     },
     {
       "id": "EnhancedInventory",
@@ -96,7 +96,7 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 1550
+      "downloads": 1569
     },
     {
       "id": "HyruleBelow",
@@ -184,7 +184,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 297
+      "downloads": 313
     },
     {
       "id": "ItemMapChecklist",
@@ -241,7 +241,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 1133
+      "downloads": 1152
     },
     {
       "id": "KeepTheShovel",
@@ -287,7 +287,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 638
+      "downloads": 644
     },
     {
       "id": "KeybindManager",
@@ -396,7 +396,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 1190
+      "downloads": 1233
     },
     {
       "id": "LivingWorld",
@@ -487,7 +487,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 3036
+      "downloads": 3086
     },
     {
       "id": "MusicPacks",
@@ -515,7 +515,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 1186
+      "downloads": 1200
     },
     {
       "id": "OpenDungeons",
@@ -648,15 +648,15 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 1872
+      "downloads": 1925
     },
     {
       "id": "Randomizer",
       "name": "Randomizer",
       "author": "Lejiww",
       "owner": "Lejiww",
-      "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or online with others.\n\nTHIS IS A BETA\nVersion 2.0 is new and very large. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-mods/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- The games of Archipelago's beta (A Link to the Past Beta, by Alchav) open as well, alone or online: the bosses' prizes anywhere, key rings, weapons and enemies that change, rooms of puzzles mixed.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included, or make one with friends on Triforge's own server. The mod asks before it goes on the Internet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter).\n- Hearts, menu speed, colours, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
-      "website": "https://github.com/Lejiww/Triforge-mods/blob/main/RANDOMIZER.md",
+      "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or online with others.\n\nTHIS IS A BETA\nThis version is large and still young. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-mods/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- The games of Archipelago's beta (A Link to the Past Beta, by Alchav) open as well, alone or online: the bosses' prizes anywhere, key rings, weapons and enemies that change, rooms of puzzles mixed.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included, or make one with friends on Triforge's own server. The mod asks before it goes on the Internet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter).\n- Hearts, menu speed, colors, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
+      "website": "https://github.com/Lejiww/Triforge-Randomizer",
       "license": "MIT",
       "tags": [
         "archipelago",
@@ -665,10 +665,27 @@
         "multiplayer",
         "randomizer"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.0/banner.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/screenshot-6.png"
+      ],
       "versions": [
+        {
+          "version": "2.1.1",
+          "api": "14.19",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.1.1/Randomizer-2.1.1.tfmod",
+          "sha256": "81e9c5fd89aed64fcc864874972baa23c2479aa4592492f43680efd3d6b19165",
+          "size": 2108518,
+          "date": "2026-12-28",
+          "changes": "2.1.1 (beta): a seed stays whole when it is played with Open Dungeons. When Trinexx or Kholdstare guards another dungeon, loading a save after a walk in its large rooms brought back the game's own bosses, entrances and medallions: Turtle Rock showed Bombos and opened with Quake (reported by Azzco).\n\nL and R change the item in hand again in the seeds whose spoiler is hidden, races and \"Spoilers: Disabled\" (reported by NeoSephiroth). A race that really does without the quick swap now says so.\n\nThe whole mod was then read again. Corrected as well, games already started included:\n\n- The night of rain no longer comes back after the uncle's gift, in inverted seeds and in games of several worlds.\n- Inverted: the frog stays with Link when he comes out of a house or a cave.\n- Archipelago without a sword: the medallions work wherever there is a Freezor, and against Kholdstare.\n- The tracker's map no longer misses the caves when only the dungeons' doors are shuffled.\n- What was collected for another player in your shops is no longer on sale.\n- The bees that a Customizer seed hides among the enemies' prizes do come.\n- A server of Archipelago that stops answering is noticed, and joined again.\n- A damaged file no longer keeps the mod from starting, nor the other seeds from being read.\n- Archipelago's seeds can be made too on a phone, a Mac or a Linux set in Swedish, Norwegian, Finnish and a few other languages.\n- Typing a name: Enter keeps it, B leaves, X erases a letter, Y pastes. Back stops a seed that is being made.\n- Some sentences of the characters were reworded, and many spelling mistakes corrected.\n\nThe mod's code is now public: https://github.com/Lejiww/Triforge-Randomizer\n\nNew in 2.1.0: the seeds of Archipelago's beta, \"A Link to the Past Beta\" (asked by Greengamer077): open its .aplttpbeta file, or the .zip of the whole game, alone or online."
+        },
         {
           "version": "2.1.0",
           "api": "14.19",
@@ -750,7 +767,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 995
+      "downloads": 1022
     },
     {
       "id": "Regeneration",
@@ -788,7 +805,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 558
+      "downloads": 562
     },
     {
       "id": "SongsOfHyrule",
@@ -834,7 +851,7 @@
           "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
         }
       ],
-      "downloads": 67
+      "downloads": 72
     },
     {
       "id": "StartMenuBelow",
