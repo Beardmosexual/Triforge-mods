@@ -3,7 +3,7 @@
   "name": "Item Map and Checklist",
   "author": "Ficus117",
   "owner": "Ficus117",
-  "description": "Shows on the world map the hearts, items and upgrades you can reach now, and keeps a checklist of all 78.\n\nON THE MAP\n- Marks in both worlds for what you can get with what Link has. A mark leaves once you have the thing, and new ones appear as your items open the way.\n- A small key at the corner counts what is in reach.\n- What you cannot reach yet stays hidden, so nothing is given away. You can show it in grey if you want the help.\n\nIN THE CHECKLIST (T, or a click of the left stick)\n- 24 heart pieces, 11 heart containers, 29 items and 14 upgrades, each with its place, and a tip for many of them.\n- Show locked items to see what each one still needs. Hide collected items to see only what is left.\n\nA card also tells you when something new comes in reach. Each kind of mark, the cards and the keys can be changed in Options > Mods.\n\nGOOD TO KNOW\n- For the original game. With the Randomizer, use its own tracker: this mod only knows the original places.\n- \"In reach\" follows the usual route without glitches. It does not check that you have the bombs or rupees a place asks for.\n- It only reads your game file and never changes your progress.",
+  "description": "Shows on the world map the hearts, items and upgrades you can reach now, and keeps a checklist of all 78.\n\nON THE MAP\n- Marks in both worlds for what you can get with what Link has. A mark leaves once you have the thing, and new ones appear as your items open the way.\n- A small key at the corner counts what is in reach.\n- What you cannot reach yet stays hidden, so nothing is given away. You can show it in grey if you want the help.\n\nIN THE CHECKLIST (T, or a click of the left stick)\n- 24 heart pieces, 11 heart containers, 29 items and 14 upgrades, each with its place, and a tip for many of them.\n- Show locked items to see what each one still needs. Hide collected items to see only what is left.\n\nA card also tells you when something new comes in reach. Each kind of mark, the cards and the keys can be changed in Options > Mods.\n\nGOOD TO KNOW\n- Made for the original game. With a seed of the Randomizer, there is a chest at every place its own tracker follows, grey while nothing there is in reach, gone once everything there is taken. With that tracker off, this mod is off in the file too, unless you change it in the settings.\n- \"In reach\" follows the usual route without glitches. It does not check that you have the bombs or rupees a place asks for.\n- It only reads your game file and never changes your progress.",
   "website": "https://github.com/Ficus117/LTTPItemChecklist",
   "license": "MIT",
   "tags": [
@@ -13,15 +13,25 @@
     "map",
     "tracker"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.1/screenshot-4.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/screenshot-4.png"
   ],
   "versions": [
+    {
+      "version": "1.1.6",
+      "api": "14.4",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/ItemMapChecklist-1.1.6/ItemMapChecklist-1.1.6.tfmod",
+      "sha256": "cbf25f2e1173bd993b1e3ebd4edf2f9033c9b3da0ea21b71f540338bf7daaff9",
+      "size": 7282288,
+      "date": "2026-12-28",
+      "changes": "1.1.6: the Golden Sword (and the Tempered Sword) is no longer checked off when the smiths take your sword to temper it; a file where it already was is put right by itself.\n1.1.5: with a seed of the Randomizer, every mark is a chest, and all of the Randomizer's places are followed, not only the original game's 78: a chest at each position, grey while nothing there is in reach, gone once everything there is taken. The checklist then goes by Light World, Dark World and dungeons. With the Randomizer's own tracker off, this mod is off in that file too, unless a setting keeps it on.\n1.1.2: with a seed of the Randomizer, a mark leaves when its place is opened, whatever it held; the marks show on the map of the panel beside the game too (a second screen, a phone held upright), with a Triforge that has it.\n1.1.1: for Triforge 1.0.4 (needed): Move the HUD no longer takes the map's marks off their places; the key to the marks can be moved on its own.\n1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
+    },
     {
       "version": "1.1.1",
       "api": "14.4",
