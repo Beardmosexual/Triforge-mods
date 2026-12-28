@@ -6,7 +6,20 @@
 > noticed later, the mod is taken out of the catalogue. There is no exception for a small file, a changed one, an old game, or a
 > "free" download found on the web.
 
-You need a GitHub account. That is all: no server, no release of your own, nothing to compute by hand.
+You need a GitHub account, and your mod's source code open there. That is all: no server, nothing to compute by hand.
+
+## Your source code is open, on GitHub
+
+**Every mod and every new version is accepted only with its source code, whoever made it.** A mod is a program that runs on players'
+computers: everyone must be able to read what it does. This holds for everything accepted from 28 December 2026 on.
+
+- **Where**: a public repository of GitHub, with an open license (MIT, Apache, GPL...).
+- **The link**: in your mod's `Website`, or in the pull request.
+- **The very version you propose**: a tag with its number (`v1.2.0`), or the link of its commit.
+- The repository follows the same rules as the package: nothing of a game in it, nothing you have no right to share.
+
+The source is read, compiled again and compared with your package before the mod is accepted. No source, or another one than the
+package's: the mod waits until it is there.
 
 ## What a mod may hold
 
@@ -34,8 +47,9 @@ You need a GitHub account. That is all: no server, no release of your own, nothi
 - **A version is never replaced.** Once a version is in the catalogue it stays as it is: players in a
   multiplayer game may need that exact version. To fix something, raise the version number in your mod and publish
   the new version. Only a mod that breaks the rules is taken out.
-- **No harm.** A mod is a program that runs on players' computers. A mod made to harm them, to spy on them or to
-  mislead them is taken out of the catalogue.
+- **No harm, nobody watched.** Refused: a virus, code that is hidden or scrambled, anything downloaded and run, another program
+  started, telemetry, statistics or advertisements, anything read of the player or their computer and sent away. A mod made to
+  harm players, to spy on them or to mislead them is taken out of the catalogue.
 - **Say what is true.** The description says what the mod does, and if it goes on the Internet. A mod is never presented as made
   or approved by Nintendo.
 

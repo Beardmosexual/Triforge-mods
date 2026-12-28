@@ -34,6 +34,8 @@ All are installed from **Browse**, in the Triforge launcher.
   builds `index.json` again. Nobody writes an address, a SHA-256 or a size by hand.
 - **An id belongs to its author.** The GitHub account that first publishes an id owns it; only that account publishes
   its later versions.
+- **The source code of each mod is open, on GitHub.** It is read, compiled again and compared with the package before a mod or a
+  new version is accepted (from 28 December 2026 on): [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Published versions never change.** Each version is listed with the SHA-256 of its file. A version is never
   replaced: a fix is a new version. Players in a multiplayer game need the very same version of each mod, so every
   version stays available, unless it has to be taken out (copyright, or harm to players).
