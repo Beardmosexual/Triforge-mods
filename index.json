@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28T02:42:03Z",
+  "updated": "2026-12-28T06:11:14Z",
   "mods": [
     {
       "id": "Cheats",
@@ -47,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 585
+      "downloads": 630
     },
     {
       "id": "EnhancedInventory",
@@ -96,7 +96,7 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 1370
+      "downloads": 1422
     },
     {
       "id": "HyruleBelow",
@@ -113,16 +113,26 @@
         "rpg",
         "tower"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.0/screenshot-5.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/screenshot-5.png"
       ],
       "versions": [
+        {
+          "version": "0.11.1",
+          "api": "14.4",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-0.11.1/HyruleBelow-0.11.1.tfmod",
+          "sha256": "cfea781e5768908523b16a398260c44e52cff71a729cb5248f50fd8f60fa2d94",
+          "size": 3085455,
+          "date": "2026-12-28",
+          "changes": "0.11.1 (beta)\n\n- Lamps, plates and blocks never stand in the way of each other any more. A riddle that could not be solved is put right, also in a climb you have already begun.\n- Chests stand on firm ground, with room in front and around, in a new climb. In a climb already begun the edge in front of a chest holds you.\n- What you buy is shown now: hold Select, or open the item menu and turn to the page The climb. Bags, blue treasures and friends are there too.\n- Warm lining works from the first one. Until now one alone did nothing for most hits.\n- An item from a chest says what it does once, in our words. The game's own box stays away in the tower.\n- A bug report from the tower plays back the way it was played.\n- Who falls never lands in a closed corner.\n\n0.11.0 (beta)\n\n- Harder from floor 25 on: foes keep up with your gifts, they hit harder higher up, and the later captains and most later bosses take more blows. Hearts come more slowly.\n- A new way to play, open from the start: Hard climb. More foes and tougher ones, harder blows, fewer hearts. Press Left or Right at the question of a new file.\n- Every staircase has a stairwell behind it now. No more stepping into thin air.\n- Lighter on slower PCs, and a new option, Simple view, for when that is not enough.\n- The wind leaves you alone in front of a chest. In a new climb chests also stand further from the edge where there is room.\n- An opened chest looks open from the floor above, also on floors whose tiles change.\n- With full bottles the seller offers to swap one.\n\n0.10.0 (beta)\n\n- Four new floor tricks: conveyor belts from floor 51, a flame you carry from lamp to lamp from 61, ice from 71, and orbs that raise and sink colour blocks from 81. A climb you have already begun keeps its floors.\n- 21 finds in the big chests: rods, canes, medallions, cape, hammer, shields, tunics, silver arrows and more. They are spread over all hundred floors, and each one works on what you meet up there.\n- The shop changes its goods, floor by floor and as you buy: potions, a fairy, bigger bags, a sharper sword, a lucky clover, a padded coat, even another gift.\n- 14 gifts instead of 7. Each can be taken up to three times and gets stronger.\n- Four people sit in cages on the way up. Free them and they help you in every garden, in every climb after that.\n- Four blue treasures in a climb. What you find is yours at the start of every later climb.\n- The hero's page shows your best height and your best time.\n- Two more ways to play, once you have earned them: Walk (half the damage, and a loss costs one floor) and One Breath (one life, no lift). Press Left or Right at the question of a new file.\n- Fixed: the wide cut could hit the unseen scouts that soldiers send out, and every one of them paid coins and experience.\n\n0.9.3 (beta)\n\n- No more shaking rooms and black cracks between tiles with Motion smoothing on and an FPS limit above 60. It showed most on the stairs and on floors whose tiles crumble, vanish or change.\n- Stairs that wait for the last foe no longer stay shut because a Zol or a Geldman hides unseen in the floor. When only hidden ones are left, they come to Link.\n- No black patch under a lifted pot on floors with tiles that crumble or change.\n- A lifted pot no longer looks like a bush when some kinds of foes are near.\n- A hint after a minute and a half on a floor whose stairs are still shut.\n\n0.9.2 (beta)\n\n- Works with Beardmo's Open Dungeons on (tried with 2.0.17). Before, the first stairs led out of the tower and Link never landed after a pit.\n\n0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
+        },
         {
           "version": "0.11.0",
           "api": "14.4",
@@ -174,7 +184,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 172
+      "downloads": 197
     },
     {
       "id": "ItemMapChecklist",
@@ -231,7 +241,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 855
+      "downloads": 933
     },
     {
       "id": "KeepTheShovel",
@@ -277,7 +287,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 540
+      "downloads": 577
     },
     {
       "id": "KeybindManager",
@@ -324,7 +334,7 @@
           "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ],
-      "downloads": 225
+      "downloads": 236
     },
     {
       "id": "LinkSpriteSwap",
@@ -362,7 +372,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 964
+      "downloads": 1009
     },
     {
       "id": "LivingWorld",
@@ -453,7 +463,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 2553
+      "downloads": 2684
     },
     {
       "id": "MusicPacks",
@@ -481,7 +491,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 1050
+      "downloads": 1080
     },
     {
       "id": "OpenDungeons",
@@ -594,7 +604,7 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 1470
+      "downloads": 1575
     },
     {
       "id": "Randomizer",
@@ -686,7 +696,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 855
+      "downloads": 881
     },
     {
       "id": "Regeneration",
@@ -724,7 +734,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 473
+      "downloads": 499
     },
     {
       "id": "Vertonung",
@@ -753,7 +763,7 @@
           "changes": "First version: speaks the text boxes (German) with voices generated on your own PC (Qwen3-TTS, Vulkan)."
         }
       ],
-      "downloads": 66
+      "downloads": 71
     }
   ]
 }
