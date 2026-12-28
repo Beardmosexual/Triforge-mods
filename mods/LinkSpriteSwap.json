@@ -4,15 +4,29 @@
   "author": "Triforge",
   "owner": "Lejiww",
   "description": "Changes the look of Link: choose among the sprites of alttpr.com, or add your own .zspr files.",
+  "website": "https://github.com/Lejiww/Triforge-LinkSpriteSwap",
   "license": "MIT",
   "tags": [
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.1.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.1.0/banner.png",
-  "screenshots": [],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/screenshot-2.png"
+  ],
   "versions": [
+    {
+      "version": "1.2.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/LinkSpriteSwap-1.2.0.tfmod",
+      "sha256": "65947a22f13d0d8c10a5554f9f2bc15882347467664254f949508e74c287e9f1",
+      "size": 324709,
+      "date": "2026-12-28",
+      "changes": "Its page opens the two places at once: Local sprites, with those of the mod, the ones you added and a line to add a file, then alttpr.com, with more than 500 to choose from. In that long list, L and R go from letter to letter."
+    },
     {
       "version": "1.1.0",
       "api": "14.19",
