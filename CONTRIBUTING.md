@@ -13,7 +13,7 @@ You need a GitHub account. That is all: no server, no release of your own, nothi
 | Refused, always | Accepted |
 |---|---|
 | A ROM, whole, in part or patched; a patch that holds pieces of the game | Your own code |
-| Anything taken out of *A Link to the Past*: graphics, music, sounds, maps, texts, `zelda3_assets.dat`, a save | Pictures, music, sounds and texts you made yourself |
+| Anything taken out of *A Link to the Past*: graphics, music, sounds, maps, texts, `zelda3_assets.dat`, a save, a benchmark (`.tfbench`) or a replay (`.tfreplay`): they hold saved moments of the game | Pictures, music, sounds and texts you made yourself |
 | The same, recolored, resized, converted, or traced over | Work by others whose license lets you share it (CC0, CC BY, MIT, OFL...), **with its author, its source and its license written in a `CREDITS.txt` of the package** |
 | Anything taken out of another game, a film or a series | Changes made to the game **through Triforge's API**, while it runs on the player's own copy |
 | Commercial music, covers and remixes of the game's music included, unless you hold the rights | |
