@@ -11,16 +11,26 @@
     "music",
     "songs"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/screenshot-5.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-5.png"
   ],
   "versions": [
+    {
+      "version": "1.0.1",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/SongsOfHyrule-1.0.1.tfmod",
+      "sha256": "20d138ca0cccae4955bc5e9c316ed3b49f62d3486970cebb5a09735048810920",
+      "size": 1295147,
+      "date": "2026-12-28",
+      "changes": "1.0.1: with a controller, the flute and the Songbook show the notes on the controller's own buttons, the ones you have bound to them, also after you change them with Keybind Manager. It needs Triforge 1.0.7 or newer."
+    },
     {
       "version": "1.0.0",
       "api": "14.13",
