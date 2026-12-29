@@ -5,24 +5,28 @@ The catalogue of mods for [Triforge](https://github.com/Lejiww/Triforge). The Tr
 
 > [!CAUTION]
 > ## Fan-made. Nothing to do with Nintendo. No copyrighted content.
-> **Triforge and this catalogue are made by one fan, for free; each mod is made by its author.** None of it is made, approved, sponsored or supported by
-> Nintendo, nor linked to it in any way.
+> **Triforge and this catalogue are made by fans, for free; each mod is made by its author.** None of it is made, approved,
+> sponsored or supported by Nintendo, nor linked to it in any way.
 >
 > **Nothing under someone else's copyright is accepted here**: no ROM, nothing taken out of the game (graphics, music, sounds,
 > maps, texts), nothing from another game, and no picture, music or code you have no right to share. A pull request that holds any
 > is refused, and a mod found to hold any is taken out of the catalogue. See [Copyright](#copyright).
 
-## The first mods
+## For players
 
-| Mod | What it does |
-|---|---|
-| **[Randomizer](RANDOMIZER.md)** (beta) | The randomizers of alttpr.com and Archipelago: the game's items shuffled, alone or online with others, with a tracker. It is a **beta**: new, very large, and some faults are certainly left. [Read about it](RANDOMIZER.md) before you start. |
-| **Living World** | Time passes: day and night, the seasons, a weather true to each, and the small events of the world's life, kept in a journal. |
-| **Enhanced inventory** | Start opens a ring of your items around Link, in place of the game's menu. |
-| **Link sprite swap** | Changes the look of Link with `.zspr` sprites. |
-| **Music packs** | Plays MSU-1 and MSU Deluxe music packs, one or several shuffled. |
+Nothing to do here: open the Triforge launcher and choose **Browse**. Every mod of the catalogue is there, with its description, its
+pictures, its versions and its author.
 
-All are installed from **Browse**, in the Triforge launcher.
+- **How a mod works**: its author explains it, not this catalogue. The mod's page in the launcher has the link to its website, when it
+  has one: its source code is there, with its guide.
+- **A mod does not work as it should**: tell its author, on the mod's website, or open an
+  [issue](https://github.com/Lejiww/Triforge-mods/issues) here.
+- **How to install, update and remove mods**: [Triforge's guide](https://github.com/Lejiww/Triforge/wiki/Installing-Mods).
+
+## For mod authors
+
+- **Make a mod**: [Getting started](https://github.com/Lejiww/Triforge/wiki/Getting-Started), in Triforge's wiki.
+- **Publish it**: [CONTRIBUTING.md](CONTRIBUTING.md). You build the package and propose it in a pull request.
 
 ## What the catalogue is
 
@@ -34,11 +38,28 @@ All are installed from **Browse**, in the Triforge launcher.
   builds `index.json` again. Nobody writes an address, a SHA-256 or a size by hand.
 - **An id belongs to its author.** The GitHub account that first publishes an id owns it; only that account publishes
   its later versions.
-- **The source code of each mod is open, on GitHub.** It is read, compiled again and compared with the package before a mod or a
-  new version is accepted (from 28 December 2026 on): [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Published versions never change.** Each version is listed with the SHA-256 of its file. A version is never
   replaced: a fix is a new version. Players in a multiplayer game need the very same version of each mod, so every
   version stays available, unless it has to be taken out (copyright, or harm to players).
+- **The same rules for every mod**, whoever made it.
+
+## How a mod is accepted
+
+From 28 December 2026 on, for each mod and each new version:
+
+1. **The automatic check** ([what it looks at](#what-is-checked-on-a-pull-request)).
+2. **The source code**: it is open, on GitHub, under an open license. It is read, compiled again and compared with the package.
+3. **What is in the package**: the pictures, the sounds and the texts are looked at, with what `CREDITS.txt` says of them.
+4. **A trial** in the game.
+5. **The merge**, by hand. The mod is on the Browse page a few minutes later.
+
+## A mod is a program
+
+**It runs on your computer with the same rights as the game.** What is done before a mod is listed lowers the risk; it is not a
+promise that a mod has no fault. Install mods from people you trust.
+
+The launcher says where each mod comes from ("From the catalogue", "Added by you") so that you always know; it never calls a mod
+safe. Each file is checked against its SHA-256: what you install is exactly what was published.
 
 ## Copyright
 
@@ -46,32 +67,12 @@ All are installed from **Browse**, in the Triforge launcher.
   (sounds, pictures, fonts, code) is allowed only when its license permits it, with its author credited in the package.
 - **Never anything of Nintendo's, nor of any other game**: no ROM, no patched ROM, no game data, no graphics, music, sound,
   map or text extracted from a game, even changed or redrawn from the original file.
-- A mod that needs such a file asks the player for **their own**, on their computer (the Music packs and Link sprite swap
-  mods work so: they hold no music and no sprite).
+- A mod that needs such a file asks the player for **their own**, on their computer.
 - Screenshots of the mod being played, on its page, are the one exception: they show what the mod does.
 - The automatic check finds a ROM or the game's data. It cannot recognise a picture or a music: each pull request is
   looked at and merged by hand, and the author answers for what they publish.
 - **You hold rights on something found here?** Open an [issue](https://github.com/Lejiww/Triforge-mods/issues) with the mod's
   name and what is yours: the mod is taken out while it is looked at.
-
-## Listed does not mean reviewed
-
-**A mod is a program.** It runs on your computer with the same rights as the game. The catalogue checks that an
-entry is well formed and that the file players download is exactly the file its author published. It does **not**
-read or approve the mod's code.
-
-Install mods from people you trust. The launcher says where each mod comes from ("From the catalogue", "Added by you")
-so that you always know; it never calls a mod safe.
-
-If a mod of the catalogue misbehaves, open an issue here.
-
-## For players
-
-Nothing to do here: open the Triforge launcher and choose **Browse**.
-
-## For mod authors
-
-See [CONTRIBUTING.md](CONTRIBUTING.md): build the package, upload it to `incoming/` in a pull request.
 
 ## What is checked on a pull request
 

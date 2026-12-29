@@ -21,6 +21,9 @@ computers: everyone must be able to read what it does. This holds for everything
 The source is read, compiled again and compared with your package before the mod is accepted. No source, or another one than the
 package's: the mod waits until it is there.
 
+**Explain your mod there too**: what it does, how to start, its settings, what to do when something goes wrong. The catalogue shows your
+description and your pictures; it keeps no guide of any mod, and sends players to your `Website`.
+
 ## What a mod may hold
 
 | Refused, always | Accepted |
