@@ -1,0 +1,33 @@
+{
+  "id": "StartMenuBelow",
+  "name": "Start menu on the lower screen",
+  "author": "Krystovirus",
+  "owner": "Krystovirus",
+  "description": "The menu the game opens with Start, always there on the lower screen of a console with two (or under the game on a phone held upright): the items, what Link can do, the pendants or the crystals, his equipment, the pieces of heart, and in a dungeon its map, compass and big key. Touch an item to put it on Y, without stopping the game. On the lower screen, touch the third tab, then choose \"Start menu\". In English and in Russian.",
+  "license": "MIT",
+  "tags": [
+    "items",
+    "menu",
+    "second screen",
+    "touch"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/screenshot-3.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/StartMenuBelow-1.0.0/StartMenuBelow-1.0.0.tfmod",
+      "sha256": "f506c064cc70e61dc96240e39a90e8be85289626192d43606be85c0e9d494729",
+      "size": 978748,
+      "date": "2026-12-28",
+      "changes": "First version."
+    }
+  ]
+}

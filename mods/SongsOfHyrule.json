@@ -1,0 +1,45 @@
+{
+  "id": "SongsOfHyrule",
+  "name": "Songs of Hyrule",
+  "author": "Ficus117",
+  "owner": "Ficus117",
+  "description": "Play the flute yourself: eight buttons are eight notes, and a song you know has its own effect.\n\n- Use the flute once its bird is free: a small screen opens and the game waits while you play.\n- Song of Flight: calls the bird, as the flute did.\n- Song of Healing: mends half your hearts in 10 seconds. The witch's assistant teaches it.\n- Song of Fortitude: halves harm for 60 seconds. The blacksmiths teach it, once your sword is tempered.\n- Swiftfoot Harmony: you walk as fast as a dash for 30 seconds. The runner teaches it, if you catch him.\n- Fairy's Motif: opens the map: choose a fairy fountain you have found with the mod on, in the world you are in, and the fairies take you to its pond. The Great Fairy of the Pond of Happiness teaches it, after her last upgrade.\n- Song of the Sun and Song of the Moon: move the time on to morning and to evening. They are here only with a mod that makes time pass: Living World, or Immersive Time and Weather. A wise man in the desert and something in the waters of the Dark World teach them.\n- Hyrule's Refrain: undoes the last 10 seconds, or the time since you came into the room. You watch Link walk back. It rests during the shops' games of chance and skill and the race. Someone in the Dark World who loved the flute teaches it.\n- The Songbook is a page of the item menu (L and R turn the pages). It keeps the notes of the songs you know.\n\nGOOD TO KNOW\n- It needs Triforge 1.0.7 or newer.\n- The new songs take magic, half as much with the half magic.\n- L lowers a note and R raises it. With the Keybind Manager you can give them other buttons, such as the triggers; L and R still work.\n- Before the bird is free, the flute works as in the original game.\n- The notes on this mod's banner are a song too, for those who can't wait for the teachers.",
+  "license": "MIT",
+  "tags": [
+    "flute",
+    "items",
+    "music",
+    "songs"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-5.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/SongsOfHyrule-1.0.1.tfmod",
+      "sha256": "20d138ca0cccae4955bc5e9c316ed3b49f62d3486970cebb5a09735048810920",
+      "size": 1295147,
+      "date": "2026-12-28",
+      "changes": "1.0.1: with a controller, the flute and the Songbook show the notes on the controller's own buttons, the ones you have bound to them, also after you change them with Keybind Manager. It needs Triforge 1.0.7 or newer."
+    },
+    {
+      "version": "1.0.0",
+      "api": "14.13",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.0/SongsOfHyrule-1.0.0.tfmod",
+      "sha256": "a508497f8956b41ebd00da3fed0b86b5308e00b39ddcec46cf52607d747fad75",
+      "size": 1290277,
+      "date": "2026-12-28",
+      "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
+    }
+  ]
+}
