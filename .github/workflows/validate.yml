@@ -15,18 +15,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: The main branch (its tools, and what is published)
+      # GitHub's own test merge of the pull request: an old fork then shows only what it adds, not what has been published since.
+      - name: The main branch with the pull request in it (read as data only)
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
-          path: base
-          persist-credentials: false
-      - name: The pull request (read as data only)
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 2
           path: pr
           persist-credentials: false
+      - name: The main branch alone (its tools, and what is published)
+        run: mkdir base && git -C pr archive HEAD^1 | tar -x -C base
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
