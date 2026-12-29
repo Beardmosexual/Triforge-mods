@@ -1,0 +1,41 @@
+{
+  "id": "Valbois",
+  "name": "Emberburrow · The Four Lanterns",
+  "author": "Emberburrow",
+  "owner": "speccy88",
+  "description": "Cross a mirror to find a missing apprentice in two versions of the same village. Requires the companion .tfgame from About → Website and your own USA game data.\n\nIn a fresh profile, use Game data → Add a shared game… and choose Play it here. Enable this mod on that same profile. Talk to Léon in the square with X, then press D to cross.\n\nLeave your reflection on a switch in Valcendre while you race to its twin in Valbois. Guide a mine cart across two sets of tracks, bend light through the Prism Crypt and bring four flames home. Explore 30 locations on both sides of the mirror, 16 mine floors, 12 side quests and two endings.\n\nEnglish by default. Press L for French, H for help or J for the journal. Single player. Plays offline.",
+  "website": "https://github.com/speccy88/Emberburrow-Triforge/releases/tag/v1.0.2",
+  "license": "MIT",
+  "tags": [
+    "audio",
+    "en",
+    "fr",
+    "gameplay",
+    "graphics",
+    "quest"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-6.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-7.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/screenshot-8.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "api": "14.5",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Valbois-1.0.2/Valbois-1.0.2.tfmod",
+      "sha256": "583d3253c798e2d9afbbb1ffafe337b730aefa4e31e49b3a9de8c232e42d76af",
+      "size": 7314552,
+      "date": "2026-12-29",
+      "changes": "Added on-screen setup help when the game is missing and licensed the code under MIT. Use the matching Emberburrow-Valbois.tfgame linked under About → Website."
+    }
+  ]
+}
