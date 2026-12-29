@@ -36,7 +36,8 @@ MAX_PICTURE = 4 * 1024 * 1024            # what the launcher reads of a picture
 PICTURE_TYPES = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 FORBIDDEN_EXTENSIONS = (".sfc", ".smc", ".swc", ".fig")
 FORBIDDEN_NAMES = ("zelda3_assets.dat", "zelda3.sfc")
-MOMENTS = (".tfbench", ".tfreplay")                          # recordings: they hold saved moments of the game, its graphics and sounds included
+REPLAY = ".tfreplay"                                         # a player's recording: it begins with a saved moment of the game
+RECORDING = b"TFREPLAY"                                      # how a replay or a benchmark begins
 GAME_TITLES = (b"THE LEGEND OF ZELDA", b"LA LEGENDE DE ZELDA", b"ZELDANODENSETSU")   # what the game's ROM calls itself, at 0x7FC0
 GAME_DATA = b"Zelda3_v0"                                     # how the game's data begins
 TEXT_LIMITS = {"name": 80, "author": 80, "description": 4000, "license": 80, "changes": 8000, "website": 400}
@@ -58,6 +59,22 @@ def version_text(text):
 def is_game_file(content):
     """Whether a file is a ROM of the game (with or without a copier's header) or the data made from one, whatever its name."""
     return content.startswith(GAME_DATA) or any(content[at:at + 21].startswith(GAME_TITLES) for at in (0x7FC0, 0x81C0))
+
+
+def holds_moments(content):
+    """Whether a recording holds saved moments of the game, its graphics and sounds included. A benchmark recorded from a new
+    game (Triforge 1.0.9 and later) holds none: the buttons pressed, and how that game begins."""
+    if not content.startswith(RECORDING):
+        return False
+    if len(content) <= 8 or content[8] not in (2, 3):         # an older or a newer one: nothing here tells what it holds
+        return True
+    at = 9
+    while at < len(content):                                  # its pieces: a letter, a size on 4 bytes, the piece
+        size = int.from_bytes(content[at + 1:at + 5], "little")
+        if content[at:at + 1] == b"S" or at + 5 + size > len(content):   # a moment, or a damaged file
+            return True
+        at += 5 + size
+    return False
 
 
 def entry_files(root):
@@ -174,9 +191,9 @@ def read_package(data):
             lower = name.lower()
             if lower.endswith(FORBIDDEN_EXTENSIONS) or lower.rsplit("/", 1)[-1] in FORBIDDEN_NAMES:
                 return package, ['it holds a ROM or the game\'s data ("%s"): a mod never ships them' % name]
-            if lower.endswith(MOMENTS):
-                return package, ['it holds a recording ("%s"): a benchmark or a replay keeps saved moments of the game, its graphics '
-                                 'and sounds included, so the catalogue takes none. Take it out of the package' % name]
+            if lower.endswith(REPLAY):
+                return package, ['it holds a replay ("%s"): it keeps saved moments of the game, its graphics and sounds included, '
+                                 'so the catalogue takes none. Take it out of the package' % name]
             if name in names:
                 return package, ['it holds "%s" twice' % name]
             names[name] = info
@@ -241,6 +258,9 @@ def read_package(data):
             left -= len(content)
             if is_game_file(content):
                 return package, ['it holds a ROM or the game\'s data ("%s"): a mod never ships them' % name]
+            if holds_moments(content):
+                return package, ['it holds a recording with saved moments of the game ("%s"), its graphics and sounds included: the '
+                                 'catalogue takes none. Record the benchmark again from a new game, with Triforge 1.0.9 or later' % name]
             if hashlib.sha256(content).hexdigest() != str(listed).lower():
                 problems.append('its file "%s" is not the one its mod.json lists' % name)
                 return package, problems
