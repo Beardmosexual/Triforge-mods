@@ -1,0 +1,28 @@
+{
+  "id": "SNITracker",
+  "name": "SNI Tracker Connector",
+  "author": "Kuba & Hutch755",
+  "owner": "hutchch",
+  "description": "Autotracking for Hutch's ALTTPR Tracker: your items, dungeons and map fill in as you play. Works with the Randomizer mod and with the original game. Install it, start Triforge, open the tracker. It only reads the game, and only on this computer.",
+  "website": "https://github.com/hutchch/Triforge-SNI-Mod",
+  "license": "MIT",
+  "tags": [
+    "randomizer",
+    "tracker"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SNITracker-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SNITracker-1.0.0/banner.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SNITracker-1.0.0/SNITracker-1.0.0.tfmod",
+      "sha256": "2fe90b3a4e6772e63b795db9244700a6685e7d912488784f23f8489dcc414e00",
+      "size": 98557,
+      "date": "2026-12-29",
+      "changes": "1.0.0: first version."
+    }
+  ]
+}
