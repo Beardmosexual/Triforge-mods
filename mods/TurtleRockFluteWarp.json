@@ -1,0 +1,35 @@
+{
+  "id": "TurtleRockFluteWarp",
+  "name": "Turtle Rock Flute Warp",
+  "author": "DanJRio",
+  "owner": "DanJRio",
+  "description": "Adds the GBA-version-exclusive ninth flute warp destination at Turtle Rock Peak. By default, this appears alongside the original eight destinations on the flute map upon opening Turtle Rock's entrance. The warp can also be set to always available via the mod settings page.",
+  "website": "https://github.com/DanJRio/TriforgeTurtleRockFluteWarp",
+  "license": "MIT",
+  "tags": [
+    "gameplay",
+    "quality-of-life",
+    "travel"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/screenshot-5.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/TurtleRockFluteWarp-1.0.0/TurtleRockFluteWarp-1.0.0.tfmod",
+      "sha256": "be64e6c201a11ff04fc79d1ea556b24b32183e52571d7b469ae0005d044b50ad",
+      "size": 3594484,
+      "date": "2026-12-29",
+      "changes": "# 1.0.0\n\n- Add Turtle Rock Peak as a ninth flute destination. Choose GBA behavior (unlocked when the entrance opens) or Always available in mod settings."
+    }
+  ]
+}
