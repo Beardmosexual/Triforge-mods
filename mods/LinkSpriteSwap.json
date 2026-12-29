@@ -10,13 +10,23 @@
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.0/screenshot-2.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/screenshot-2.png"
   ],
   "versions": [
+    {
+      "version": "1.2.1",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/LinkSpriteSwap-1.2.1.tfmod",
+      "sha256": "a288dd3222826c014eae6f040e3552450c90a711571ec86fe7d8bfe72d03e207",
+      "size": 324774,
+      "date": "2026-12-29",
+      "changes": "The animated preview moves at the game's own speed on a screen of more than 60 images a second (120, 144...): it ran too fast."
+    },
     {
       "version": "1.2.0",
       "api": "14.19",
