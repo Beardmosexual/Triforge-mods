@@ -11,23 +11,33 @@
     "lighting",
     "no transitions"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/banner.webp",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/banner.webp",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-1.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-2.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-3.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-4.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-5.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-6.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-7.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-8.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-9.webp",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-10.jpg",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-11.jpg",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.22/screenshot-12.webp"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-1.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-2.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-3.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-4.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-5.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-6.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-7.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-8.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-9.webp",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-10.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-11.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/screenshot-12.webp"
   ],
   "versions": [
+    {
+      "version": "2.0.25",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.25/OpenDungeons-2.0.25.tfmod",
+      "sha256": "fdd9a23fea0a8928fba8306c4b01248445d222a6a61d6bab074238a902461296",
+      "size": 22854880,
+      "date": "2026-12-29",
+      "changes": "2.0.25: a teleporter to another room of the same joined floor, as in Ganon's Tower, no longer moves the picture away from Link and lets him walk out of bounds. It happened beside a door he had unlocked before. 2.0.24: the Ether medallion shows the hidden floors again when \"Open Dungeons\" is off and \"No screen flashes\" is on, as in Ganon's Tower. Before, they stayed dark. Enemies and statues in joined rooms no longer go missing after a saved game state or an autosave was loaded outside. 2.0.23: ready for the Parallel Worlds hack, once Triforge has it. There, rooms with a boss stay on their own, no room is opened where the hack has a wall, and the scenes, dungeon names and dungeon map of the normal game are left out. The normal game plays as in 2.0.22. 2.0.22: when a Wallmaster grabs Link near the edge of a joined room and lifts him over the wall, it now takes him back to the way in as it should. Before, it could stop halfway and leave the picture black, as in Skull Woods with the Randomizer. 2.0.21: the old man in his cave on Death Mountain stays at home when Link walks in from the dark room beside it. He took himself for lost and followed Link, who then kept coming back to the cave. The puzzle sound no longer plays as Link walks into a joined room. 2.0.20: on Triforge 1.0.6, the item Link holds up from a chest and the things he uses, such as the hookshot, no longer go invisible in some joined rooms of the Eastern Palace and Skull Woods. 2.0.19: the sword, and everything else, hits every enemy again. In a joined room, some that turned up later couldn't be hit at all, such as part of the boss of Misery Mire. On Triforge 1.0.6, warp tiles lead to the right room with enemies around too, as in Misery Mire. In the Palace of Darkness, Link no longer lands outside the picture after falling through a hole near the top of a room. 2.0.18: traps such as the balls in the Eastern Palace work again on Triforge 1.0.6 when Link walks in from the next room. The Darkness option also works in the dark hallway with the snakes under Hyrule Castle. With the wide camera, the picture no longer jumps as Link lands in a cave or walks into one. Stairs and pits into the rooms of other mods lead where they should. 2.0.17: works with Triforge 1.0.6. Stairs, holes and warp tiles lead to the right room again, where Link could come out in the room he had just left (in Hyrule Castle and the Palace of Darkness, for example), and the scene in the Sanctuary no longer starts before Link is there, or shows Zelda twice. 2.0.15: the light of Link's lamp no longer shines on a roof he can walk under, as at the back door of the house in Kakariko Village, and a flame under a roof no longer leaves a hole in the light. 2.0.14: every small key on a joined floor appears again: only the first two that Link found on a floor did, in Swamp Palace for example. A key that never came out can still be taken in the same save. A key on a torch no longer vanishes when a room beside it has already given its key. A chest that a switch or beaten enemies should show can no longer be opened unseen, or show too early, when Link comes in by the stairs. 2.0.13: a block Link has pushed is back at its place as soon as he is through a door, even if he turns back at once. 2.0.12: a floor that has fallen away is whole again when Link comes back to the room, and no longer takes pieces out of the next room's floor and stairs. 2.0.11: a statue on its switch no longer sets off things in the next room, such as the moving wall in the Palace of Darkness. 2.0.10: Mini-Moldorms no longer vanish from joined rooms. 2.0.9: doors that a switch opens, such as the one by the statue in the Palace of Darkness, open again (drawing the next room's enemies could wipe the room's list of doors). 2.0.8: the camera follows Link again after stairs into a joined floor (broken in 2.0.5 to 2.0.7). 2.0.7: a block Link has pushed is back at its place when he returns to the room, unless it solved a puzzle there. No dotted pattern while the map opens, a potion is drunk or the save menu is up. 2.0.6: doorways to the north stay open after Link comes up or down a spiral staircase. 2.0.5: the camera keeps following Link after a warp tile. On stairs, Link no longer waits for the camera. 2.0.4: a block from the Cane of Somaria no longer vanishes while Link is still in the room. The Sanctuary scene starts once Link is inside, and Zelda is visible in it. Orange enemies no longer glow like torches. 2.0.3: Link can climb the broken steps out of the raised water in Swamp Palace. 2.0.2: Link and enemies no longer cut each other out where one passes over the other. 2.0.1: puzzles in one room no longer affect another. The lever in Skull Woods opens the wall again, statue doors in the Palace of Darkness open, and a block left on a switch only counts in its own room. Blue and orange blocks are solid only when raised. The Pond of Happiness, Aginah, ball traps and collapsing floors work as in the original. Pots in the Desert Palace can be lifted. The darkness stays off a moved HUD, and off achievement popups on Triforge 1.0.4. No dark strip under messages without a frame. 2.0.0: a new HD dungeon map on X, with the real rooms you have found, every floor stacked, and counts of rooms, chests, keys and doors. Its two side panels can be swapped in the options. With the Randomizer the key count is hidden, unless you turn it on in the options. The darkness no longer covers achievement popups or other mods' clocks. In widescreen, the scenes in the Sanctuary and before Agahnim no longer start before you get there. 1.5.6: works with the Randomizer (start a new file for it). Doors that were open but blocked can be walked through. A pit puts Link back at the last doorway. Key doors no longer open by themselves or stay shut on one side. The view follows Link after stairs."
+    },
     {
       "version": "2.0.22",
       "api": "14.3",
