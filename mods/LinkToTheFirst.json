@@ -1,0 +1,41 @@
+{
+  "id": "LinkToTheFirst",
+  "name": "Link to the First",
+  "author": "cloudhaacker, Claude AI",
+  "owner": "cloudhaacker",
+  "description": "EARLY TEST. The first quest of the original NES game, played inside Triforge: the whole overworld, all nine dungeons and the ending. Play it in Zelda 3's look or in the classic NES look, scrolling smoothly or screen by screen, and switch at any time. Maps that fill in as you explore, optional hints, saves that go on where you stopped, achievements of its own.\n\nYou need your own NES ROM file (.nes, the original USA version works best): the mod asks for it once and copies it into its folder on your computer. No ROM and no game graphics, music or text are included, and please don't ask for them. It does not use the Internet.\n\nIt is not finished: the second quest is not in, and nobody has reported a full playthrough yet. Give it a profile of its own and start a new game file.\n\nIdeas, design and testing by cloudhaacker. All of the code by Claude, Anthropic's AI. A fan project, not made or approved by Nintendo.",
+  "website": "https://github.com/cloudhaacker/Link-to-the-First",
+  "license": "MIT",
+  "tags": [
+    "achievements",
+    "classic",
+    "dungeons",
+    "maps",
+    "music",
+    "overworld",
+    "quest",
+    "retro"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-1.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-5.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-6.jpg"
+  ],
+  "versions": [
+    {
+      "version": "0.20.1",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/LinkToTheFirst-0.20.1.tfmod",
+      "sha256": "d9670b16d72925c8c3954e6780ee81501ef4b5240aa83121454a4206459ba89b",
+      "size": 930010,
+      "date": "2026-12-29",
+      "changes": "0.20.1: first version in the catalogue, still an early test. The wide bosses (Dodongo, Digdogger and Gohma) no longer hurt Link again and again while they touch him. 0.20.0: saved games go on where you saved, hints for hidden places (off at first), and in the NES look Link no longer flickers for good after a hit and the sword beam flies in line with the sword."
+    }
+  ]
+}
