@@ -13,16 +13,26 @@
     "rpg",
     "tower"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.0.3/screenshot-5.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/screenshot-5.png"
   ],
   "versions": [
+    {
+      "version": "1.1.0",
+      "api": "14.32",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.1.0/HyruleBelow-1.1.0.tfmod",
+      "sha256": "38301d516bb06d63958ff8e1b95d20baffcc06f86537107e788c5e35a81ca9bb",
+      "size": 8953795,
+      "date": "2026-12-29",
+      "changes": "1.1.0\n\n- You can see how you are climbing. Each way to play has a sign of its own: at the question of a new file, beside the floor in the lower left corner, and on the hero's page. When you load a climb, the tower also tells you.\n- Five songs of our own for five bosses of our own: The Front Desk has hold music, The Cleaning Staff a housework tune (it swallows that too), Mother Cluck a banjo, Saturday Knight disco to his own beat, and Count Taxula a sad waltz. Options > Mods > Hyrule Below > Boss songs turns them off.\n- Music packs: big packs made for the randomizers have a tune for each dungeon and each boss. The tower plays them now: every ten floors get the tune of the dungeon they look like, and the big bosses their own. Other packs play as before.\n- The map button opens a map of the tower: all hundred floors, where you are, how high you have been, and a picture of every floor you have seen with the chests you left shut. Up and Down look at other floors.\n- Fixed: a save state made in the item menu (also the one made when you close the game there) no longer lets the next menu run round and round.\n- Climbs you have begun go on.\n\n1.0.3\n\n- After a long fall, floors you had been on before are whole again. Before, bridges and squares could be drawn although they were still holes (star floors, cracked floors, big boss floors), and the playback of a bug report could show something else than the game. Reported by Aki Iwata, thank you!\n\n1.0.2\n\n- Count Taxula (floor 90): in a long fight he no longer vanishes with \"That was our mistake\". His receipt keeps one line for each thing he counts.\n- The bed riddle: coming back to the floor leaves no invisible wall where the bed had stood, and the crates are there again when the riddle is solved.\n- The bed riddle: who falls into a crate from the floor above bounces off it, and is no longer stuck.\n\n1.0.1: out of beta\n\n- Star floors and cracked floors: a square holds you while it shakes. Then the hole opens and the square drops in the same moment. Before, you fell through a floor that still looked whole.\n- Link stands still while you choose a gift card. Left and right no longer walk him about.\n- Japanese version of the game: the tower's own texts can be read, in English. Before, a large dark box with scraps of letters came up.\n\n1.0.0\n\n- New, open from the start: Puzzle climb. Half of the hundred floors are riddles and half are fights. Press Left or Right at the question of a new file. The ordinary Climb stays as it was.\n- Five new bosses of our own, in every way to play: The Front Desk (floor 10), The Cleaning Staff (30), Mother Cluck (50), Saturday Knight (70) and Count Taxula (90).\n- Twelve kinds of riddles, and each comes back harder: a plate with legs, a chicken choir, three guards who lie, a sleeping guard to park in his bed, chickens on a scale, a quiz about your own climb, and one plate you must not step on.\n- Nobody gets stuck, and nobody is hurried: the stairs no longer open by themselves after four minutes. You get a hint, later a better one, and then you may knock and Gerald opens (no prize). If a room is broken, the stairs open at once and the log says why, so a bug report helps us.\n- In every climb: Gerald, who cleans the tower and has noticed your thing with pots. Thirty complaints to the management to find. A seller who falls past you now and then. Guests in the lift. And if you stand still for long enough, a chicken.\n- Odd foes: Big Doug, Tiny Tim, the Manager with his interns, and three more. They have opinions.\n- Four new gifts, 18 in all: Good Ears (hints come sooner) and Backstage Pass (skip a riddle, keep the prize) in the Puzzle climb, Show-Off (solve things, hit harder, until hurt) and Bodyguard (a chicken) in every climb. They are made with the perks of Triforge's modding API, so other mods can work with them.\n- After every captain and boss Gerald reviews your fight, with a grade and a few rupees.\n- A secret code. We say nothing.\n- The Hinox on floor 45: if your blows get you nowhere, the game tells you again how he is beaten.\n- Link can be seen while he falls through a hole.\n- Climbs you have begun go on. Needs a Triforge newer than 1.0.8.\n\nOlder versions: https://github.com/rages4calm/Triforge-Hyrule-Below/releases"
+    },
     {
       "version": "1.0.3",
       "api": "14.32",
