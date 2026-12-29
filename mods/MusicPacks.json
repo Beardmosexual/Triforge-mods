@@ -4,6 +4,7 @@
   "author": "Triforge",
   "owner": "Lejiww",
   "description": "MSU-1 / MSU Deluxe music packs: drop each pack's folder in the mod's Packs folder (alttp_msu-N.pcm files, or .opuz .flac .ogg .opus .wav .mp3), then play one pack or shuffle the tracks of all of them. Listen to the tracks in the mod's page. Changes of track: a cut as in the game, or a fade of your choice.",
+  "website": "https://github.com/Lejiww/Triforge-MusicPacks",
   "license": "MIT",
   "tags": [
     "music",
