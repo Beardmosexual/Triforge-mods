@@ -1,0 +1,36 @@
+{
+  "id": "MoonlitVoices",
+  "name": "Moonlit Voices",
+  "author": "Azakaela Redfire",
+  "owner": "SageAzakaela",
+  "description": "Expressive nonverbal character voices and five dialogue themes. Classic game-style default, adjustable text size, faster reveal and line scrolling, optional safe walking conversations, and Spatial Audio music ducking. Standalone US-English dialogue edition for API 14.41. No game assets included.",
+  "website": "https://github.com/SageAzakaela/Triforge-MoonlitVoices",
+  "license": "MIT (code); original audio/art all rights reserved, distributed by the author",
+  "tags": [
+    "audio",
+    "dialogue",
+    "interface"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/icon.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-6.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/screenshot-7.png"
+  ],
+  "versions": [
+    {
+      "version": "1.12.1",
+      "api": "14.41",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/MoonlitVoices-1.12.1/MoonlitVoices-1.12.1.tfmod",
+      "sha256": "51fee143871ba7853e73d97a47b683a0980ef8b4695f202dd2710db1e226f7fc",
+      "size": 1693489,
+      "date": "2026-12-30",
+      "changes": "Standalone voice and dialogue release: 16 vowel voice banks, five themes, adjustable 75–130% text, modern reveal and faster scrolling, with optional Spatial Audio music ducking. Uses public API 14.41 and conservative walking-dialogue guards. US-English game data required for the enhanced dialogue paths."
+    }
+  ]
+}
