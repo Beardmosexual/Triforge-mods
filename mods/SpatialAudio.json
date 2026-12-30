@@ -1,0 +1,27 @@
+{
+  "id": "SpatialAudio",
+  "name": "Spatial Audio",
+  "author": "Azakaela Redfire",
+  "owner": "SageAzakaela",
+  "description": "Terrain footsteps for Link, squelchy slimes, rattling skeletons and armored steps. New footsteps have Link-relative stereo and distance falloff; caves and halls add room reverb. Includes a gentler low-health warning, subtle cue echoes, music EQ and smooth entrances, with optional Moonlit Voices ducking. Uses API 14.41; no music or game assets included.",
+  "website": "https://github.com/SageAzakaela/Triforge-SpatialAudio",
+  "license": "MIT (code); Pixabay Content License (sound effects)",
+  "tags": [
+    "audio",
+    "gameplay",
+    "immersion"
+  ],
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "api": "14.41",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SpatialAudio-0.5.0/SpatialAudio-0.5.0.tfmod",
+      "sha256": "4d2143749a7bebb914edfc265e217488fd37c052631e8cdc76f38b2762d81b5d",
+      "size": 670139,
+      "date": "2026-12-30",
+      "changes": "Adds 48 terrain and creature footstep variants: grass, gravel, water, wood, armor, bone and squelchy slimes. Movement-driven cadence, stereo distance cues, room reverb and configurable levels. Ports Juicy Mix to supported API 14.41 buses; existing game effects keep native pan. Optional Moonlit Voices ducking. No music or game assets included."
+    }
+  ]
+}
