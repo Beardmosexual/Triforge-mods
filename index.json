@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30T18:43:59Z",
+  "updated": "2026-12-30T19:29:46Z",
   "mods": [
     {
       "id": "Cheats",
@@ -47,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 988
+      "downloads": 990
     },
     {
       "id": "DynamicControllerPrompts",
@@ -90,7 +90,7 @@
           "changes": "1.0.0: Initial release — live Start-menu button icons with authentic console colors (including bottle submenu ring), live overworld HUD L/R/X slot labels, unmodified ROM dialogue prompt replacement with automatic line reflow, PlayStation and keyboard/Nintendo dialogue font glyphs, {btn:...} resolver, and automatic English/Spanish in-game menu."
         }
       ],
-      "downloads": 54
+      "downloads": 68
     },
     {
       "id": "EnhancedInventory",
@@ -150,7 +150,7 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 2013
+      "downloads": 2044
     },
     {
       "id": "HyruleBelow",
@@ -289,7 +289,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 741
+      "downloads": 760
     },
     {
       "id": "ItemMapChecklist",
@@ -346,7 +346,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 1675
+      "downloads": 1681
     },
     {
       "id": "KeepTheShovel",
@@ -392,7 +392,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 875
+      "downloads": 876
     },
     {
       "id": "KeybindManager",
@@ -439,7 +439,7 @@
           "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ],
-      "downloads": 332
+      "downloads": 333
     },
     {
       "id": "LinkSpriteSwap",
@@ -521,7 +521,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 2170
+      "downloads": 2186
     },
     {
       "id": "LinkToTheFirst",
@@ -563,7 +563,7 @@
           "changes": "0.20.1: first version in the catalogue, still an early test. The wide bosses (Dodongo, Digdogger and Gohma) no longer hurt Link again and again while they touch him. 0.20.0: saved games go on where you saved, hints for hidden places (off at first), and in the NES look Link no longer flickers for good after a hit and the sword beam flies in line with the sword."
         }
       ],
-      "downloads": 186
+      "downloads": 191
     },
     {
       "id": "LivingWorld",
@@ -685,7 +685,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 4526
+      "downloads": 4567
     },
     {
       "id": "MusicPacks",
@@ -724,7 +724,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 1824
+      "downloads": 1833
     },
     {
       "id": "OpenDungeons",
@@ -739,23 +739,33 @@
         "lighting",
         "no transitions"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/banner.webp",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/banner.webp",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-1.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-2.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-3.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-4.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-5.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-6.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-7.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-8.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-9.webp",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-10.jpg",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-11.jpg",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.40/screenshot-12.webp"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-1.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-2.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-3.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-4.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-5.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-6.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-7.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-8.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-9.webp",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-10.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-11.jpg",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/screenshot-12.webp"
       ],
       "versions": [
+        {
+          "version": "2.0.53",
+          "api": "14.3",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/OpenDungeons-2.0.53/OpenDungeons-2.0.53.tfmod",
+          "sha256": "4683824faddaa8d72651cdb2b76901899a09971f5e44658948e782e2fe108cd2",
+          "size": 22914559,
+          "date": "2026-12-30",
+          "changes": "2.0.53: the HD dungeon map draws Turtle Rock's rooms whole again, with their ground, walls and doorways. Small gaps in the walls beside doorways are closed in other dungeons too, such as Hyrule Castle, Eastern Palace, Swamp Palace and Skull Woods. Walking from one room to the next no longer plays the sound of a door opening where no door moves.\n\n2.0.52: in dark rooms, the light of torches, fire bars and sparks no longer jumps by a pixel with every step Link takes, which made rooms full of fire look like they were shaking. Dark rooms also take far less work to draw, so they run smoother on fast screens.\n\n2.0.51: enemies are no longer there twice when you come into a dungeon through a front door with shutters behind it, as in Eastern Palace, Palace of Darkness, Desert Palace, Turtle Rock, Skull Woods and Thieves' Town. Parallel Worlds: the Book of Mudora lies on its shelf again, where a key was.\n\n2.0.50: with a picture filter on that rounds corners, such as Scale3x, no light dots stay around the counters of the HUD in dark rooms.\n\n2.0.49: with \"Solid objects block light\" and \"Living things block light\" on, crystal switches and Stalfos no longer turn black when Link stands close to them. The swarms of small black bugs that come out of holes in the walls, as in Misery Mire, no longer make one big black patch. Rupees you have picked up no longer stay on the HD dungeon map in dark rooms.\n\n2.0.48: the first two letters of \"Bug-Catching Net\" in the item menu are no longer dark.\n\n2.0.47: a benchmark of the mod's own. It plays through eight of the rooms where the mod has the most to do, and the HD map of Ganon's Tower, and shows how fast your device runs each. You find it in Options, SYSTEM, Benchmark. It can also tell you what each of the mod's light settings costs. It needs Triforge 1.11.0 or newer; the rest of the mod works as before.\n\n2.0.46: made ready for Triforge 1.11.0. With its new option \"Mirrored dungeons\" (and the mirrored worlds), darkness, the lantern and all other lights are on the right side again, and the HD dungeon map is mirrored too. With its new HUD layouts, no grey marks stay in dark rooms where the word LIFE and the magic bar used to be.\n\n2.0.45: with Beardmo's Immersive Hyrule on, light no longer falls on the broken edge of a pit, where it stood as bright bars.\n\n2.0.44: eleven rooms whose floor was black on the HD dungeon map show it now, most of them in the Desert Palace, one in Misery Mire.\n\n2.0.43: statues' and Zoras' fireballs glow along their whole trail: every ball has its own light, smaller for smaller balls. Within one fireball the lights run into each other, and where two fireballs meet they add up. The light sits right on the front ball now. Parallel Worlds: rooms next to each other join at open passages without a door too, so Link walks through without the screen sliding. He no longer gets stuck in the room with Agahnim's altar, and a few doors no longer want a key or a bomb that the hack itself doesn't ask for.\n\n2.0.42: the glow of a charged sword, and of its spin, stays close to the blade: blue for the Master Sword, orange for the Tempered Sword, gold for the Golden Sword.\n\n2.0.41: the red shots of statues and Zoras have a small, pink-red glow close around them, in place of a wide light beside them. When a mod brings the camera nearer or farther away, darkness and light stay on what they belong to. Parallel Worlds: one more kind of door that Link couldn't walk through should open now.\n\n2.0.40: what other mods put in a dungeon's rooms (tiles, looks, puzzles) shows in the joined rooms too, from Triforge 1.11.0 on.\n\n2.0.39: lights have the color of what they come from. Antifairies light the room red, as do the fireballs of Medusas and Zoras and the sparks that run along walls; a wizzrobe's beam and the sword beam blue; fairies pink; the ball of Agahnim's that can be struck back, Mothula's rings and both Canes orange; the red boomerang red; the magic powder white; a charged sword the color of its blade. These give light now too: rings of antifairies, baris and buzzblobs while they shock, the fire Zazaks spit, the beam that turns Link into a rabbit, a Poe's lantern, the barrier at the Castle Tower, Zirros' bombs, the Mad Batter's bolts and Ganon's fire bats. The Ether medallion is brighter. Hammer pegs block light only while their bobbing head is out.\n\n2.0.38: Laser beams light up what's around them along their whole length, from eyes, statues and Blind. Wall sparks glow too, and throw no shadow. Hammer pegs and the blocks of the crystal switches block light only with the part that stands up, and only while they are up. Light on a lower floor is seen through a grating above it.\n\n2.0.37: In dark rooms, the light of the lantern, of fires and of spells only ever adds to what other lights give. Where two crossed, as in the dark maze of the Palace of Darkness, dark patches showed. A lit torch throws no shadow any more.\n\n2.0.36: Link's lantern lights walls two tiers high up to their upper edge.\n\n2.0.35: doors that shut behind Link open again when he leaves the room by another way, as in the original. In Turtle Rock, one stayed shut and stopped him when he came round to it from the other side.\n\n2.0.34: floors with star tiles start over when Link comes back into the room, as in the original, for instance in Ganon's Tower. In a joined room their holes stayed switched.\n\n2.0.33: Link's lantern lights slanted walls too, as in the old man's cave. When Link goes from a dark room to the next and the view slides over, both rooms stay as dark as they are; the new one no longer shows fully bright until the view stops. The HD dungeon map shows the room where Link fights Agahnim in Ganon's Tower; it was plain black there. In Parallel Worlds, more doors between two rooms let Link through when the door is on another level in the next room; if one still keeps Link out, a bug report now says which doors they are.\n\n2.0.32: \"Dark wall tops\" now works in caves and houses too. In Ganon's Tower, it is dark all around the room where Link fights Agahnim, and the tops of its pillars are dark, as in the Castle Tower. A door on the lower level that shut behind Link no longer opens again as he walks back up to it. In Parallel Worlds, a door that is on another level in the next room lets Link through again."
+        },
         {
           "version": "2.0.40",
           "api": "14.3",
@@ -907,7 +917,7 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 3360
+      "downloads": 3380
     },
     {
       "id": "Randomizer",
@@ -1046,7 +1056,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 1518
+      "downloads": 1533
     },
     {
       "id": "Regeneration",
@@ -1084,7 +1094,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 748
+      "downloads": 750
     },
     {
       "id": "SNITracker",
@@ -1113,7 +1123,7 @@
           "changes": "1.0.0: first version."
         }
       ],
-      "downloads": 92
+      "downloads": 95
     },
     {
       "id": "SongsOfHyrule",
@@ -1159,7 +1169,7 @@
           "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
         }
       ],
-      "downloads": 265
+      "downloads": 266
     },
     {
       "id": "StartMenuBelow",
@@ -1193,7 +1203,7 @@
           "changes": "First version."
         }
       ],
-      "downloads": 87
+      "downloads": 89
     },
     {
       "id": "TurtleRockFluteWarp",
@@ -1229,7 +1239,7 @@
           "changes": "# 1.0.0\n\n- Add Turtle Rock Peak as a ninth flute destination. Choose GBA behavior (unlocked when the entrance opens) or Always available in mod settings."
         }
       ],
-      "downloads": 238
+      "downloads": 242
     },
     {
       "id": "Valbois",
@@ -1271,7 +1281,7 @@
           "changes": "Added on-screen setup help when the game is missing and licensed the code under MIT. Use the matching Emberburrow-Valbois.tfgame linked under About → Website."
         }
       ],
-      "downloads": 67
+      "downloads": 70
     },
     {
       "id": "Vertonung",
