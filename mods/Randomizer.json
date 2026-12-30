@@ -13,17 +13,27 @@
     "multiplayer",
     "randomizer"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-5.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.0/screenshot-6.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-6.png"
   ],
   "versions": [
+    {
+      "version": "2.2.1",
+      "api": "14.41",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/Randomizer-2.2.1.tfmod",
+      "sha256": "5203e4f97c4f1d18fd06b5dd995079f90c8394be05d8d6f9e8e8dbb43d9db6f6",
+      "size": 2108634,
+      "date": "2026-12-30",
+      "changes": "2.2.1 (beta): a new game of an inverted seed starts where it should, in your house of the Dark World or at the place you choose, instead of in front of the castle (reported by nyx_godheart, found by BeardBot).\n\n2.2.0 (beta): the item menu shows the pendants and the crystals together, and the two crystals the bomb shop asks for are red (asked by NeoSephiroth). It needs Triforge 1.11.0.\n\n2.1.1 (beta): a seed stays whole when it is played with Open Dungeons. When Trinexx or Kholdstare guards another dungeon, loading a save after a walk in its large rooms brought back the game's own bosses, entrances and medallions: Turtle Rock showed Bombos and opened with Quake (reported by Azzco).\n\nL and R change the item in hand again in the seeds whose spoiler is hidden, races and \"Spoilers: Disabled\" (reported by NeoSephiroth). A race that really does without the quick swap now says so.\n\nThe whole mod was then read again. Corrected as well, games already started included:\n\n- The night of rain no longer comes back after the uncle's gift, in inverted seeds and in games of several worlds.\n- Inverted: the frog stays with Link when he comes out of a house or a cave.\n- Archipelago without a sword: the medallions work wherever there is a Freezor, and against Kholdstare.\n- The tracker's map no longer misses the caves when only the dungeons' doors are shuffled.\n- What was collected for another player in your shops is no longer on sale.\n- The bees that a Customizer seed hides among the enemies' prizes do come.\n- A server of Archipelago that stops answering is noticed, and joined again.\n- A damaged file no longer keeps the mod from starting, nor the other seeds from being read.\n- Archipelago's seeds can be made too on a phone, a Mac or a Linux set in Swedish, Norwegian, Finnish and a few other languages.\n- Typing a name: Enter keeps it, B leaves, X erases a letter, Y pastes. Back stops a seed that is being made.\n- Some sentences of the characters were reworded, and many spelling mistakes corrected.\n\nThe mod's code is now public: https://github.com/Lejiww/Triforge-Randomizer\n\nNew in 2.1.0: the seeds of Archipelago's beta, \"A Link to the Past Beta\" (asked by Greengamer077): open its .aplttpbeta file, or the .zip of the whole game, alone or online."
+    },
     {
       "version": "2.2.0",
       "api": "14.41",

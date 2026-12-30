@@ -1,0 +1,42 @@
+{
+  "id": "DynamicControllerPrompts",
+  "name": "Dynamic Controller Prompts",
+  "author": "ItsH3x",
+  "owner": "ItsH3x",
+  "description": "Detects in real time whether you are playing on keyboard or controller (PlayStation, Xbox, Nintendo) and updates the classic Start menu icons & colors, overworld HUD extra-slot labels, and in-game dialogue prompts.\n\nSTART MENU ICONS & AUTHENTIC CONSOLE COLORS\n- Replaces Y, X, L, R, and A/Do icons live using native graphics (passes cleanly through xBRZ and CRT filters, zero overlays).\n- Matches each console's authentic button colors on the button icons, box frames, and selection rings (including the bottle submenu): PlayStation (△ green / ○ red / ✕ blue / □ pink-magenta), Xbox (Y yellow / B red / A green / X blue), and Nintendo (X blue / A red / B yellow / Y green) without affecting item icon colors.\n- Crisp geometric PlayStation symbols, universal keyboard keycaps (↵, ␣, ⇧, ⇥, ⌫, arrows), digits 0-9, punctuation, and 2-character bindings (LB, RB, L1, R1, LT, RT, CT, AL).\n\nOVERWORLD HUD EXTRA-SLOT LABELS\n- Updates Triforge's L, R, and X extra item-box labels live with your active keyboard keys or controller bindings (widescreen HUD compatible, with console-accurate face-button colors).\n\nLIVE DIALOGUE PROMPTS\n- Works out of the box on unmodified ROMs in any language ([A]/[B]/[X]/[Y], Start/Select Button, Control Pad).\n- Adapts phrasing naturally to WASD keys, Arrow Keys, custom directional keys, or D-Pad, and automatically reflows long lines to prevent SNES text overflow.\n- Adds native pixel-art PlayStation symbols and missing keyboard/Nintendo glyphs (+, *, /, ;, =, \\, `) to the dialogue font.\n- Resolves {btn:...} placeholders for localization mods (interoperates cleanly with Multi-Language Localization).\n- Automatic English / Spanish in-game options menu.",
+  "website": "https://github.com/ItsH3x/DynamicControllerPrompts",
+  "license": "MIT",
+  "tags": [
+    "controller",
+    "controls",
+    "keyboard",
+    "nintendo",
+    "playstation",
+    "prompts",
+    "ui",
+    "xbox"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-6.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/screenshot-7.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/DynamicControllerPrompts-1.0.0/DynamicControllerPrompts-1.0.0.tfmod",
+      "sha256": "b7b2d7f5073c8d909b3db98acb301c2258b848cb9c17dd82dc1cb2ba25d48f22",
+      "size": 5105082,
+      "date": "2026-12-30",
+      "changes": "1.0.0: Initial release — live Start-menu button icons with authentic console colors (including bottle submenu ring), live overworld HUD L/R/X slot labels, unmodified ROM dialogue prompt replacement with automatic line reflow, PlayStation and keyboard/Nintendo dialogue font glyphs, {btn:...} resolver, and automatic English/Spanish in-game menu."
+    }
+  ]
+}
