@@ -10,13 +10,23 @@
     "cosmetic",
     "graphics"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.2.1/screenshot-2.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/screenshot-2.png"
   ],
   "versions": [
+    {
+      "version": "1.3.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/LinkSpriteSwap-1.3.0.tfmod",
+      "sha256": "2363b280de5c639d96533f389f4807b5c54a486e73dc8aff51d79065089e417f",
+      "size": 325098,
+      "date": "2026-12-30",
+      "changes": "A new game file begins with the sprite you chose last: no need to choose it again for each new game. Options, Game file: Link in a new game file puts the game's own Link back."
+    },
     {
       "version": "1.2.1",
       "api": "14.19",
