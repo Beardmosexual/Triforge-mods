@@ -1,39 +1,7 @@
 {
   "format": 1,
-  "updated": "2026-12-31T14:37:44Z",
+  "updated": "2026-12-31T17:35:17Z",
   "mods": [
-    {
-      "id": "CharacterWeapons",
-      "name": "Character Weapons",
-      "author": "ZachDaMage",
-      "owner": "rages4calm",
-      "description": "Gives all 513 Link sprite swap characters their signature weapon with 4 sword tiers, custom shields, and ALttP-style Power Menus for Mega Man (MM1-11), Bomberman, Samus, Mega Man X/X2, Kirby, and more. Star characters in Roster & Favourites and rebind the Power Menu, power cycling and Cloud Fusion shortcuts.\n\nThe Limit Break part for Cloud is by Mochi.\n\nWorks with:\nRecommended:\n- Link sprite swap (needed to pick characters in game): pick a character to get its weapons. Character Weapons has no character picker of its own; without Link sprite swap it only works if another mod, such as a Cloud mod, or Triforge's system.linkGraphics setting supplies a matching sprite.\n- Keybind Manager (recommended): rebind the Power Menu, power cycling and Cloud Fusion shortcuts.\nWorks together:\n- Hyrule Below: floor bosses count toward power unlocks; the Power HUD and menus hide while tower cards and pickers are open.\n- Randomizer: the default Power Menu button moves from L2 to R3, and Next Fusion Form moves from Tab to G, to leave the tracker's controls free.\n- Enhanced inventory: the Power HUD and shortcuts hide while its item ring is open, and rebinding shortcuts to Start is prevented.\nWorks with limits:\n- Cloud Strife (Limit Break): takes over Cloud's weapons and Limit Breaks; every other character keeps its Character Weapons gear.\n- Cloud Strife: Summon Variant: takes over Cloud's weapons; every other character keeps its Character Weapons gear.\n- Cheats: the default Power Menu button moves from L2 to R3; Cheats cannot toggle this mod's features.\nStays out of the way:\n- Maps and menus: when a screen from Item Map and Checklist, Songs of Hyrule or Beardmo's Open Dungeons is open, this mod's HUD and shortcut inputs hide.\n- No conflicts: Dynamic Controller Prompts, Emberburrow · The Four Lanterns, Keep the Shovel, Link to the First, Living World, Moonlit Voices, Regeneration, SNI Tracker Connector, Spatial Audio, Start menu on the lower screen, Turtle Rock Flute Warp, Vertonung.",
-      "license": "MIT",
-      "tags": [
-        "addon",
-        "combat",
-        "ff7",
-        "megaman",
-        "sprite-swap",
-        "weapons"
-      ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/CharacterWeapons-3.4.2/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/CharacterWeapons-3.4.2/banner.png",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.4.2",
-          "api": "14.41",
-          "dependencies": [],
-          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/CharacterWeapons-3.4.2/CharacterWeapons-3.4.2.tfmod",
-          "sha256": "da5e8e874b9763868f16c46cde2df9ec0fc784690f3117125b144f4bc2139a12",
-          "size": 3391628,
-          "date": "2026-12-31",
-          "changes": "3.4.2-compat - Description now lists how this mod works with every other mod.\n\n3.4.1-compat - Full 22-mod Triforge catalog compatibility pass: Randomizer 2.2.1 (moves default Power Menu controller button to R3 and Next Fusion Form keyboard key from Tab to G when Randomizer is loaded, avoiding Tracker clashes), Hyrule Below 1.4.0 (hides Power HUD/menus behind 1.3/1.4 BossTips safety/tip cards and Garden picker), Keybind Manager 0.4.3 (parses bare key/button strings from ToldBind), and expanded Compatibility page covering all 22 catalog mods + sibling mods.\n\n3.4.0-compat - Implemented feature upgrades: (3) Rebindable Power Menu, Power Cycle, and Cloud Fusion shortcuts in Controls & Shortcuts submenu with Reset, Cheats/Enhanced Inventory conflict guard, and Keybind Manager (Triforge.Keybinds.v1) integration; (6) Roster & Favourites submenu to star characters and filter by Favourites Only (saved in global settings, plus star marker on active Power Menu header); (7) Compatibility submenu showing detected catalog/sibling mods and live [OK]/[X] hook status.\n\n3.3.8-compat - Rebuilt for Triforge v1.12.1 (Mod API 14.41, unchanged). Hyrule Below 1.2.0: the new Boss Rush results page and the Complaints letter page now count as tower overlays, so this mod's HUD, menus and shortcut inputs hide while either is open (looked up by reflection; older Hyrule Below versions are unaffected). All existing features unchanged.\n\n3.3.7-compat - Catalog mod compatibility: Hyrule Below (counts true floor bosses once each for power-tier unlocks, hides Power HUD/menus during tower modals), Cheats (moves default Power Menu gamepad control from L2 to R3 when Cheats is loaded to avoid L2 clash, hides HUD/blocks inputs while Cheats menu is open), Enhanced inventory & Item Map and Checklist (hides Power HUD/menus and blocks inputs while any HD mod screen is open).\n\n3.3.6-compat - Bugfix pass: redrew all 21 body-in-frame rows (Boo through Captain Toadette, plus Cloud) as weapon/effect-only frames with zero body pixels; expanded all 148 edge-touching original characters (0-269) into 72x76 un-clipped sheets (draft_expanded_6..15.png, 244 expanded characters total, 0 clipped out of 513); moved Power HUD bar to (4,16) as a movable HUD part (clear of magic meter); moved Cloud fusion label to (8,66); switched boss power-tier unlocks to Bosses.Defeated so multi-part bosses count once; updated version strings to 3.3.6-compat.\n\n3.3.5-compat - Restored full-size weapon frames for 96 characters (Madeline through Zora) whose attacks reached the edge of the original 48x52 cells. Expanded frames are 72x76. Cloud compatibility yield intact.\n\n3.3.4-compat - Roster expansion round 5: added custom 4-direction weapon frames and tier/shield icons for 43 characters (TMNT through Zora; 513/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.3-compat - Roster expansion round 4: added custom 4-direction weapon frames and tier/shield icons for 50 characters (SighnWaive through Tingle; 470/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.2-compat - Roster expansion round 3: added custom 4-direction weapon frames and tier/shield icons for 50 characters (Reimu Hakurei (RickyofKokiri) through Shy Guy; 420/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.1-compat - Roster expansion round 2: added custom 4-direction weapon frames and tier/shield icons for 50 characters (Ness through Reimu Hakurei (HoxNorf); 370/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.0-compat - Roster expansion round 1: added custom 4-direction weapon frames and tier/shield icons for 50 characters (Madeline through NES Link; 370/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.1-compat - Roster expansion round 2: added custom 4-direction weapon frames and tier/shield icons for 50 characters (Ness through Reimu Hakurei (HoxNorf); 370/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.3.0-compat - Roster expansion round 1: added custom 4-direction weapon frames and tier/shield icons for 50 characters (Madeline through NES Link; 320/513 characters drafted). Weapon-only frames (no character body in cells). Cloud compatibility yield intact.\n\n3.2.5-compat (compat patch) - Updated for Triforge v1.11.0 (API 14.41). Rebuilt against Triforge.Api 14.41; CloudStrife / CloudStrifeSummon compatibility yield unchanged.\n\n3.2.4-compat (compat patch) - Detects CloudStrifeSummon and CloudStrife via Game.Mods.IsRunning. When playing as Cloud with CloudStrifeSummon or CloudStrife loaded, Character Weapons yields Cloud's custom melee/Fusion weapons, draft body frames (draft_frames_1.png row 36 on swings and spins), built-in Limit Breaks, and boss victory fanfare so there is no sideways Cloud sprite clipping, no duplicate gauges, and no duplicate fanfare. All other characters in Character Weapons remain unchanged.\n\n3.2.3 - Merged Mochi's complete FF7 Limit Break system directly into Character Weapons (active by default when Cloud is selected, with an option to enable for all characters). Includes all 8 Limit Breaks: Braver, Cross-Slash, Blade Beam, Climhazzard, Meteorain, Finishing Touch, Omnislash, and Mochi's Level 4 ultimate upgrade Omnislash Version 5 (6-piece Fusion Sword ring blitz, reassembly snap, and 256px prismatic starburst). Uses Link Sprite Swap's Cloud sprite (no custom Cloud sprite), Triforge 1.0.9 controls (quick L+R tap < 24 frames / keyboard C+V to unleash, R2 or L+Select for the Limit Break quick-select menu, no conflict with R+Select Fusion/Materia menu or L2/O Power Menu), and automatic left-handed Link support. Automatically detects the standalone LimitBreaks mod and pauses the built-in copy to prevent double-loading.\n\n3.2.2 - Integrated batch 27 (characters 261-270: LuckwurstJoe, Luffy, Lugia, Luigi, Lumberjack, Luna Maindo, Lycanroc, Lynea, Lynel (BotW), Mad_Tears) into Content/draft_frames_5.png, draft_icons.png, draft_menu_icons.png, weapons_db.json, and powers_db.json (270 drafted characters total) with larger, more readable 4-direction weapon frames. Added R+Select second menus for Luffy (Gomu Gomu no Gatling, Gomu Gomu no Bazooka, Gomu Gomu no Whip, Red Hawk), Lugia (Hydro Pump, Psychic, Future Sight, Recover), Luigi (Green Fireball, Strobulb, Green Missile, Gooigi Slam), and Lynel (BotW) (Fireball Breath, Shock Arrow Volley, Lynel Crusher, Flame Roar). Font safety pass: replaced all non-ASCII characters (accents in Pokemon/Poke, Celes's arrow, mod menu em-dash) across weapons_db.json, powers_db.json, CharacterWeaponsMod.cs, and draft sources with ASCII equivalents, and added a strict non-ASCII check to tools/integrate_batch.py.\n\n3.2.1 - Integrated batch 26 (characters 251-260: Linja, Link, Link (Zelda 1), Link Redrawn, Little Hylian, Locke, Lord Hoell, Love Shak, Lucario, Lucas) into Content/draft_frames_5.png, draft_icons.png, draft_menu_icons.png, weapons_db.json, and powers_db.json (260 drafted characters total). Added R+Select second menus for Lucario (Force Palm, Bone Rush, Extreme Speed, Flash Cannon) and Lucas (PK Fire, PK Freeze, PK Thunder, Lifeup). Re-integrated 249 Lestat and 250 Lily with their corrected character-specific attack frames.\n\nOlder notes are left out here: they were too long for the catalogue."
-        }
-      ],
-      "downloads": 69
-    },
     {
       "id": "Cheats",
       "name": "Cheats",
@@ -79,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 1098
+      "downloads": 1130
     },
     {
       "id": "DynamicControllerPrompts",
@@ -122,7 +90,7 @@
           "changes": "1.0.0: Initial release — live Start-menu button icons with authentic console colors (including bottle submenu ring), live overworld HUD L/R/X slot labels, unmodified ROM dialogue prompt replacement with automatic line reflow, PlayStation and keyboard/Nintendo dialogue font glyphs, {btn:...} resolver, and automatic English/Spanish in-game menu."
         }
       ],
-      "downloads": 309
+      "downloads": 403
     },
     {
       "id": "EnhancedInventory",
@@ -182,7 +150,7 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 2530
+      "downloads": 2637
     },
     {
       "id": "HyruleBelow",
@@ -351,7 +319,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 1019
+      "downloads": 1064
     },
     {
       "id": "ItemMapChecklist",
@@ -408,7 +376,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 1834
+      "downloads": 1886
     },
     {
       "id": "KeepTheShovel",
@@ -454,7 +422,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 971
+      "downloads": 1002
     },
     {
       "id": "KeybindManager",
@@ -501,7 +469,7 @@
           "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ],
-      "downloads": 368
+      "downloads": 383
     },
     {
       "id": "LinkSpriteSwap",
@@ -583,7 +551,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 2497
+      "downloads": 2582
     },
     {
       "id": "LinkToTheFirst",
@@ -635,7 +603,7 @@
           "changes": "0.20.1: first version in the catalogue, still an early test. The wide bosses (Dodongo, Digdogger and Gohma) no longer hurt Link again and again while they touch him. 0.20.0: saved games go on where you saved, hints for hidden places (off at first), and in the NES look Link no longer flickers for good after a hit and the sword beam flies in line with the sword."
         }
       ],
-      "downloads": 321
+      "downloads": 352
     },
     {
       "id": "LivingWorld",
@@ -757,7 +725,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 5321
+      "downloads": 5490
     },
     {
       "id": "MoonlitVoices",
@@ -794,7 +762,7 @@
           "changes": "Standalone voice and dialogue release: 16 vowel voice banks, five themes, adjustable 75–130% text, modern reveal and faster scrolling, with optional Spatial Audio music ducking. Uses public API 14.41 and conservative walking-dialogue guards. US-English game data required for the enhanced dialogue paths."
         }
       ],
-      "downloads": 158
+      "downloads": 202
     },
     {
       "id": "MusicPacks",
@@ -833,7 +801,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 2074
+      "downloads": 2137
     },
     {
       "id": "OpenDungeons",
@@ -1076,7 +1044,7 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 4277
+      "downloads": 4498
     },
     {
       "id": "Randomizer",
@@ -1215,7 +1183,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 1752
+      "downloads": 1787
     },
     {
       "id": "Regeneration",
@@ -1253,7 +1221,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 827
+      "downloads": 846
     },
     {
       "id": "SNITracker",
@@ -1282,7 +1250,7 @@
           "changes": "1.0.0: first version."
         }
       ],
-      "downloads": 137
+      "downloads": 144
     },
     {
       "id": "SongsOfHyrule",
@@ -1328,7 +1296,7 @@
           "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
         }
       ],
-      "downloads": 324
+      "downloads": 339
     },
     {
       "id": "SpatialAudio",
@@ -1356,7 +1324,7 @@
           "changes": "Adds 48 terrain and creature footstep variants: grass, gravel, water, wood, armor, bone and squelchy slimes. Movement-driven cadence, stereo distance cues, room reverb and configurable levels. Ports Juicy Mix to supported API 14.41 buses; existing game effects keep native pan. Optional Moonlit Voices ducking. No music or game assets included."
         }
       ],
-      "downloads": 238
+      "downloads": 303
     },
     {
       "id": "StartMenuBelow",
@@ -1390,7 +1358,7 @@
           "changes": "First version."
         }
       ],
-      "downloads": 112
+      "downloads": 121
     },
     {
       "id": "TurtleRockFluteWarp",
@@ -1426,7 +1394,7 @@
           "changes": "# 1.0.0\n\n- Add Turtle Rock Peak as a ninth flute destination. Choose GBA behavior (unlocked when the entrance opens) or Always available in mod settings."
         }
       ],
-      "downloads": 337
+      "downloads": 368
     },
     {
       "id": "Valbois",
@@ -1468,7 +1436,7 @@
           "changes": "Added on-screen setup help when the game is missing and licensed the code under MIT. Use the matching Emberburrow-Valbois.tfgame linked under About → Website."
         }
       ],
-      "downloads": 95
+      "downloads": 99
     },
     {
       "id": "Vertonung",
@@ -1497,7 +1465,7 @@
           "changes": "First version: speaks the text boxes (German) with voices generated on your own PC (Qwen3-TTS, Vulkan)."
         }
       ],
-      "downloads": 142
+      "downloads": 147
     }
   ]
 }
