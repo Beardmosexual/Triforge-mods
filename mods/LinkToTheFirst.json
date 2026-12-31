@@ -3,7 +3,7 @@
   "name": "Link to the First",
   "author": "cloudhaacker, Claude AI",
   "owner": "cloudhaacker",
-  "description": "EARLY TEST. The first quest of the original NES game, played inside Triforge: the whole overworld, all nine dungeons and the ending. Play it in Zelda 3's look or in the classic NES look, scrolling smoothly or screen by screen, and switch at any time. Maps that fill in as you explore, optional hints, saves that go on where you stopped, achievements of its own.\n\nYou need your own NES ROM file (.nes, the original USA version works best): the mod asks for it once and copies it into its folder on your computer. No ROM and no game graphics, music or text are included, and please don't ask for them. It does not use the Internet.\n\nIt is not finished: the second quest is not in, and nobody has reported a full playthrough yet. Give it a profile of its own and start a new game file.\n\nIdeas, design and testing by cloudhaacker. All of the code by Claude, Anthropic's AI. A fan project, not made or approved by Nintendo.",
+  "description": "EARLY TEST. The original NES game, played inside Triforge: the whole overworld, both quests with their nine dungeons each, and the endings. Play it in Zelda 3's look or in the classic NES look, scrolling smoothly or screen by screen, and switch at any time. Maps that fill in as you explore, optional hints, saves that go on where you stopped, achievements of its own.\n\nYou need your own NES ROM file (.nes, the original USA version works best): the mod asks for it once and copies it into its folder on your computer. No ROM and no game graphics, music or text are included, and please don't ask for them. It does not use the Internet.\n\nIt is not finished, and nobody has reported a full playthrough yet. Give it a profile of its own and start a new game file.\n\nIdeas, design and testing by cloudhaacker. All of the code by Claude, Anthropic's AI. A fan project, not made or approved by Nintendo.",
   "website": "https://github.com/cloudhaacker/Link-to-the-First",
   "license": "MIT",
   "tags": [
@@ -16,17 +16,27 @@
     "quest",
     "retro"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-1.jpg",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-5.jpg",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.20.1/screenshot-6.jpg"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-1.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-5.jpg",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/screenshot-6.jpg"
   ],
   "versions": [
+    {
+      "version": "0.25.0",
+      "api": "14.3",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkToTheFirst-0.25.0/LinkToTheFirst-0.25.0.tfmod",
+      "sha256": "1274e3db8cfe14f9244ec2f043648f4fadac2d0bfec40e6bc088a5a01fe82cd6",
+      "size": 956046,
+      "date": "2026-12-31",
+      "changes": "0.25.0: outdoors, Link's arrows, boomerang and sword beam fly over water, rocks and trees, as in the NES original, and so do the enemies' arrows. Octoroks' rocks still break on them. In smooth scrolling, enemies no longer turn back at a fixed line: the further one follows you from its own screen, the sooner it loses interest and goes home, and nobody waits for you at the border. 0.24.0: in smooth scrolling, enemies follow you as in Zelda 3: a little way off their own screen and only a few at a time, then they turn round and go home. The unseen wall they kept bumping into is gone (screen by screen keeps the NES rule). Enemies in dungeon rooms come out of smoke, so you have a moment to look round as you walk in, and so do those in view as you come out of a cave or dungeon. With the Open Dungeons mod, the hidden magic meter no longer leaves a dark shape in the lantern's light. 0.23.0: enemies outdoors behave as in the NES original. Screen by screen has only the enemies of the screen you are on: they come out of smoke once you are there, never right beside you, and start afresh each time you come back. No enemy leaves its screen any more, in smooth scrolling too, and Peahats no longer chase you all the time. A new option, Enemies outdoors, has fewer of them for smooth scrolling. The secret hint now plays each time you come to a screen, and can go on sparkling until you have opened what is there. Leevers and Zols flash when they are hit. 0.22.1: the dungeon maps have a closer view too, as the overworld has: look around room by room. 0.22.0: the second quest. After the ending the game offers it, and your file goes over to it as in 1986: other dungeons, other secrets, three hearts and no sword. New game files can start with it from the options, or by naming the file ZELDA. It brings its own rules: red bubbles that take your sword until a blue one or a fairy gives it back, Stalfos that throw swords, tougher Ropes, and old men who want your life or your money. Keys now work in every dungeon and the ones from shops open doors at last, enemies' shots hit as hard as they should, and the shield stops them when you face them. 0.21.2: enemies hit as hard and take as many blows as in the NES original, by the numbers in your ROM. The touch of Darknuts, Wizzrobes, Vires, Lanmolas, Patras, Manhandla and Ganon did no damage at all, Lynels shrugged off the first two swords, and some enemies were too strong. The rings now halve every hit as they should, red and blue enemies differ again, and each boss minds only the weapons it did in 1986. 0.21.1: the overworld has its own song again when the Randomizer mod is on too (Zelda 3's Lost Woods song played instead), and the game can be saved in the middle of a fight with a boomerang thrower or a boss of several parts. 0.21.0: Zelda 1's own sound effects, made from your ROM: with the NES look, always, or a kind at a time, with buttons to listen to both games' sounds. With them the sea is heard along the coast, bosses roar from rooms away, and steps are heard on the way into and out of caves and dungeons."
+    },
     {
       "version": "0.20.1",
       "api": "14.3",
