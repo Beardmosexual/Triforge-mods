@@ -3,7 +3,7 @@
   "name": "Hyrule Below",
   "author": "Crono",
   "owner": "rages4calm",
-  "description": "Climb a tower of 100 floors that is new every time, with the real Hyrule far below you. Bosses, levels, riddles and gardens. Start a new game file to choose it; your adventure stays as it is.",
+  "description": "Climb a tower of 100 floors that is new every time, with the real Hyrule far below you. Bosses, levels, riddles and gardens. Start a new game file to choose it; your adventure stays as it is. Online rankings if you turn them on: only then it goes on the Internet.",
   "website": "https://github.com/rages4calm/Triforge-Hyrule-Below",
   "license": "MIT",
   "tags": [
@@ -13,17 +13,27 @@
     "rpg",
     "tower"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-5.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-6.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/screenshot-6.png"
   ],
   "versions": [
+    {
+      "version": "1.4.0",
+      "api": "14.32",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.0/HyruleBelow-1.4.0.tfmod",
+      "sha256": "10956c05ae1806efa0adb10629b98a5d4e23b1f074d7b89d40bc31bed86fe742",
+      "size": 13732841,
+      "date": "2026-12-31",
+      "changes": "1.4.0: the whole world climbs with you\n\n- Online rankings, if you want them: Tower of the day (who comes highest today) and Boss rush (who beats all ten fastest). OFF until you turn them on: Options > Mods > Hyrule Below > Online rankings. The boards: https://carl-prewitt.com/mods/hyrule-below/rankings.html\n- With them on, the mod goes on the Internet and sends the result of a Tower of the day or a Boss rush to that website: the name of your game file, floor, time, falls, losses, level, beaten foes, gifts, boss times, the mod's version, and a random player number the mod made up for this alone. Nothing else, and nothing from any other way to play. \"Delete my results\" takes it all away again.\n- With them off nothing is sent, and everything plays as before.\n- A climb with a loaded save state or the debug mode is not ranked.\n- Climbs you have begun go on. For the boards, begin a new one.\n\n1.3.0: the bosses explain themselves\n\n- Lost to a boss or a captain? The tower tells you what went wrong. From the second time on you get a safety card with every step. Before the boss, in the hall by the stairs, A opens it again. New option: Boss tips (After a loss, Always, Never).\n- You hear and see whether a blow counted: a cry and a yellow star, or a dull clink and a grey cross. Suggested by AzureVice, thank you!\n- Stuck in one of our nine boss fights? Small pictures in the room show what to do, and the hints come sooner each time you lose.\n- Bosses and later captains are fairer: they stay open longer, warn earlier and hit less hard. The pairs on floors 55 and 85 are much easier. The Hard climb stays hard.\n- A captain driven over the edge by your blows hangs there now, on every floor where he can. Before, only the one on floor 45 did.\n- When one of two captains is beaten, the tower says that the door waits for both.\n- Fixed: a big boss was gone, but his bar stayed and the door did not open. Reported by KillerZBlackmage.\n- Fixed: B at the question of a new file started the normal adventure. It only goes to the other choice now.\n- Fixed: the hints for captains and the roof did not come with Announcements switched off.\n- The shop: the third upgrade costs as much as the other two. It was too cheap by mistake. The heart keeps its price.\n- Climbs you have begun go on.\n- All bosses, riddles and gifts are explained, with small films: https://carl-prewitt.com/mods/\n\n1.2.0\n\n- Four new bosses of our own, so all nine below the roof are ours now: Exact Change (floor 20, a vending machine; please do not order E5), The Reviewer (40, gives your fight stars), The Lift (60, has noticed that you take the stairs) and The Head Chef (80, tastes everything himself). Each brings its own songs.\n- Two more ways to play. Tower of the day: everybody who starts it on the same day gets the same tower; it remembers your best floor and your days in a row. Boss rush: every big boss, one after the other, with a clock. There is a net, but it is not free.\n- Somebody else is climbing: Hortensia Furst. Race her to the next garden; if you win, she pays. You would rather be alone? Options > Mods > Hyrule Below > Rival, before a new climb.\n- Tower soundtrack (Options > Mods > Hyrule Below): choose the music for every part of the tower and for each boss, and listen first. The game's tunes, our songs, your music pack, or your own files (.pcm, .ogg, .mp3, .wav). Packs made for other games go into the Music folder shown on that page.\n- A jukebox in every garden. It takes no coins.\n- The music gets thinner the higher you climb, and runs backwards while you fall. Both can be switched off.\n- A new tower for every climb. The tower is made from the name of the file; a new file with a name you have used before now gets the next one (LINK, LINK 2, LINK 3...). At the question of a new file you see which one it is, and X and Y choose another. The same name and number is the same tower for your friends too. Asked by Aki Iwata, thank you!\n- Fixed: the big bosses went on fighting while the item menu, the map or a text was open, and a blow of that time fell on you the moment you closed it. They stand still now. Reported by Aki Iwata.\n- Triforge's option New game with what you won no longer asks about the tower in the middle of your game.\n- Climbs you have begun go on. A big boss you had wounded but not beaten is somebody else now, and keeps the wounds.\n\n1.1.0\n\n- You can see how you are climbing. Each way to play has a sign of its own: at the question of a new file, beside the floor in the lower left corner, and on the hero's page. When you load a climb, the tower also tells you.\n- Five songs of our own for five bosses of our own: The Front Desk has hold music, The Cleaning Staff a housework tune (it swallows that too), Mother Cluck a banjo, Saturday Knight disco to his own beat, and Count Taxula a sad waltz. Options > Mods > Hyrule Below > Boss songs turns them off.\n- Music packs: big packs made for the randomizers have a tune for each dungeon and each boss. The tower plays them now: every ten floors get the tune of the dungeon they look like, and the big bosses their own. Other packs play as before.\n- The map button opens a map of the tower: all hundred floors, where you are, how high you have been, and a picture of every floor you have seen with the chests you left shut. Up and Down look at other floors.\n- Fixed: a save state made in the item menu (also the one made when you close the game there) no longer lets the next menu run round and round.\n- Climbs you have begun go on.\n\nOlder versions: https://github.com/rages4calm/Triforge-Hyrule-Below/releases"
+    },
     {
       "version": "1.3.0",
       "api": "14.32",
