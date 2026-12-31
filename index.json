@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-31T00:20:22Z",
+  "updated": "2026-12-31T01:31:13Z",
   "mods": [
     {
       "id": "Cheats",
@@ -47,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 1029
+      "downloads": 1035
     },
     {
       "id": "DynamicControllerPrompts",
@@ -90,7 +90,7 @@
           "changes": "1.0.0: Initial release — live Start-menu button icons with authentic console colors (including bottle submenu ring), live overworld HUD L/R/X slot labels, unmodified ROM dialogue prompt replacement with automatic line reflow, PlayStation and keyboard/Nintendo dialogue font glyphs, {btn:...} resolver, and automatic English/Spanish in-game menu."
         }
       ],
-      "downloads": 151
+      "downloads": 170
     },
     {
       "id": "EnhancedInventory",
@@ -150,7 +150,7 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 2236
+      "downloads": 2269
     },
     {
       "id": "HyruleBelow",
@@ -167,17 +167,27 @@
         "rpg",
         "tower"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-5.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.2.0/screenshot-6.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/screenshot-6.png"
       ],
       "versions": [
+        {
+          "version": "1.3.0",
+          "api": "14.32",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.3.0/HyruleBelow-1.3.0.tfmod",
+          "sha256": "4b06687cb5b252a7177e580bf6013f698558a2b8bdcbde5286c18dd8f30eae69",
+          "size": 13724796,
+          "date": "2026-12-31",
+          "changes": "1.3.0: the bosses explain themselves\n\n- Lost to a boss or a captain? The tower tells you what went wrong. From the second time on you get a safety card with every step. Before the boss, in the hall by the stairs, A opens it again. New option: Boss tips (After a loss, Always, Never).\n- You hear and see whether a blow counted: a cry and a yellow star, or a dull clink and a grey cross. Suggested by AzureVice, thank you!\n- Stuck in one of our nine boss fights? Small pictures in the room show what to do, and the hints come sooner each time you lose.\n- Bosses and later captains are fairer: they stay open longer, warn earlier and hit less hard. The pairs on floors 55 and 85 are much easier. The Hard climb stays hard.\n- A captain driven over the edge by your blows hangs there now, on every floor where he can. Before, only the one on floor 45 did.\n- When one of two captains is beaten, the tower says that the door waits for both.\n- Fixed: a big boss was gone, but his bar stayed and the door did not open. Reported by KillerZBlackmage.\n- Fixed: B at the question of a new file started the normal adventure. It only goes to the other choice now.\n- Fixed: the hints for captains and the roof did not come with Announcements switched off.\n- The shop: the third upgrade costs as much as the other two. It was too cheap by mistake. The heart keeps its price.\n- Climbs you have begun go on.\n- All bosses, riddles and gifts are explained, with small films: https://carl-prewitt.com/mods/\n\n1.2.0\n\n- Four new bosses of our own, so all nine below the roof are ours now: Exact Change (floor 20, a vending machine; please do not order E5), The Reviewer (40, gives your fight stars), The Lift (60, has noticed that you take the stairs) and The Head Chef (80, tastes everything himself). Each brings its own songs.\n- Two more ways to play. Tower of the day: everybody who starts it on the same day gets the same tower; it remembers your best floor and your days in a row. Boss rush: every big boss, one after the other, with a clock. There is a net, but it is not free.\n- Somebody else is climbing: Hortensia Furst. Race her to the next garden; if you win, she pays. You would rather be alone? Options > Mods > Hyrule Below > Rival, before a new climb.\n- Tower soundtrack (Options > Mods > Hyrule Below): choose the music for every part of the tower and for each boss, and listen first. The game's tunes, our songs, your music pack, or your own files (.pcm, .ogg, .mp3, .wav). Packs made for other games go into the Music folder shown on that page.\n- A jukebox in every garden. It takes no coins.\n- The music gets thinner the higher you climb, and runs backwards while you fall. Both can be switched off.\n- A new tower for every climb. The tower is made from the name of the file; a new file with a name you have used before now gets the next one (LINK, LINK 2, LINK 3...). At the question of a new file you see which one it is, and X and Y choose another. The same name and number is the same tower for your friends too. Asked by Aki Iwata, thank you!\n- Fixed: the big bosses went on fighting while the item menu, the map or a text was open, and a blow of that time fell on you the moment you closed it. They stand still now. Reported by Aki Iwata.\n- Triforge's option New game with what you won no longer asks about the tower in the middle of your game.\n- Climbs you have begun go on. A big boss you had wounded but not beaten is somebody else now, and keeps the wounds.\n\n1.1.0\n\n- You can see how you are climbing. Each way to play has a sign of its own: at the question of a new file, beside the floor in the lower left corner, and on the hero's page. When you load a climb, the tower also tells you.\n- Five songs of our own for five bosses of our own: The Front Desk has hold music, The Cleaning Staff a housework tune (it swallows that too), Mother Cluck a banjo, Saturday Knight disco to his own beat, and Count Taxula a sad waltz. Options > Mods > Hyrule Below > Boss songs turns them off.\n- Music packs: big packs made for the randomizers have a tune for each dungeon and each boss. The tower plays them now: every ten floors get the tune of the dungeon they look like, and the big bosses their own. Other packs play as before.\n- The map button opens a map of the tower: all hundred floors, where you are, how high you have been, and a picture of every floor you have seen with the chests you left shut. Up and Down look at other floors.\n- Fixed: a save state made in the item menu (also the one made when you close the game there) no longer lets the next menu run round and round.\n- Climbs you have begun go on.\n\n1.0.3\n\n- After a long fall, floors you had been on before are whole again. Before, bridges and squares could be drawn although they were still holes (star floors, cracked floors, big boss floors), and the playback of a bug report could show something else than the game. Reported by Aki Iwata, thank you!\n\n1.0.2\n\n- Count Taxula (floor 90): in a long fight he no longer vanishes with \"That was our mistake\". His receipt keeps one line for each thing he counts.\n- The bed riddle: coming back to the floor leaves no invisible wall where the bed had stood, and the crates are there again when the riddle is solved.\n- The bed riddle: who falls into a crate from the floor above bounces off it, and is no longer stuck.\n\n1.0.1: out of beta\n\n- Star floors and cracked floors: a square holds you while it shakes. Then the hole opens and the square drops in the same moment. Before, you fell through a floor that still looked whole.\n- Link stands still while you choose a gift card. Left and right no longer walk him about.\n- Japanese version of the game: the tower's own texts can be read, in English. Before, a large dark box with scraps of letters came up.\n\n1.0.0\n\n- New, open from the start: Puzzle climb. Half of the hundred floors are riddles and half are fights. Press Left or Right at the question of a new file. The ordinary Climb stays as it was.\n- Five new bosses of our own, in every way to play: The Front Desk (floor 10), The Cleaning Staff (30), Mother Cluck (50), Saturday Knight (70) and Count Taxula (90).\n- Twelve kinds of riddles, and each comes back harder: a plate with legs, a chicken choir, three guards who lie, a sleeping guard to park in his bed, chickens on a scale, a quiz about your own climb, and one plate you must not step on.\n- Nobody gets stuck, and nobody is hurried: the stairs no longer open by themselves after four minutes. You get a hint, later a better one, and then you may knock and Gerald opens (no prize). If a room is broken, the stairs open at once and the log says why, so a bug report helps us.\n- In every climb: Gerald, who cleans the tower and has noticed your thing with pots. Thirty complaints to the management to find. A seller who falls past you now and then. Guests in the lift. And if you stand still for long enough, a chicken.\n- Odd foes: Big Doug, Tiny Tim, the Manager with his interns, and three more. They have opinions.\n- Four new gifts, 18 in all: Good Ears (hints come sooner) and Backstage Pass (skip a riddle, keep the prize) in the Puzzle climb, Show-Off (solve things, hit harder, until hurt) and Bodyguard (a chicken) in every climb. They are made with the perks of Triforge's modding API, so other mods can work with them.\n- After every captain and boss Gerald reviews your fight, with a grade and a few rupees.\n- A secret code. We say nothing.\n- The Hinox on floor 45: if your blows get you nowhere, the game tells you again how he is beaten.\n- Link can be seen while he falls through a hole.\n- Climbs you have begun go on. Needs a Triforge newer than 1.0.8.\n\nOlder versions: https://github.com/rages4calm/Triforge-Hyrule-Below/releases"
+        },
         {
           "version": "1.2.0",
           "api": "14.32",
@@ -289,7 +299,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 831
+      "downloads": 848
     },
     {
       "id": "ItemMapChecklist",
@@ -346,7 +356,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 1726
+      "downloads": 1738
     },
     {
       "id": "KeepTheShovel",
@@ -392,7 +402,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 902
+      "downloads": 909
     },
     {
       "id": "KeybindManager",
@@ -439,7 +449,7 @@
           "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ],
-      "downloads": 341
+      "downloads": 344
     },
     {
       "id": "LinkSpriteSwap",
@@ -521,7 +531,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 2293
+      "downloads": 2312
     },
     {
       "id": "LinkToTheFirst",
@@ -563,7 +573,7 @@
           "changes": "0.20.1: first version in the catalogue, still an early test. The wide bosses (Dodongo, Digdogger and Gohma) no longer hurt Link again and again while they touch him. 0.20.0: saved games go on where you saved, hints for hidden places (off at first), and in the NES look Link no longer flickers for good after a hit and the sword beam flies in line with the sword."
         }
       ],
-      "downloads": 210
+      "downloads": 216
     },
     {
       "id": "LivingWorld",
@@ -685,7 +695,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 4833
+      "downloads": 4906
     },
     {
       "id": "MoonlitVoices",
@@ -722,7 +732,7 @@
           "changes": "Standalone voice and dialogue release: 16 vowel voice banks, five themes, adjustable 75–130% text, modern reveal and faster scrolling, with optional Spatial Audio music ducking. Uses public API 14.41 and conservative walking-dialogue guards. US-English game data required for the enhanced dialogue paths."
         }
       ],
-      "downloads": 46
+      "downloads": 59
     },
     {
       "id": "MusicPacks",
@@ -761,7 +771,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 1913
+      "downloads": 1933
     },
     {
       "id": "OpenDungeons",
@@ -984,7 +994,7 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 3664
+      "downloads": 3745
     },
     {
       "id": "Randomizer",
@@ -1123,7 +1133,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 1608
+      "downloads": 1621
     },
     {
       "id": "Regeneration",
@@ -1161,7 +1171,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 775
+      "downloads": 779
     },
     {
       "id": "SNITracker",
@@ -1190,7 +1200,7 @@
           "changes": "1.0.0: first version."
         }
       ],
-      "downloads": 111
+      "downloads": 114
     },
     {
       "id": "SongsOfHyrule",
@@ -1236,7 +1246,7 @@
           "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
         }
       ],
-      "downloads": 287
+      "downloads": 290
     },
     {
       "id": "SpatialAudio",
@@ -1264,7 +1274,7 @@
           "changes": "Adds 48 terrain and creature footstep variants: grass, gravel, water, wood, armor, bone and squelchy slimes. Movement-driven cadence, stereo distance cues, room reverb and configurable levels. Ports Juicy Mix to supported API 14.41 buses; existing game effects keep native pan. Optional Moonlit Voices ducking. No music or game assets included."
         }
       ],
-      "downloads": 86
+      "downloads": 105
     },
     {
       "id": "StartMenuBelow",
@@ -1334,7 +1344,7 @@
           "changes": "# 1.0.0\n\n- Add Turtle Rock Peak as a ninth flute destination. Choose GBA behavior (unlocked when the entrance opens) or Always available in mod settings."
         }
       ],
-      "downloads": 270
+      "downloads": 275
     },
     {
       "id": "Valbois",
@@ -1376,7 +1386,7 @@
           "changes": "Added on-screen setup help when the game is missing and licensed the code under MIT. Use the matching Emberburrow-Valbois.tfgame linked under About → Website."
         }
       ],
-      "downloads": 76
+      "downloads": 77
     },
     {
       "id": "Vertonung",
