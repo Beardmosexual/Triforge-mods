@@ -1,0 +1,32 @@
+{
+  "id": "NoBossHearts",
+  "name": "No boss hearts",
+  "author": "Triforge",
+  "owner": "Lejiww",
+  "description": "A challenge: the bosses give no heart any more. They leave an empty one, and the dungeon ends as always. Ten hearts at most, in place of twenty. Choose which bosses still give theirs, one by one or all at once.",
+  "website": "https://github.com/Lejiww/Triforge-NoBossHearts",
+  "license": "MIT",
+  "tags": [
+    "challenge",
+    "difficulty",
+    "hearts"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/screenshot-2.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.44",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/NoBossHearts-1.0.0.tfmod",
+      "sha256": "aa8419f92b10467458b7a5442ce7e16c743372b650d1f776ad3c4f04e461c5dd",
+      "size": 561522,
+      "date": "2026-12-31",
+      "changes": "First version. The bosses leave an empty heart: ten hearts at most, in place of twenty. A page chooses which bosses still give theirs, one by one or all at once. An idea from mattcat83."
+    }
+  ]
+}
