@@ -1,0 +1,34 @@
+{
+  "id": "ZeldaII",
+  "name": "Zelda II",
+  "author": "Krystovirus",
+  "owner": "Krystovirus",
+  "description": "Zelda II: The Adventure of Link (1987) in Triforge, played from your own .nes file: in wide screen, with its land painted anew or as it was, with save states, going back in time, achievements and the lower screen. It is not an emulator: the game's logic runs as C#. Put it in a profile of its own: that profile plays Zelda II. No ROM and nothing of the game is in the mod.",
+  "website": "https://github.com/Krystovirus/Triforge-ZeldaII",
+  "license": "MIT",
+  "tags": [
+    "second screen",
+    "total conversion",
+    "widescreen"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/screenshot-4.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "api": "14.42",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/ZeldaII-1.0.1/ZeldaII-1.0.1.tfmod",
+      "sha256": "918fef602324768d41fde8143704d677af1b737a32704faef846ff60f2fa5da3",
+      "size": 1380229,
+      "date": "2026-12-31",
+      "changes": "The pause menu can save, and says before the title what is not saved yet."
+    }
+  ]
+}
