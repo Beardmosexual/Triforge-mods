@@ -48,7 +48,7 @@ pictures, its versions and its author.
 From 28 December 2026 on, for each mod and each new version:
 
 1. **The automatic check** ([what it looks at](#what-is-checked-on-a-pull-request)).
-2. **The source code**: it is open, on GitHub, under an open license. It is read, compiled again and compared with the package.
+2. **The source code**: it is open, on its author's GitHub, under the MIT license as Triforge is. It is read, compiled again and compared with the package.
 3. **What is in the package**: the pictures, the sounds and the texts are looked at, with what `CREDITS.txt` says of them.
 4. **A trial** in the game.
 5. **The merge**, by hand. The mod is on the Browse page a few minutes later.

@@ -11,9 +11,11 @@ You need a GitHub account, and your mod's source code open there. That is all: n
 ## Your source code is open, on GitHub
 
 **Every mod and every new version is accepted only with its source code, whoever made it.** A mod is a program that runs on players'
-computers: everyone must be able to read what it does. This holds for everything accepted from 28 December 2026 on.
+computers: everyone must be able to read what it does. There is no exception, for anyone.
 
-- **Where**: a public repository of GitHub, with an open license (MIT, Apache, GPL...).
+- **Where**: a public repository of your own GitHub account, from which you propose the mod yourself.
+- **Its license: MIT**, the same as Triforge's, for all that you made yourself (since 31 December 2026). What others made keeps its own
+  free license, written in `CREDITS.txt` (see below).
 - **The link**: in your mod's `Website`, or in the pull request.
 - **The very version you propose**: a tag with its number (`v1.2.0`), or the link of its commit.
 - The repository follows the same rules as the package: nothing of a game in it, nothing you have no right to share.
