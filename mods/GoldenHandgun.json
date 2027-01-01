@@ -1,0 +1,28 @@
+{
+  "id": "GoldenHandgun",
+  "name": "Golden Musket",
+  "author": "Cisco",
+  "owner": "CiscoRamon23",
+  "description": "Adds a golden musket to the game. Gun sprite by AuraSoft (Aura Game Studio): https://auragamestudio.itch.io/pixel-art-gun-icons-16x16?download",
+  "website": "https://github.com/CiscoRamon23/GoldenMusket",
+  "license": "MIT",
+  "tags": [
+    "items",
+    "rpg",
+    "v1.0.0"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/GoldenHandgun-1.0.0/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.44",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/GoldenHandgun-1.0.0/GoldenHandgun-1.0.0.tfmod",
+      "sha256": "7665ee548e2757d822f1b8abe4204150193f855f5eafb6ce5cab013924be1a21",
+      "size": 135802,
+      "date": "2027-01-01",
+      "changes": "initial release 1.0.0"
+    }
+  ]
+}
