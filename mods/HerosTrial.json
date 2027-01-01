@@ -13,18 +13,29 @@
     "hardcore",
     "quests"
   ],
-  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/icon.png",
-  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/banner.png",
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/banner.png",
   "screenshots": [
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-1.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-2.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-3.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-4.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-5.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-6.png",
-    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/screenshot-7.png"
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-6.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-7.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-8.png"
   ],
   "versions": [
+    {
+      "version": "2.2.0",
+      "api": "14.47",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/HerosTrial-2.2.0.tfmod",
+      "sha256": "d8ca08e82862ec43439ce5e3c547bdec1cb8b0a4dec93f7b27153a4e16d4d2d2",
+      "size": 2755595,
+      "date": "2027-01-01",
+      "changes": "2.2.0: every trial has a code. Give it to your friends: whoever enters it as a new game begins gets the same challenges and the same goals or bingo card, any day. Asked by James Lovelace. 2.1.0: the bingo card can stay on the screen while you play, small or large, and a button of your choice shows your quest at once. Both are off until you choose them. Asked by James Lovelace. 2.0.1: the game no longer stops as Link enters a shop, with Open Dungeons and a seed of the Randomizer. A new icon and a new banner. 2.0.0: No boss hearts becomes Hero's Trial. 23 trials ready made and 26 challenges that add up, sealed as a new game begins. Zelda is safe already and the sword is in a chest at home, so the adventure starts at once: one life, no healing, one hit, a blunt sword, clocks, curses... Quests: goals drawn at random, a bingo card, the quest of the day, a quest without end. The figures of your whole adventure at the end. Several players share their lives, and who is out watches the others. The bosses that leave no heart are still there, as one of the trials."
+    },
     {
       "version": "2.1.0",
       "api": "14.47",
