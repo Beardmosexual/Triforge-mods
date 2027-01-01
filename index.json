@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2027-01-01T03:50:23Z",
+  "updated": "2027-01-01T23:25:38Z",
   "mods": [
     {
       "id": "Cheats",
@@ -47,7 +47,7 @@
           "changes": "1.1.0\n\n- Works with the Keybind Manager mod by Ficus117: what opens the cheats is in its table (Options > Controls > Keybinds), with a warning when something else uses the same key or button. You do not need that mod.\n- What you chose before stays."
         }
       ],
-      "downloads": 1204
+      "downloads": 1334
     },
     {
       "id": "DynamicControllerPrompts",
@@ -90,14 +90,14 @@
           "changes": "1.0.0: Initial release — live Start-menu button icons with authentic console colors (including bottle submenu ring), live overworld HUD L/R/X slot labels, unmodified ROM dialogue prompt replacement with automatic line reflow, PlayStation and keyboard/Nintendo dialogue font glyphs, {btn:...} resolver, and automatic English/Spanish in-game menu."
         }
       ],
-      "downloads": 608
+      "downloads": 836
     },
     {
       "id": "EnhancedInventory",
       "name": "Enhanced inventory",
       "author": "Triforge",
       "owner": "Lejiww",
-      "description": "Start opens a ring of your items: turn it to choose the item for Y (each bottle apart), see your equipment, pendants and crystals; L / R turn to the other mods' inventory pages. Replaces the game's item menu.",
+      "description": "Start opens a ring of your items: turn it to choose the item for Y (each bottle apart), see your equipment, pendants and crystals; L, R or X held puts it on that button, when the game has items on them; L / R turn to the other mods' inventory pages. Replaces the game's item menu.",
       "website": "https://github.com/Lejiww/Triforge-EnhancedInventory",
       "license": "MIT",
       "tags": [
@@ -105,10 +105,23 @@
         "items",
         "menu"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.3.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.3.0/banner.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.4.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.4.0/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.4.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.4.0/screenshot-2.png"
+      ],
       "versions": [
+        {
+          "version": "1.4.0",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/EnhancedInventory-1.4.0/EnhancedInventory-1.4.0.tfmod",
+          "sha256": "f2cfa073a4c4800a22f627985466e3b720bc139b8a7b202985d143f5a9ee22c4",
+          "size": 536217,
+          "date": "2027-01-01",
+          "changes": "With Triforge's option \"Items on L and R\", the ring puts an item on L, R or X too: hold the button and press A; once more takes it off (asked for by Vaskie). Each bottle can have a button of its own. On a phone, touch the button at the foot, then the item."
+        },
         {
           "version": "1.3.0",
           "api": "14.41",
@@ -150,7 +163,133 @@
           "changes": "An item ring in place of the game's item menu: turn it to choose the item for Y (each bottle apart), see the equipment, pendants and crystals; L / R turn to the other mods' inventory pages."
         }
       ],
-      "downloads": 2867
+      "downloads": 3324
+    },
+    {
+      "id": "GbaSoundPack",
+      "name": "GBA Sound Pack",
+      "author": "bladernrfan2019",
+      "owner": "bladernrfan2019",
+      "description": "Adds GBA-style Link voice triggers (swings, spin attack, jump, hurt, shock, pit fall, and death) with on/off and volume controls. Bring-your-own WAV files. Please see README in Mod folder for details.",
+      "website": "https://github.com",
+      "license": "MIT",
+      "tags": [
+        "audio"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/GbaSoundPack-1.2.0/icon.png",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "api": "14.44",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/GbaSoundPack-1.2.0/GbaSoundPack-1.2.0.tfmod",
+          "sha256": "ed447538ea007fc0413ec6a8f632b40addcf62897da5fa8e6390629ed03f72ff",
+          "size": 420479,
+          "date": "2027-01-01"
+        }
+      ],
+      "downloads": 67
+    },
+    {
+      "id": "GoldenHandgun",
+      "name": "Golden Musket",
+      "author": "Cisco",
+      "owner": "CiscoRamon23",
+      "description": "Adds a golden musket to the game. Gun sprite by AuraSoft (Aura Game Studio): https://auragamestudio.itch.io/pixel-art-gun-icons-16x16?download",
+      "website": "https://github.com/CiscoRamon23/GoldenMusket",
+      "license": "MIT",
+      "tags": [
+        "items",
+        "rpg",
+        "v1.0.0"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/GoldenHandgun-1.0.0/icon.png",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "14.44",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/GoldenHandgun-1.0.0/GoldenHandgun-1.0.0.tfmod",
+          "sha256": "7665ee548e2757d822f1b8abe4204150193f855f5eafb6ce5cab013924be1a21",
+          "size": 135802,
+          "date": "2027-01-01",
+          "changes": "initial release 1.0.0"
+        }
+      ],
+      "downloads": 0
+    },
+    {
+      "id": "HerosTrial",
+      "name": "Hero's Trial",
+      "author": "Triforge",
+      "owner": "Lejiww",
+      "description": "Challenges for the original game, chosen as a new game begins and sealed until its end: one life, no healing, a blunt sword, clocks, curses... Or a quest: a few goals drawn at random, a bingo card, goals without end. They all add up, alone or with several players. At the end, won or lost, the figures of your whole adventure. Everything explained: https://github.com/Lejiww/Triforge-HerosTrial/wiki",
+      "website": "https://github.com/Lejiww/Triforge-HerosTrial",
+      "license": "MIT",
+      "tags": [
+        "bingo",
+        "challenge",
+        "difficulty",
+        "hardcore",
+        "quests"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-6.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-7.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/screenshot-8.png"
+      ],
+      "versions": [
+        {
+          "version": "2.2.0",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.2.0/HerosTrial-2.2.0.tfmod",
+          "sha256": "d8ca08e82862ec43439ce5e3c547bdec1cb8b0a4dec93f7b27153a4e16d4d2d2",
+          "size": 2755595,
+          "date": "2027-01-01",
+          "changes": "2.2.0: every trial has a code. Give it to your friends: whoever enters it as a new game begins gets the same challenges and the same goals or bingo card, any day. Asked by James Lovelace. 2.1.0: the bingo card can stay on the screen while you play, small or large, and a button of your choice shows your quest at once. Both are off until you choose them. Asked by James Lovelace. 2.0.1: the game no longer stops as Link enters a shop, with Open Dungeons and a seed of the Randomizer. A new icon and a new banner. 2.0.0: No boss hearts becomes Hero's Trial. 23 trials ready made and 26 challenges that add up, sealed as a new game begins. Zelda is safe already and the sword is in a chest at home, so the adventure starts at once: one life, no healing, one hit, a blunt sword, clocks, curses... Quests: goals drawn at random, a bingo card, the quest of the day, a quest without end. The figures of your whole adventure at the end. Several players share their lives, and who is out watches the others. The bosses that leave no heart are still there, as one of the trials."
+        },
+        {
+          "version": "2.1.0",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.1.0/HerosTrial-2.1.0.tfmod",
+          "sha256": "b8e169f2d595d9b12036637b5f6ec77dba34de472393886ab7ec4ad0859f9fb7",
+          "size": 2553737,
+          "date": "2027-01-01",
+          "changes": "2.1.0: the bingo card can stay on the screen while you play, small or large, and a button of your choice shows your quest at once. Both are off until you choose them. Asked by James Lovelace. 2.0.1: the game no longer stops as Link enters a shop, with Open Dungeons and a seed of the Randomizer. A new icon and a new banner. 2.0.0: No boss hearts becomes Hero's Trial. 23 trials ready made and 26 challenges that add up, sealed as a new game begins. Zelda is safe already and the sword is in a chest at home, so the adventure starts at once: one life, no healing, one hit, a blunt sword, clocks, curses... Quests: goals drawn at random, a bingo card, the quest of the day, a quest without end. The figures of your whole adventure at the end. Several players share their lives, and who is out watches the others. The bosses that leave no heart are still there, as one of the trials."
+        },
+        {
+          "version": "2.0.1",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.0.1/HerosTrial-2.0.1.tfmod",
+          "sha256": "d5d67f081097cddf34368b24ded1fc9ee7a1255d4c985cd3010bf66d86a52ddf",
+          "size": 2175839,
+          "date": "2027-01-01",
+          "changes": "2.0.1: the game no longer stops as Link enters a shop, with Open Dungeons and a seed of the Randomizer. A new icon and a new banner. 2.0.0: No boss hearts becomes Hero's Trial. 23 trials ready made and 26 challenges that add up, sealed as a new game begins. Zelda is safe already and the sword is in a chest at home, so the adventure starts at once: one life, no healing, one hit, a blunt sword, clocks, curses... Quests: goals drawn at random, a bingo card, the quest of the day, a quest without end. The figures of your whole adventure at the end. Several players share their lives, and who is out watches the others. The bosses that leave no heart are still there, as one of the trials."
+        },
+        {
+          "version": "2.0.0",
+          "api": "14.45",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HerosTrial-2.0.0/HerosTrial-2.0.0.tfmod",
+          "sha256": "dfd6844f92a27ca08edc00ee9c5d45f2e0b0134c37582542f3148d9f7b1a8290",
+          "size": 295741,
+          "date": "2027-01-01",
+          "changes": "No boss hearts becomes Hero's Trial. 23 trials ready made and 26 challenges that add up, sealed as a new game begins. Zelda is safe already and the sword is in a chest at home, so the adventure starts at once: one life, no healing, one hit, a blunt sword, clocks, curses... Quests: goals drawn at random, a bingo card, the quest of the day, a quest without end. The figures of your whole adventure at the end. Several players share their lives, and who is out watches the others. The bosses that leave no heart are still there, as one of the trials."
+        }
+      ],
+      "downloads": 122
     },
     {
       "id": "HyruleBelow",
@@ -167,17 +306,27 @@
         "rpg",
         "tower"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-5.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.2/screenshot-6.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/screenshot-6.png"
       ],
       "versions": [
+        {
+          "version": "1.4.3",
+          "api": "14.32",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/HyruleBelow-1.4.3/HyruleBelow-1.4.3.tfmod",
+          "sha256": "c3304fd617810fe5e7e4fd6a419066a7590daaa575c9d61c46c0f9687e1d91fd",
+          "size": 13746923,
+          "date": "2027-01-01",
+          "changes": "1.4.3: no more garden walls in the way\n\n- Fixed: whoever fell off the side of a floor above a garden could land behind the garden's hedge and not get out again. It could happen in all ten gardens, on both sides. Now you always land in the garden. Reported by Augs, thank you!\n- Fixed: the same hedge could shut you out while the garden grew after a boss, if you walked along the edge. Now it waits until you have come in.\n- Stuck there right now? Update and go on playing: you are put back into the garden.\n- Climbs you have begun go on.\n\n1.4.2: the same rules for everybody\n\n- Fixed: the flame you carry from lamp to lamp went out too early on some floors, because the way was measured straight across the hole in the middle. It is measured on foot now. Reported by Aki Iwata, thank you!\n- Captains and bosses go by blows, and another mod's hits count as one blow every second and a half on them. Before, a mod with weapons of its own could end a captain in seconds. Your own sword, arrows, bombs and rods are as strong as ever, and without such a mod nothing changes.\n- Online rankings: a climb is on a board only if every mod in it is the one from the mod browser, unchanged. The option page names the mod that is the reason.\n- For that, in a Tower of the day or a Boss rush, the mod reads the mod files in your Mods folder and compares them with the mod browser's list. That happens on your PC. With Online rankings on, it gets the list from the rankings' website; asking for it says nothing about you or your mods. With them off, it does not go on the Internet, as before. No more is sent than in 1.4.1.\n- Climbs you have begun go on.\n\n1.4.1: fair boards\n\n- Online rankings: a climb with a mod that may make Link stronger no longer stands on the ordinary board. You can still play with any mod. The option page says which mod is the reason. Mods for looks, sound, menus, buttons and maps are fine. Asked for by Cisco, thank you!\n- New switch: Show my mods. OFF until you turn it on. With it on, the names and versions of the mods you play with are sent too, everybody sees them beside your result, and climbs with other mods get a board of their own.\n- With it off, nothing about your mods is sent. The mod only looks at them on your PC.\n- Climbs you have begun go on.\n\n1.4.0: the whole world climbs with you\n\n- Online rankings, if you want them: Tower of the day (who comes highest today) and Boss rush (who beats all ten fastest). OFF until you turn them on: Options > Mods > Hyrule Below > Online rankings. The boards: https://carl-prewitt.com/mods/hyrule-below/rankings.html\n- With them on, the mod goes on the Internet and sends the result of a Tower of the day or a Boss rush to that website: the name of your game file, floor, time, falls, losses, level, beaten foes, gifts, boss times, the mod's version, and a random player number the mod made up for this alone. Nothing else, and nothing from any other way to play. \"Delete my results\" takes it all away again.\n- With them off nothing is sent, and everything plays as before.\n- A climb with a loaded save state or the debug mode is not ranked.\n- Climbs you have begun go on. For the boards, begin a new one.\n\n1.3.0: the bosses explain themselves\n\n- Lost to a boss or a captain? The tower tells you what went wrong. From the second time on you get a safety card with every step. Before the boss, in the hall by the stairs, A opens it again. New option: Boss tips (After a loss, Always, Never).\n- You hear and see whether a blow counted: a cry and a yellow star, or a dull clink and a grey cross. Suggested by AzureVice, thank you!\n- Stuck in one of our nine boss fights? Small pictures in the room show what to do, and the hints come sooner each time you lose.\n- Bosses and later captains are fairer: they stay open longer, warn earlier and hit less hard. The pairs on floors 55 and 85 are much easier. The Hard climb stays hard.\n- A captain driven over the edge by your blows hangs there now, on every floor where he can. Before, only the one on floor 45 did.\n- When one of two captains is beaten, the tower says that the door waits for both.\n- Fixed: a big boss was gone, but his bar stayed and the door did not open. Reported by KillerZBlackmage.\n- Fixed: B at the question of a new file started the normal adventure. It only goes to the other choice now.\n- Fixed: the hints for captains and the roof did not come with Announcements switched off.\n- The shop: the third upgrade costs as much as the other two. It was too cheap by mistake. The heart keeps its price.\n- Climbs you have begun go on.\n- All bosses, riddles and gifts are explained, with small films: https://carl-prewitt.com/mods/\n\n1.2.0\n\n- Four new bosses of our own, so all nine below the roof are ours now: Exact Change (floor 20, a vending machine; please do not order E5), The Reviewer (40, gives your fight stars), The Lift (60, has noticed that you take the stairs) and The Head Chef (80, tastes everything himself). Each brings its own songs.\n- Two more ways to play. Tower of the day: everybody who starts it on the same day gets the same tower; it remembers your best floor and your days in a row. Boss rush: every big boss, one after the other, with a clock. There is a net, but it is not free.\n- Somebody else is climbing: Hortensia Furst. Race her to the next garden; if you win, she pays. You would rather be alone? Options > Mods > Hyrule Below > Rival, before a new climb.\n- Tower soundtrack (Options > Mods > Hyrule Below): choose the music for every part of the tower and for each boss, and listen first. The game's tunes, our songs, your music pack, or your own files (.pcm, .ogg, .mp3, .wav). Packs made for other games go into the Music folder shown on that page.\n- A jukebox in every garden. It takes no coins.\n- The music gets thinner the higher you climb, and runs backwards while you fall. Both can be switched off.\n- A new tower for every climb. The tower is made from the name of the file; a new file with a name you have used before now gets the next one (LINK, LINK 2, LINK 3...). At the question of a new file you see which one it is, and X and Y choose another. The same name and number is the same tower for your friends too. Asked by Aki Iwata, thank you!\n- Fixed: the big bosses went on fighting while the item menu, the map or a text was open, and a blow of that time fell on you the moment you closed it. They stand still now. Reported by Aki Iwata.\n- Triforge's option New game with what you won no longer asks about the tower in the middle of your game.\n- Climbs you have begun go on. A big boss you had wounded but not beaten is somebody else now, and keeps the wounds.\n\n1.1.0\n\n- You can see how you are climbing. Each way to play has a sign of its own: at the question of a new file, beside the floor in the lower left corner, and on the hero's page. When you load a climb, the tower also tells you.\n- Five songs of our own for five bosses of our own: The Front Desk has hold music, The Cleaning Staff a housework tune (it swallows that too), Mother Cluck a banjo, Saturday Knight disco to his own beat, and Count Taxula a sad waltz. Options > Mods > Hyrule Below > Boss songs turns them off.\n- Music packs: big packs made for the randomizers have a tune for each dungeon and each boss. The tower plays them now: every ten floors get the tune of the dungeon they look like, and the big bosses their own. Other packs play as before.\n- The map button opens a map of the tower: all hundred floors, where you are, how high you have been, and a picture of every floor you have seen with the chests you left shut. Up and Down look at other floors.\n- Fixed: a save state made in the item menu (also the one made when you close the game there) no longer lets the next menu run round and round.\n- Climbs you have begun go on.\n\nOlder versions: https://github.com/rages4calm/Triforge-Hyrule-Below/releases"
+        },
         {
           "version": "1.4.2",
           "api": "14.32",
@@ -329,7 +478,7 @@
           "changes": "0.9.1 (beta)\n\n- A normal game file can no longer be written over by a climb. It was rare: only when a floor's picture could not be made, for example with too little memory.\n- A boss's floor no longer stays shut when you fall, lose or quit while he is going down. One more blow opens it.\n- Hearts, rupees and items are back when you go to the title during the last scene.\n- The Chain Chomp no longer counts as a foe to beat, and he never holds the key.\n- The lift's voice has a frame of its own.\n\n0.9.0 (beta)\n\n- The first version: all 100 floors, a big boss on every 10th, captains on every 5th, gardens, riddles and both endings.\n- It is a beta. Only a test robot has played the high floors so far: how hard and how fair they feel needs you. Please say what was too hard, too easy or wrong."
         }
       ],
-      "downloads": 1203
+      "downloads": 1416
     },
     {
       "id": "ItemMapChecklist",
@@ -386,7 +535,7 @@
           "changes": "1.1.0: works with the Keybind Manager: both keys can be changed there, on the keyboard and on a controller (hiding the collected items too).\n1.0.2: a key hides the collected items (H, or Select); key names follow the keyboard or the controller in use.\n1.0.1: the marks keep a steady size as the map zooms; pieces of heart are a quarter heart; the locked items button says Show or Hide.\n1.0.0: first version."
         }
       ],
-      "downloads": 2019
+      "downloads": 2196
     },
     {
       "id": "KeepTheShovel",
@@ -432,7 +581,7 @@
           "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
         }
       ],
-      "downloads": 1068
+      "downloads": 1160
     },
     {
       "id": "KeybindManager",
@@ -479,7 +628,7 @@
           "changes": "0.4.2: the game's own item menu no longer opens after another mod's (Enhanced Inventory). 0.4.1: only mods that work with the Keybind Manager are listed. 0.4.0: one table for every action (Action, KB&M, Controller), in place of Change buttons; one button for several actions; mouse buttons. 0.3.0: the manager opens from Options > Controls too. 0.2.0: every key and button in one list, conflicts, new keys, and actions for a controller's extra buttons on Android. 0.1.0: the button tester."
         }
       ],
-      "downloads": 404
+      "downloads": 429
     },
     {
       "id": "LinkSpriteSwap",
@@ -493,13 +642,23 @@
         "cosmetic",
         "graphics"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.1/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.0/screenshot-2.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.1/screenshot-2.png"
       ],
       "versions": [
+        {
+          "version": "1.3.1",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LinkSpriteSwap-1.3.1/LinkSpriteSwap-1.3.1.tfmod",
+          "sha256": "3f535a3a4523f059e0e1e693fc3a0a71292afb6d9d64eceb50ae1867ac9917a0",
+          "size": 315054,
+          "date": "2027-01-01",
+          "changes": "1.3.1: new pictures on its page. 1.3.0: A new game file begins with the sprite you chose last: no need to choose it again for each new game. Options, Game file: Link in a new game file puts the game's own Link back."
+        },
         {
           "version": "1.3.0",
           "api": "14.19",
@@ -561,7 +720,7 @@
           "changes": "Change the look of the hero: drop .zspr sprites in the mod's Sprites folder and choose one in its screen."
         }
       ],
-      "downloads": 2774
+      "downloads": 3144
     },
     {
       "id": "LinkToTheFirst",
@@ -623,7 +782,7 @@
           "changes": "0.20.1: first version in the catalogue, still an early test. The wide bosses (Dodongo, Digdogger and Gohma) no longer hurt Link again and again while they touch him. 0.20.0: saved games go on where you saved, hints for hidden places (off at first), and in the NES look Link no longer flickers for good after a hit and the sword beam flies in line with the sword."
         }
       ],
-      "downloads": 448
+      "downloads": 643
     },
     {
       "id": "LivingWorld",
@@ -643,17 +802,27 @@
         "weather",
         "wildlife"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-5.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.2.2/screenshot-6.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/screenshot-6.png"
       ],
       "versions": [
+        {
+          "version": "2.3.0",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/LivingWorld-2.3.0/LivingWorld-2.3.0.tfmod",
+          "sha256": "c320f6cace244902a63a68e38c06bbe6b370ebacf12ccbab7b1133ddd6b13882",
+          "size": 6383564,
+          "date": "2027-01-01",
+          "changes": "2.3.0: the moments of life no longer come one after another: the quiet between two of them goes on when you walk into the next area, enter a house or open a menu, and \"How often\" acts at once. The clock can be written with the game's own digits, like the rupees (an option, off at first). 2.2.2: the credits name the artist of the new icons, Pinsel. 2.2.1: new icons for the clock, drawn by Pinsel: the seasons, the weathers and the moon. 2.2.0: another mod can take over a part of Living World (the time, the night, the weather, the seasons, the life or the clock), and the rest goes on beside it. The rare moments keep their name hidden among the achievements until you have seen them. Your own settings are back at once when you leave another player's game. 2.1.2: the seasons have their own switch, as the weather and the life events do (Seasons page). Off: the game's own colors all year long, and no snow. In the rain, the flute boy's song and the rumble of an entrance that opens are heard to their end: the rain cut them, and the wind of the Dark World's forest, the walls that move and the crystal of a boss then sounded wrong. 2.1.1: at night the light at a house's door is in its place, in front of it, the tall grass bent by the wind no longer cuts the top of a bush, and in a storm it no longer turns into squares of dirt when you walk into the next area. 2.1.0: you choose how often each kind of moment comes, from never to more often than now: birds, animals, insects, by the water, the night, wind and seasons, the Dark World. Far fewer worms, beetles and crickets under the bushes and rocks: 5 in a hundred, more after the rain, and a setting for it (Life page). What you had turned off stays off. The date and the clock follow the HUD when you move it (Triforge 1.0.4). 2.0.1: the wind of a storm no longer pushes Link while he lifts, throws or pulls at something (he could stay stuck in front of a big rock, his hands empty). 2.0.0: every animal and every moment of life drawn again and brought to life - over a hundred creatures in the game's own pixel art, each with its own poses and its own ways: the fox sits and listens, the heron stalks and strikes, the squirrel digs and nibbles, the ducklings follow their mother and one is always late. The moments are fewer and richer: 117 instead of 310, two at once at most, with quiet between them. New ones: the doe and her fawn, the chamois of Death Mountain, the village's cat and its dog, a stork on the roofs, and the great stag at first light. The animals come from outside the screen and go back there, walk round what is in their way, and let you come nearer when you stand still. The journal has its own screen: every animal you have met, large and moving, on the ground of its land. And they have voices: the dog, the cat, the ducks, the gulls, the geese and the cranes going over, the skylark, the woodpecker, the stork, the birds of prey and the great stag. What you had written in your journal is kept."
+        },
         {
           "version": "2.2.2",
           "api": "14.32",
@@ -745,7 +914,7 @@
           "changes": "1.13.0: ten times more of the world's life - 310 moments, each its own creature in its own place, season, hour and weather (butterflies of twenty kinds, hawks, herons, owls, swallows before the storm, geese, starlings, ducks with their young, swans, otters, foxes, badgers, hedgehogs, lizards, snails after the rain, ants, glow worms, acorns and snow dropping from the trees, dust devils, tumbleweeds, meteor showers...), and a Dark World of its own (black butterflies, slimes, red leaves falling with no wind, ash and embers, swamp gas, wraiths, a great shadow passing over); never two of a kind at once; the animals never walk over what blocks Link (walls, cliffs, trees, bushes, water), they come round it or out from behind a tree; the green birds only fly, the blue ones keep to the ground; flights of every size, shape and way; crows face the way they fly and stay out of the Dark World; bats only at dusk and by night; eyes in the dark only in bushes, caves and under the trees; a worm, a beetle or a cricket now and then under what Link cuts or lifts; the villagers run home when a storm or heavy snow comes; the storm's gusts push Link; the clouds gather before the rain and break only once it has stopped; no more mist over the water in the rain; the shadows of what flies show on the tall grass.\n1.12.0: blizzards in winter: thick snow driven by a gale, the land white and blurred, the wind howling (their own frequency in the Weather options); the rainbow drawn again in HD: a great soft arc far across the sky, with its faint second bow, moving less than the land; the chimneys' smoke rises from the roofs' real chimneys only, the doorways lit at night only those of houses; the crows and ravens face the way they hop and fly.\n1.11.1: birds and everything in the air fly in front of Link; the tall grass sways all together, smoothly; the ambiences cross-fade over a few seconds; the dam sounds of its water, the marshes' insects only at night; no more rain rings on the water (the engine's own splashes stay), the fish's and frogs' rings drawn whole.\n1.11.0: the wind has a way and a strength: the tall grass (the game's own, its blades laid down), the rain, the snow, the clouds, the leaves and the smoke all go with it, gusts coming and going; nothing of the world's life appears or vanishes on the screen any more, whatever its format (shadows and lights included), the mists fade in and out; frogs splash going in and out of the water; the village has its own bustle, the sanctuary its peace; no more puddles.\n1.10.0: the dew sparkling at sunrise and the meadows' mist at dawn; the villages' chimneys smoking morning and evening, their doorways lit at night; Link's breath in the cold; the animals' tracks in the snow, old trails across the snowy fields, crows on the snow; gusts of wind carrying leaves and dust; a rainbow after the rain (rare) and shooting stars on clear nights (very rare); birds, animals and frogs startled by a sword swung or a bomb close by, the frogs falling silent as Link comes near; see-through things dithered as the game's own (mist, smoke, rainbow).\n1.9.0: nothing appears or vanishes on the screen any more: birds fly in and land, animals come in from outside it and leave it, butterflies, bees, wisps and the fairy fly in, frogs come out of the water, spores rise from below; the animals go round walls, hedges and water instead of through them; squirrels and rabbits run the way they face; butterflies stay much longer; leaping fish turn head down as they fall, with a splash going out and coming back in; quieter crickets; the world's life a little more frequent (up to three moments at once).\n1.8.0: a sound for each land of both worlds and some places of their own: the meadows, the villages, the woods by day and by night, the Lost Woods' hush, the lakes' shores, the rivers, Zora's waterfall, the marshes, the mountain's wind, the desert's, the graveyards; in the Dark World its creaking woods, bubbling swamps, dark waters and howling winds, the Pyramid's; quieter under the rain.\n1.7.1: the birds and the other animals face the way they go; the wind in the tall grass: tufts bending as each gust passes.\n1.7.0: the sounds of nature: birds singing by day in the woods and the fields, crickets and frogs on warm nights, the Dark World's low breath, an owl now and then in the night woods, and each moment's own sounds (chirps, wings, caws, croaks, splashes, a squeak, a whisper, a chime) heard from where they happen; free recordings (CC0) from freesound.org, credited in Content/Sounds/CREDITS.txt; on/off and volume in the Life options.\n1.6.0: the Dark World's own life in its endless night: spores rising and glowing from the marshes, will-o'-the-wisps always just out of reach, strange beetles with shining shells, gatherings of silent ravens, red eyes opening in the dark (rare), a lost light from the other world (very rare); moths fluttering round Link's lamp at night, in both worlds.\n1.5.0: the weather's marks on the land, as long as the weather brings them: rings of the rain on the water, puddles forming in the rain and drying after it (faster in the sun), mist over the water at dawn and in the fog, the wind running over the tall grass, Link's footprints in the snow, slowly covered again; each one in the Weather options.\n1.4.0: what the game has no pictures of, drawn in its own style: butterflies, dragonflies over the water, fireflies with their little lights on summer nights, the very rare golden butterfly at dawn, frogs croaking on the banks that leap into the water, blossom petals in the spring wind, leaves falling in autumn; the journal's new kind: flowers and leaves.\n1.3.0: more of the world's life: squirrels in the woods, cuccos in the villages, wild rabbits at dawn and dusk, the very rare white hare in the winter snow, bees among the flowers, fish leaping in the lakes and rivers, bats at nightfall, a fairy's light on clear nights; the journal and the options by kind (birds, animals, insects, by the water, the night).\n1.2.0: the world's life: moments that come at random as the land, the hour, the season and the weather bring them (bluebirds and forest finches in the grass that fly off when you come near, a flock overhead, crows at dusk, birds after the rain, the great autumn migration), from common to very rare; a journal of every moment seen in the adventure, with achievements; their own page of options.\n1.1.0: the light around Link without the lamp, which no longer showed, taken out of the options (the lamp's light stays); other mods' weather blends in as the mod's own.\n1.0.3: the moon's phases drawn again the same way.\n1.0.2: the season and weather icons drawn again, pixel by pixel, in the game's own style.\n1.0.1: the rain is heard again after the game changes the place's sound (the Lost Woods...).\n1.0.0: dawn, day, dusk and night; the seasons with their colors; a weather true to each season (clouds, rain, storms, snow, fog); a clock on the screen; everything set in its options."
         }
       ],
-      "downloads": 5871
+      "downloads": 6637
     },
     {
       "id": "MoonlitVoices",
@@ -782,7 +951,7 @@
           "changes": "Standalone voice and dialogue release: 16 vowel voice banks, five themes, adjustable 75–130% text, modern reveal and faster scrolling, with optional Spatial Audio music ducking. Uses public API 14.41 and conservative walking-dialogue guards. US-English game data required for the enhanced dialogue paths."
         }
       ],
-      "downloads": 295
+      "downloads": 413
     },
     {
       "id": "MusicPacks",
@@ -796,10 +965,23 @@
         "music",
         "sound"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.0/banner.png",
-      "screenshots": [],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.1/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.1/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.1/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.1/screenshot-2.png"
+      ],
       "versions": [
+        {
+          "version": "1.3.1",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/MusicPacks-1.3.1/MusicPacks-1.3.1.tfmod",
+          "sha256": "67b7187f6f857bf2bee12f42739deb8500b8307a50d6f1d59c033c55f61b9446",
+          "size": 378642,
+          "date": "2027-01-01",
+          "changes": "1.3.1: new pictures on its page. 1.3.0: Add a music pack from the game: Options > Audio > Music packs, then choose it as you downloaded it (.zip, .7z, .rar or its folder), or drop it on the game's window. You hear it at once. A button opens the packs' folder, and what you put there shows without starting the game again. A pack can be removed from the page. Needs Triforge 1.10.0."
+        },
         {
           "version": "1.3.0",
           "api": "14.33",
@@ -821,40 +1003,7 @@
           "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
         }
       ],
-      "downloads": 2278
-    },
-    {
-      "id": "NoBossHearts",
-      "name": "No boss hearts",
-      "author": "Triforge",
-      "owner": "Lejiww",
-      "description": "A challenge: the bosses give no heart any more. They leave an empty one, and the dungeon ends as always. Ten hearts at most, in place of twenty. Choose which bosses still give theirs, one by one or all at once.",
-      "website": "https://github.com/Lejiww/Triforge-NoBossHearts",
-      "license": "MIT",
-      "tags": [
-        "challenge",
-        "difficulty",
-        "hearts"
-      ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/banner.png",
-      "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/screenshot-2.png"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "api": "14.44",
-          "dependencies": [],
-          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/NoBossHearts-1.0.0/NoBossHearts-1.0.0.tfmod",
-          "sha256": "aa8419f92b10467458b7a5442ce7e16c743372b650d1f776ad3c4f04e461c5dd",
-          "size": 561522,
-          "date": "2026-12-31",
-          "changes": "First version. The bosses leave an empty heart: ten hearts at most, in place of twenty. A page chooses which bosses still give theirs, one by one or all at once. An idea from mattcat83."
-        }
-      ],
-      "downloads": 9
+      "downloads": 2686
     },
     {
       "id": "OpenDungeons",
@@ -1107,14 +1256,60 @@
           "changes": "1.5.2: pits show the floor below, first release."
         }
       ],
-      "downloads": 5083
+      "downloads": 5718
+    },
+    {
+      "id": "QuickItemSelect",
+      "name": "Quick Item Select",
+      "author": "squallsoft",
+      "owner": "squallsoft",
+      "description": "Swap items without opening the traditional inventory. Hold L or R to bring up a compact, horizontal item carousel; scroll left or right and release to equip the highlighted item on Y. Toggle sorting between recently used and alphabetical with the mapped X button. Tap Start for the optional status screen; hold Start for the original inventory, including compatible mod pages. Gameplay pauses, music keeps playing, and the composited scene stays visible, including Open Dungeons effects. Uses the player's own game icons and menu sounds at runtime. No game assets, network access, or telemetry are bundled. Designed for single-player.",
+      "website": "https://github.com/squallsoft/Triforge-QuickItemSelect",
+      "license": "MIT",
+      "tags": [
+        "interface",
+        "inventory",
+        "quality of life",
+        "single-player"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-4.png"
+      ],
+      "versions": [
+        {
+          "version": "1.2.5",
+          "api": "14.45",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/QuickItemSelect-1.2.5.tfmod",
+          "sha256": "4f854c1defd563db158c4f719cba8f092f73784ba15b1cb668a9bcb0cea8a89a",
+          "size": 794719,
+          "date": "2027-01-01",
+          "changes": "1.2.5: Preserve access to the original inventory and compatible mod pages by holding Start for about 0.45 seconds. Tap Start still opens the existing optional status screen. Restore native shoulder controls while the inventory is open and synchronize recency when returning to gameplay. No status UI redesign or new statistics are included. 1.2.4: First catalog-ready release. Same gameplay logic as the play-tested 1.2.3; original icon/banner, public-facing description and release packaging. 1.2.3: preserve the fully composed scene during pause menus, including Open Dungeons dark tops. 1.2.2: native menu open/close and cursor cues. 1.2.1: overflow fades and item counts. 1.2.0: optional status-only Start menu, item tracking and mod-owned items."
+        },
+        {
+          "version": "1.2.4",
+          "api": "14.45",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.4/QuickItemSelect-1.2.4.tfmod",
+          "sha256": "82d7c3ad7d0138bcec94224475743afd1c70e876b7f6ba9afb81f61e0178c0e6",
+          "size": 661934,
+          "date": "2027-01-01",
+          "changes": "1.2.4: First catalog-ready release. Same gameplay logic as the play-tested 1.2.3; original icon/banner, public-facing description and release packaging. 1.2.3: preserve the fully composed scene during pause menus, including Open Dungeons dark tops. 1.2.2: native menu open/close and cursor cues. 1.2.1: overflow fades and item counts. 1.2.0: optional status-only Start menu, item tracking and mod-owned items."
+        }
+      ],
+      "downloads": 60
     },
     {
       "id": "Randomizer",
       "name": "Randomizer",
       "author": "Lejiww",
       "owner": "Lejiww",
-      "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or, with Archipelago, online with others.\n\nTHIS IS A BETA\nThis version is large and still young. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-Randomizer/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- The games of Archipelago's beta (A Link to the Past Beta, by Alchav) open as well, alone or online: the bosses' prizes anywhere, key rings, weapons and enemies that change, rooms of puzzles mixed.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included. The mod asks before it goes on the Internet.\n- A game between players of Triforge alone needs the Multiplayer mod, which is not out yet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter).\n- Hearts, menu speed, colors, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
+      "description": "Beta. The randomizers of alttpr.com and Archipelago in Triforge: the game's items are shuffled, and each game file keeps its own seed. Play alone or, with Archipelago, online with others.\n\nNEW IN 3.0\n- Your trackers: the items, the dungeons, the maps and your last finds, round the game while you play, in a window of their own, or in your stream. Take one of the 16 ready made, then change what you like: each choice shows at once.\n- Pots: a seed can shuffle what the pots of the whole world hide. Off until you choose it.\n- Your own marks on the tracker's map: come back here, leave it aside, or the item you need there.\n\nTHIS IS A BETA\nThis version is large and still young. Whole games were played with it before its release, but few people have used it yet: expect some faults, a wrong text or picture, sometimes a seed that has to be started again. Save often, and avoid it for races that count. Please report what goes wrong, with the seed's code or file: https://github.com/Lejiww/Triforge-Randomizer/issues\n\nTO START\nStart a new game file: the Randomizer asks for its seed. Make one, open one you were given, or play the original game. A file already started keeps what it was started with.\n\nMAKE A SEED\n- ALttPR, with the settings of alttpr.com: its presets, its Customizer, a seed of the day.\n- Archipelago (0.6.8), with all its options for A Link to the Past, for one or several players.\n- World state (Standard, Open, Inverted, Retro), goals, swords, keys and dungeon items, entrances, bosses, enemies, shops, pots, hints, glitched logics, timers.\n\nOPEN AND SHARE\n- Seeds, spoilers, patches and settings of both open here, and yours are saved in their formats. A seed of alttpr.com opens by its link or its code too.\n- The games of Archipelago's beta (A Link to the Past Beta, by Alchav) open as well, alone or online: the bosses' prizes anywhere, key rings, weapons and enemies that change, rooms of puzzles mixed.\n- Some patches need your own Japanese 1.0 copy of the game, added in the launcher's Game data. The mod holds no game file and makes no ROM.\n\nPLAY ONLINE\n- Join a game of Archipelago, other games included. The mod asks before it goes on the Internet.\n- A game between players of Triforge alone needs the Multiplayer mod, which is not out yet.\n\nWHILE YOU PLAY\n- A tracker with the map of what is left (Tab, or the controller's left trigger; on a phone, tap the counter), and your own marks on it.\n- Your trackers: 34 scenes and 43 designs, with a place for your camera or the chat. For a stream, a page is open on your computer only, and nothing is sent anywhere. In the options: Mods, Randomizer, My trackers.\n- Hearts, menu speed, colors, sounds and Link's character (.zspr files) to choose.\n- Everything is done with the controller, the keyboard, the mouse or the fingers.",
       "website": "https://github.com/Lejiww/Triforge-Randomizer",
       "license": "MIT",
       "tags": [
@@ -1124,17 +1319,33 @@
         "multiplayer",
         "randomizer"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-5.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-2.2.1/screenshot-6.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-6.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-7.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-8.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-9.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-10.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-11.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/screenshot-12.png"
       ],
       "versions": [
+        {
+          "version": "3.0.0",
+          "api": "14.47",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/Randomizer-3.0.0/Randomizer-3.0.0.tfmod",
+          "sha256": "c89a3c0eb46d7d99cabca0a1d86c08d0eab92e4b70277f762ad3bf866705a4a0",
+          "size": 9036175,
+          "date": "2027-01-01",
+          "changes": "3.0.0 (beta): your trackers, while you play. Round the game, in a window of their own or in your stream: 34 scenes, 43 designs, 16 trackers ready made, and every part yours to change, down to the place of each block. Many scenes have a place for your camera, the chat or a guest, and OBS shows them as a page with transparent holes. A tracker is shared by a code. They know only what you have seen, and work in the original game too. In the options: MODS, Randomizer, My trackers.\n\nPots: seeds that shuffle what the pots of the whole world hide, each pot a place with an item of its own (asked by xallgg). The option is off until you choose it, with a picture of what it does. The ones left shine in the rooms, and the tracker counts them room by room.\n\nOn the map of the tracker, Select writes your own marks: come back here, leave it aside, or the item you need there (asked by Aki Iwata). It needs Triforge 1.15.0.\n\n2.2.1 (beta): a new game of an inverted seed starts where it should, in your house of the Dark World or at the place you choose, instead of in front of the castle (reported by nyx_godheart, found by BeardBot).\n\n2.2.0 (beta): the item menu shows the pendants and the crystals together, and the two crystals the bomb shop asks for are red (asked by NeoSephiroth). It needs Triforge 1.11.0.\n\n2.1.1 (beta): a seed stays whole when it is played with Open Dungeons. When Trinexx or Kholdstare guards another dungeon, loading a save after a walk in its large rooms brought back the game's own bosses, entrances and medallions: Turtle Rock showed Bombos and opened with Quake (reported by Azzco).\n\nL and R change the item in hand again in the seeds whose spoiler is hidden, races and \"Spoilers: Disabled\" (reported by NeoSephiroth). A race that really does without the quick swap now says so.\n\nThe whole mod was then read again. Corrected as well, games already started included:\n\n- The night of rain no longer comes back after the uncle's gift, in inverted seeds and in games of several worlds.\n- Inverted: the frog stays with Link when he comes out of a house or a cave.\n- Archipelago without a sword: the medallions work wherever there is a Freezor, and against Kholdstare.\n- The tracker's map no longer misses the caves when only the dungeons' doors are shuffled.\n- What was collected for another player in your shops is no longer on sale.\n- The bees that a Customizer seed hides among the enemies' prizes do come.\n- A server of Archipelago that stops answering is noticed, and joined again.\n- A damaged file no longer keeps the mod from starting, nor the other seeds from being read.\n- Archipelago's seeds can be made too on a phone, a Mac or a Linux set in Swedish, Norwegian, Finnish and a few other languages.\n- Typing a name: Enter keeps it, B leaves, X erases a letter, Y pastes. Back stops a seed that is being made.\n- Some sentences of the characters were reworded, and many spelling mistakes corrected.\n\nThe mod's code is now public: https://github.com/Lejiww/Triforge-Randomizer\n\nNew in 2.1.0: the seeds of Archipelago's beta, \"A Link to the Past Beta\" (asked by Greengamer077): open its .aplttpbeta file, or the .zip of the whole game, alone or online."
+        },
         {
           "version": "2.2.1",
           "api": "14.41",
@@ -1246,7 +1457,7 @@
           "changes": "A randomizer of its own: presets or every setting, a code of 7 items to share a seed, seeds of alttpr.com played too; each game file keeps its seed."
         }
       ],
-      "downloads": 1886
+      "downloads": 2085
     },
     {
       "id": "Regeneration",
@@ -1284,7 +1495,7 @@
           "changes": "First release."
         }
       ],
-      "downloads": 901
+      "downloads": 978
     },
     {
       "id": "SNITracker",
@@ -1313,14 +1524,15 @@
           "changes": "1.0.0: first version."
         }
       ],
-      "downloads": 159
+      "downloads": 200
     },
     {
       "id": "SongsOfHyrule",
       "name": "Songs of Hyrule",
       "author": "Ficus117",
       "owner": "Ficus117",
-      "description": "Play the flute yourself: eight buttons are eight notes, and a song you know has its own effect.\n\n- Use the flute once its bird is free: a small screen opens and the game waits while you play.\n- Song of Flight: calls the bird, as the flute did.\n- Song of Healing: mends half your hearts in 10 seconds. The witch's assistant teaches it.\n- Song of Fortitude: halves harm for 60 seconds. The blacksmiths teach it, once your sword is tempered.\n- Swiftfoot Harmony: you walk as fast as a dash for 30 seconds. The runner teaches it, if you catch him.\n- Fairy's Motif: opens the map: choose a fairy fountain you have found with the mod on, in the world you are in, and the fairies take you to its pond. The Great Fairy of the Pond of Happiness teaches it, after her last upgrade.\n- Song of the Sun and Song of the Moon: move the time on to morning and to evening. They are here only with a mod that makes time pass: Living World, or Immersive Time and Weather. A wise man in the desert and something in the waters of the Dark World teach them.\n- Hyrule's Refrain: undoes the last 10 seconds, or the time since you came into the room. You watch Link walk back. It rests during the shops' games of chance and skill and the race. Someone in the Dark World who loved the flute teaches it.\n- The Songbook is a page of the item menu (L and R turn the pages). It keeps the notes of the songs you know.\n\nGOOD TO KNOW\n- It needs Triforge 1.0.7 or newer.\n- The new songs take magic, half as much with the half magic.\n- L lowers a note and R raises it. With the Keybind Manager you can give them other buttons, such as the triggers; L and R still work.\n- Before the bird is free, the flute works as in the original game.\n- The notes on this mod's banner are a song too, for those who can't wait for the teachers.",
+      "description": "Play the flute yourself: eight buttons are eight notes, and a song you know has its own effect.\n\n- Use the flute once its bird is free: a small screen opens and the game waits while you play.\n- Play a song you know, and Link plays it on his ocarina. Start skips to what it does.\n- Song of Flight: calls the bird, as the flute did.\n- Song of Healing: mends half your hearts in 10 seconds. The witch's assistant teaches it.\n- Song of Fortitude: halves harm for 60 seconds. The blacksmiths teach it, once your sword is tempered.\n- Swiftfoot Harmony: you walk as fast as a dash for 30 seconds. The runner teaches it, if you catch him.\n- Fairy's Motif: opens the map: choose a fairy fountain you have found with the mod on, in the world you are in, and the fairies take you to its pond. The Great Fairy of the Pond of Happiness teaches it, after her last upgrade.\n- Song of the Sun and Song of the Moon: move the time on to morning and to evening. They are here only with a mod that makes time pass: Living World, or Immersive Time and Weather. A wise man in the desert and something in the waters of the Dark World teach them.\n- Hyrule's Refrain: undoes the last 10 seconds, or the time since you came into the room. You watch Link walk back. It rests during the shops' games of chance and skill and the race. Someone in the Dark World who loved the flute teaches it.\n- The Songbook is a page of the item menu (L and R turn the pages). It keeps the notes of the songs you know.\n\nGOOD TO KNOW\n- It needs Triforge 1.0.7 or newer.\n- The new songs take magic, half as much with the half magic.\n- L lowers a note and R raises it. With the Keybind Manager you can give them other buttons, such as the triggers; L and R still work.\n- Before the bird is free, the flute works as in the original game.\n- The notes on this mod's banner are a song too, for those who can't wait for the teachers.\n- The ocarina in Link's hands and its notes are drawn by Beardmo.",
+      "website": "https://github.com/Ficus117/Triforge-Songs-of-Hyrule",
       "license": "MIT",
       "tags": [
         "flute",
@@ -1328,16 +1540,27 @@
         "music",
         "songs"
       ],
-      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/icon.png",
-      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/banner.png",
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/banner.png",
       "screenshots": [
-        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-1.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-2.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-3.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-4.png",
-        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.0.1/screenshot-5.png"
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/screenshot-6.png"
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "api": "14.19",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SongsOfHyrule-1.1.0/SongsOfHyrule-1.1.0.tfmod",
+          "sha256": "052fe3c452c84f895ba0d93c3b2e27f966d9144f708c0e6022805b3106fe4b86",
+          "size": 1307154,
+          "date": "2027-01-01",
+          "changes": "1.1.0: once you have played a song, the flute screen and the Songbook close, and Link plays it on his ocarina before it does its work. Start skips it. The ocarina is drawn by Beardmo. It needs Triforge 1.0.7 or newer."
+        },
         {
           "version": "1.0.1",
           "api": "14.19",
@@ -1359,7 +1582,7 @@
           "changes": "1.0.0: the first version, with eight songs, their teachers and the Songbook. It needs Triforge 1.0.7 or newer."
         }
       ],
-      "downloads": 374
+      "downloads": 494
     },
     {
       "id": "SpatialAudio",
@@ -1387,7 +1610,7 @@
           "changes": "Adds 48 terrain and creature footstep variants: grass, gravel, water, wood, armor, bone and squelchy slimes. Movement-driven cadence, stereo distance cues, room reverb and configurable levels. Ports Juicy Mix to supported API 14.41 buses; existing game effects keep native pan. Optional Moonlit Voices ducking. No music or game assets included."
         }
       ],
-      "downloads": 452
+      "downloads": 627
     },
     {
       "id": "StartMenuBelow",
@@ -1421,7 +1644,45 @@
           "changes": "First version."
         }
       ],
-      "downloads": 142
+      "downloads": 165
+    },
+    {
+      "id": "StatTracker",
+      "name": "Stat Tracker",
+      "author": "Ficus117",
+      "owner": "Ficus117",
+      "description": "Records statistics during play and lists them in one menu: steps walked, damage dealt and taken, deaths by cause, worst enemy, most lethal boss, most used item, play time per world and dungeon, and more.\n\nPages:\n- Overview: the 12 main values.\n- Enemies: per enemy type, times beaten, hits and damage taken from it, deaths caused by it. Four sort orders.\n- Bosses: per boss, fights, wins, fastest win, damage taken from it, deaths caused by it.\n- Combat: deaths by cause and by place, damage dealt by weapon, damage taken by source, sword swings, spin attacks, blocks, revivals.\n- Items: uses of each item, magic spent, potions drunk.\n- Journey: steps, dashes, swimming, falls, rupees, chests, pots, bushes, time played per dungeon and world.\n\nOpening the menu: J on the keyboard, a click of the right stick, the Stats page of the item menu (L and R turn the pages), or Options > Mods. The key and the button can be changed. On a device with a lower screen, the Menus tab shows the statistics during play.\n\nStorage: the statistics are kept in the game file, separately for each file. Loading a save state or rewinding does not lower them. In a file started before the mod was installed, counting starts at installation.\n\nNew Game + (mod by Ficus117): each adventure has its own statistics. The menu shows one adventure or the total of all.\n\nGameplay is not changed. Replays and benchmarks are not counted.",
+      "website": "https://github.com/Ficus117/Triforge-StatTracker",
+      "license": "MIT",
+      "tags": [
+        "interface",
+        "menu",
+        "statistics",
+        "tracker"
+      ],
+      "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/icon.png",
+      "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/banner.png",
+      "screenshots": [
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-1.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-2.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-3.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-4.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-5.png",
+        "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-6.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "api": "14.19",
+          "dependencies": [],
+          "url": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/StatTracker-1.0.0.tfmod",
+          "sha256": "02a50373229335f36e75c8da9f0598c8cc71fa5f129f055c14f40616bf127f61",
+          "size": 817675,
+          "date": "2027-01-01",
+          "changes": "1.0.0: first release. Requires Triforge 1.0.7 or newer."
+        }
+      ],
+      "downloads": 56
     },
     {
       "id": "TurtleRockFluteWarp",
@@ -1457,7 +1718,7 @@
           "changes": "# 1.0.0\n\n- Add Turtle Rock Peak as a ninth flute destination. Choose GBA behavior (unlocked when the entrance opens) or Always available in mod settings."
         }
       ],
-      "downloads": 428
+      "downloads": 497
     },
     {
       "id": "Valbois",
@@ -1499,7 +1760,7 @@
           "changes": "Added on-screen setup help when the game is missing and licensed the code under MIT. Use the matching Emberburrow-Valbois.tfgame linked under About → Website."
         }
       ],
-      "downloads": 108
+      "downloads": 129
     },
     {
       "id": "Vertonung",
@@ -1528,7 +1789,7 @@
           "changes": "First version: speaks the text boxes (German) with voices generated on your own PC (Qwen3-TTS, Vulkan)."
         }
       ],
-      "downloads": 159
+      "downloads": 178
     },
     {
       "id": "ZeldaII",
@@ -1563,7 +1824,7 @@
           "changes": "The pause menu can save, and says before the title what is not saved yet."
         }
       ],
-      "downloads": 85
+      "downloads": 192
     }
   ]
 }

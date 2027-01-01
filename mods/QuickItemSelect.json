@@ -1,0 +1,45 @@
+{
+  "id": "QuickItemSelect",
+  "name": "Quick Item Select",
+  "author": "squallsoft",
+  "owner": "squallsoft",
+  "description": "Swap items without opening the traditional inventory. Hold L or R to bring up a compact, horizontal item carousel; scroll left or right and release to equip the highlighted item on Y. Toggle sorting between recently used and alphabetical with the mapped X button. Tap Start for the optional status screen; hold Start for the original inventory, including compatible mod pages. Gameplay pauses, music keeps playing, and the composited scene stays visible, including Open Dungeons effects. Uses the player's own game icons and menu sounds at runtime. No game assets, network access, or telemetry are bundled. Designed for single-player.",
+  "website": "https://github.com/squallsoft/Triforge-QuickItemSelect",
+  "license": "MIT",
+  "tags": [
+    "interface",
+    "inventory",
+    "quality of life",
+    "single-player"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/screenshot-4.png"
+  ],
+  "versions": [
+    {
+      "version": "1.2.5",
+      "api": "14.45",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.5/QuickItemSelect-1.2.5.tfmod",
+      "sha256": "4f854c1defd563db158c4f719cba8f092f73784ba15b1cb668a9bcb0cea8a89a",
+      "size": 794719,
+      "date": "2027-01-01",
+      "changes": "1.2.5: Preserve access to the original inventory and compatible mod pages by holding Start for about 0.45 seconds. Tap Start still opens the existing optional status screen. Restore native shoulder controls while the inventory is open and synchronize recency when returning to gameplay. No status UI redesign or new statistics are included. 1.2.4: First catalog-ready release. Same gameplay logic as the play-tested 1.2.3; original icon/banner, public-facing description and release packaging. 1.2.3: preserve the fully composed scene during pause menus, including Open Dungeons dark tops. 1.2.2: native menu open/close and cursor cues. 1.2.1: overflow fades and item counts. 1.2.0: optional status-only Start menu, item tracking and mod-owned items."
+    },
+    {
+      "version": "1.2.4",
+      "api": "14.45",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/QuickItemSelect-1.2.4/QuickItemSelect-1.2.4.tfmod",
+      "sha256": "82d7c3ad7d0138bcec94224475743afd1c70e876b7f6ba9afb81f61e0178c0e6",
+      "size": 661934,
+      "date": "2027-01-01",
+      "changes": "1.2.4: First catalog-ready release. Same gameplay logic as the play-tested 1.2.3; original icon/banner, public-facing description and release packaging. 1.2.3: preserve the fully composed scene during pause menus, including Open Dungeons dark tops. 1.2.2: native menu open/close and cursor cues. 1.2.1: overflow fades and item counts. 1.2.0: optional status-only Start menu, item tracking and mod-owned items."
+    }
+  ]
+}
