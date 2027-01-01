@@ -3,18 +3,17 @@
   "DynamicControllerPrompts": 625,
   "EnhancedInventory": 2887,
   "HerosTrial": 0,
-  "HyruleBelow": 1228,
+  "HyruleBelow": 1231,
   "ItemMapChecklist": 2030,
   "KeepTheShovel": 1075,
   "KeybindManager": 407,
   "LinkSpriteSwap": 2790,
   "LinkToTheFirst": 475,
-  "LivingWorld": 5914,
+  "LivingWorld": 5920,
   "MoonlitVoices": 304,
   "MusicPacks": 2300,
-  "NoBossHearts": 12,
   "OpenDungeons": 5142,
-  "Randomizer": 1899,
+  "Randomizer": 1902,
   "Regeneration": 908,
   "SNITracker": 164,
   "SongsOfHyrule": 378,
@@ -23,5 +22,5 @@
   "TurtleRockFluteWarp": 432,
   "Valbois": 110,
   "Vertonung": 159,
-  "ZeldaII": 97
+  "ZeldaII": 100
 }
