@@ -1,0 +1,25 @@
+{
+  "id": "GbaSoundPack",
+  "name": "GBA Sound Pack",
+  "author": "bladernrfan2019",
+  "owner": "bladernrfan2019",
+  "description": "Adds GBA-style Link voice triggers (swings, spin attack, jump, hurt, shock, pit fall, and death) with on/off and volume controls. Bring-your-own WAV files. Please see README in Mod folder for details.",
+  "website": "https://github.com",
+  "license": "MIT",
+  "tags": [
+    "audio"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/GbaSoundPack-1.2.0/icon.png",
+  "screenshots": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "api": "14.44",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/GbaSoundPack-1.2.0/GbaSoundPack-1.2.0.tfmod",
+      "sha256": "ed447538ea007fc0413ec6a8f632b40addcf62897da5fa8e6390629ed03f72ff",
+      "size": 420479,
+      "date": "2027-01-01"
+    }
+  ]
+}
