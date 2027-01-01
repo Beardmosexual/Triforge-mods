@@ -1,0 +1,37 @@
+{
+  "id": "StatTracker",
+  "name": "Stat Tracker",
+  "author": "Ficus117",
+  "owner": "Ficus117",
+  "description": "Records statistics during play and lists them in one menu: steps walked, damage dealt and taken, deaths by cause, worst enemy, most lethal boss, most used item, play time per world and dungeon, and more.\n\nPages:\n- Overview: the 12 main values.\n- Enemies: per enemy type, times beaten, hits and damage taken from it, deaths caused by it. Four sort orders.\n- Bosses: per boss, fights, wins, fastest win, damage taken from it, deaths caused by it.\n- Combat: deaths by cause and by place, damage dealt by weapon, damage taken by source, sword swings, spin attacks, blocks, revivals.\n- Items: uses of each item, magic spent, potions drunk.\n- Journey: steps, dashes, swimming, falls, rupees, chests, pots, bushes, time played per dungeon and world.\n\nOpening the menu: J on the keyboard, a click of the right stick, the Stats page of the item menu (L and R turn the pages), or Options > Mods. The key and the button can be changed. On a device with a lower screen, the Menus tab shows the statistics during play.\n\nStorage: the statistics are kept in the game file, separately for each file. Loading a save state or rewinding does not lower them. In a file started before the mod was installed, counting starts at installation.\n\nNew Game + (mod by Ficus117): each adventure has its own statistics. The menu shows one adventure or the total of all.\n\nGameplay is not changed. Replays and benchmarks are not counted.",
+  "website": "https://github.com/Ficus117/Triforge-StatTracker",
+  "license": "MIT",
+  "tags": [
+    "interface",
+    "menu",
+    "statistics",
+    "tracker"
+  ],
+  "icon": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/icon.png",
+  "banner": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/banner.png",
+  "screenshots": [
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-1.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-2.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-3.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-4.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-5.png",
+    "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/screenshot-6.png"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "api": "14.19",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/StatTracker-1.0.0/StatTracker-1.0.0.tfmod",
+      "sha256": "02a50373229335f36e75c8da9f0598c8cc71fa5f129f055c14f40616bf127f61",
+      "size": 817675,
+      "date": "2027-01-01",
+      "changes": "1.0.0: first release. Requires Triforge 1.0.7 or newer."
+    }
+  ]
+}
