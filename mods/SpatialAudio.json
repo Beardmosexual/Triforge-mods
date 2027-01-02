@@ -14,6 +14,16 @@
   "screenshots": [],
   "versions": [
     {
+      "version": "0.5.1",
+      "api": "14.42",
+      "dependencies": [],
+      "url": "https://github.com/Lejiww/Triforge-mods/releases/download/SpatialAudio-0.5.1/SpatialAudio-0.5.1.tfmod",
+      "sha256": "6c5d5d18e528e461785d6cc6c58374cea7c6cc9247eaa5ae21698afc99b39cc5",
+      "size": 671607,
+      "date": "2027-01-02",
+      "changes": "Fixes Smooth music entrances fading the same song again when changing areas or rooms. Location changes preserve the music processor while clearing local effects and footsteps. Genuine track or music-pack file changes still trigger entrances. Includes 81 automated checks and paired disposable-profile runtime verification."
+    },
+    {
       "version": "0.5.0",
       "api": "14.41",
       "dependencies": [],
